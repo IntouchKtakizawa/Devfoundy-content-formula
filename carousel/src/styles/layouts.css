@@ -68,8 +68,8 @@
 .b-code { margin-top: 36px; width: 780px; }
 
 /* quote --------------------------------------------------------- */
-.qmark { left: 72px; top: 170px; font: italic 400 420px/1 var(--font-serif); color: var(--accent); opacity: .4; }
-.quote { left: 88px; top: 420px; width: 904px; font: italic 400 116px/1.06 var(--font-serif); letter-spacing: -.03em; color: var(--fg); }
+.qmark { left: 72px; top: 170px; font: 400 420px/1 var(--font-serif); color: var(--accent); opacity: .4; }
+.quote { left: 88px; top: 420px; width: 904px; font: 400 116px/1.06 var(--font-serif); letter-spacing: -.03em; color: var(--fg); }
 .quote .ln { display: block; white-space: nowrap; }
 .quote em { color: var(--accent); }
 .by { left: 88px; top: 1010px; font-size: var(--fs-label); color: var(--muted); }

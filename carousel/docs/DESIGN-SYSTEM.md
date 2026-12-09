@@ -4,7 +4,7 @@ Source of truth: the Academy site tokens (`academy/assets/css/tokens.css`). Impl
 
 ## Direction
 
-Studio-quality and confident, in the register of Apple, Linear, Vercel and Stripe marketing: one idea per slide, large type, generous space, depth that comes from geometry and light rather than decoration. The brand's own idiom stays visible: heavy tight sans headlines, an italic serif second beat in lavender or blue, tracked mono labels, flat panels with a hard offset shadow, and the orange asterisk mark.
+Studio-quality and confident, in the register of Apple, Linear, Vercel and Stripe marketing: one idea per slide, large type, generous space, depth that comes from geometry and light rather than decoration. The brand's own idiom stays visible: heavy tight sans headlines, an roman serif second beat in lavender or blue, tracked mono labels, flat panels with a hard offset shadow, and the orange asterisk mark.
 
 Depth is built from isometric slabs and blocks with lit top and side faces, perspective-tilted cards with hard offset shadows, extruded type, an extruded logo mark and a wireframe globe. It is deliberately not glassmorphism, neon glow or generic gradient blobs.
 
@@ -36,7 +36,7 @@ Themes: `night` (accent lavender), `paper` (accent blue), `blue` (accent lavende
 | --- | --- | --- |
 | Display (hook) | Helvetica Neue 700 | 124–128 px, −0.048 em, line-height 0.94 |
 | H1 / H2 | Helvetica Neue 700 | 112 / 96 px |
-| Accent word | Iowan Old Style italic 400 | same size, last line set 4–10% larger |
+| Accent word | Iowan Old Style 400 | same size, last line set 4–10% larger |
 | Mega number | Helvetica Neue 700 | 440 px, −0.07 em |
 | Lead | Helvetica Neue 400 | 44 px / 1.24 |
 | Body | Helvetica Neue 400 | 38 px / 1.34 |

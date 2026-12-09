@@ -45,7 +45,7 @@ Output goes to `output/<id>/`:
 }
 ```
 
-Copy markup: `*word*` is serif italic in the accent colour, `~word~` is struck through, `\n` is a forced line break (titles never reflow on their own, so what you write is what renders). Straight quotes become typographic quotes.
+Copy markup: `*word*` is serif in the accent colour, `~word~` is struck through, `\n` is a forced line break (titles never reflow on their own, so what you write is what renders). Straight quotes become typographic quotes.
 
 ### Layouts
 

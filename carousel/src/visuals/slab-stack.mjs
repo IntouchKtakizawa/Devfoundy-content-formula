@@ -22,7 +22,6 @@ export default function slabStack({ id }, { box }) {
   // glow pooled on the top plate
   const cu = size / 2 - 7, cv = size / 2 + 4;
   const [gx, gy] = proj.p(cu, cv, zTop + 1);
-  svg += `<ellipse cx="${gx}" cy="${gy}" rx="190" ry="84" fill="url(#${id}-glow)" opacity=".55"/>`;
   // floating extruded mark
   const lift = 88, scale = 4.2;
   const m = proj.p(cu, cv, zTop + lift);

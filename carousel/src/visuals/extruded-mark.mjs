@@ -8,7 +8,6 @@ export default function extrudedMark({ id, color = "#fb633e" }, { box }) {
     <radialGradient id="${id}-glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="${color}" stop-opacity=".55"/><stop offset=".55" stop-color="${color}" stop-opacity=".12"/><stop offset="1" stop-color="${color}" stop-opacity="0"/></radialGradient>
     <filter id="${id}-b" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="30"/></filter>
     <linearGradient id="${id}-face" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff9a6e"/><stop offset=".45" stop-color="${color}"/><stop offset="1" stop-color="#e2512c"/></linearGradient></defs>`;
-  g += `<circle data-bleed cx="${cx + 50}" cy="${cy + 50}" r="${W * 0.5}" fill="url(#${id}-glow)"/>`;
   g += `<g transform="translate(${cx + N * dx * 0.5 + 40} ${cy + N * dy * 0.5 + 80}) scale(${k})" opacity=".55" filter="url(#${id}-b)">${markBars("#000")}</g>`;
   for (let i = N; i >= 1; i--) {
     const t = i / N;

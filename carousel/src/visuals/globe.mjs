@@ -44,7 +44,6 @@ export default function globe({ id, ink = "#3339a9" }, { box, theme }) {
     return `<path d="M${x1.toFixed(1)} ${y1.toFixed(1)} Q${mx.toFixed(1)} ${my.toFixed(1)} ${x2.toFixed(1)} ${y2.toFixed(1)}" fill="none" stroke="#212023" stroke-width="2.6" stroke-linecap="round"/>`;
   }).join("");
   g += P.map(([x, y], i) => `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${i === 2 ? 17 : 11}" fill="${i === 2 ? "#fb633e" : "#fffdf6"}" stroke="#212023" stroke-width="3"/>`).join("");
-  g += `<circle cx="${P[2][0].toFixed(1)}" cy="${P[2][1].toFixed(1)}" r="46" fill="url(#${id}-halo)"/>`;
   // specular rim
   g += `<path d="M ${cx - R * 0.86} ${cy - R * 0.36} A ${R} ${R} 0 0 1 ${cx - R * 0.2} ${cy - R * 0.97}" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".85"/>`;
   // orbit ring, front half + satellites

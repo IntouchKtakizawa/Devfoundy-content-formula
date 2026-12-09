@@ -33,7 +33,6 @@ function stat(s, ctx) {
   }).join("");
   return `${eyebrow(s)}
   <div class="abs stat-num" data-nocollide style="text-shadow:${sh},0 ${steps * 0.9 + 26}px 60px rgba(8,10,70,.55)">${esc(n)}</div>
-  <div class="abs stat-hl" aria-hidden="true" data-decor>${esc(n)}</div>
   <div class="stack stack-stat"><h2 class="h t-stat">${lines(s.title)}</h2>
   <p class="body b-stat">${inline(s.body)}</p></div>
   <div class="tiles abs">${chips}</div>`;

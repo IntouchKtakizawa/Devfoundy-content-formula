@@ -100,7 +100,6 @@ body { -webkit-font-smoothing: antialiased; text-rendering: geometricPrecision; 
 .theme-night .bg::before {
   background:
     radial-gradient(900px 760px at 96% -6%, rgba(51, 57, 169, .46), transparent 62%),
-    radial-gradient(760px 640px at -8% 104%, rgba(251, 99, 62, .13), transparent 62%),
     radial-gradient(520px 420px at 50% 62%, rgba(192, 187, 255, .05), transparent 70%);
 }
 .theme-paper .bg::before {
@@ -140,7 +139,7 @@ body { -webkit-font-smoothing: antialiased; text-rendering: geometricPrecision; 
 .wordmark i { font-style: normal; color: var(--orange); }
 .badge {
   font: 500 var(--fs-label)/1 var(--font-mono); letter-spacing: .14em; text-transform: uppercase;
-  color: var(--fg-soft); border: 1.5px solid currentColor; padding: 7px 10px 6px; border-radius: 3px; opacity: .85;
+  color: var(--fg-soft); border: 1.5px solid currentColor; padding: 10px 14px 9px; border-radius: 3px; opacity: .85;
 }
 .counter { font: 500 var(--fs-label)/1 var(--font-mono); letter-spacing: .12em; color: var(--muted); }
 .counter b { color: var(--fg); font-weight: 500; }
@@ -172,7 +171,7 @@ body { -webkit-font-smoothing: antialiased; text-rendering: geometricPrecision; 
 }
 .h .ln { display: block; white-space: nowrap; }
 .h em, .body em, .lead em {
-  font-family: var(--font-serif); font-style: italic; font-weight: 400; letter-spacing: -.03em; color: var(--accent);
+  font-family: var(--font-serif); font-style: normal; font-weight: 400; letter-spacing: -.025em; color: var(--accent);
 }
 .h s { text-decoration-thickness: .06em; text-decoration-color: var(--orange); text-decoration-skip-ink: none; color: var(--muted); }
 .body, .lead { font-family: var(--font-sans); font-weight: 400; color: var(--fg-soft); letter-spacing: -.012em; }
