@@ -1,0 +1,11 @@
+node_modules/
+out/
+.DS_Store
+.impeccable/
+*.log
+__pycache__/
+.venv/
+# generated / non-redistributable media (see docs/ASSET_LIBRARY.md)
+examples/*/public/audio/*.wav
+examples/*/public/img/*
+!examples/*/public/img/README.md
