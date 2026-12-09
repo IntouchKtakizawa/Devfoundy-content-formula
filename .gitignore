@@ -13,3 +13,4 @@ examples/*/public/img/*
 carousel/output/*/html/
 carousel/output/*/@2x/
 carousel/output/*-template/
+production/public/audio/*.wav

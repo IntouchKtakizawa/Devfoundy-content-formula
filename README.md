@@ -14,7 +14,7 @@ true motion blur, kinetic typography, original score).
 ## Contents for Upload
 
 - [README](contents-for-upload/README.md)
-- [December 2026](contents-for-upload/december-2026/README.md)
+- [December 2026](contents-for-upload/december-2026/)
 
 ## What is in here
 

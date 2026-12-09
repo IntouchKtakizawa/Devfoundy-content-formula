@@ -16,7 +16,11 @@
     "render:original": "npm run music:original && remotion render examples/original-devfoundy-promo/src/index.ts DevFoundyLaunch out/devfoundy-launch.mp4 --public-dir=examples/original-devfoundy-promo/public --props='{\"subsamples\":8,\"overlay\":true,\"audio\":true}' --gl=angle --crf 16 --pixel-format yuv420p --concurrency=4",
     "studio:launch": "remotion studio templates/product-launch/src/index.ts --public-dir=templates/product-launch/public",
     "still:launch": "node scripts/stills.mjs --entry templates/product-launch/src/index.ts --comp ProductLaunch --public-dir templates/product-launch/public --out out/launch-stills",
-    "render:launch": "remotion render templates/product-launch/src/index.ts ProductLaunch out/product-launch.mp4 --public-dir=templates/product-launch/public --props='{\"subsamples\":8,\"overlay\":true}' --gl=angle --crf 16 --pixel-format yuv420p --concurrency=4"
+    "render:launch": "remotion render templates/product-launch/src/index.ts ProductLaunch out/product-launch.mp4 --public-dir=templates/product-launch/public --props='{\"subsamples\":8,\"overlay\":true}' --gl=angle --crf 16 --pixel-format yuv420p --concurrency=4",
+    "prod:registry": "node production/scripts/gen-registry.mjs",
+    "prod:audio": "node production/scripts/audio.mjs",
+    "prod:studio": "node production/scripts/gen-registry.mjs && remotion studio production/src/index.ts --public-dir=production/public",
+    "prod:typecheck": "node production/scripts/gen-registry.mjs && tsc --noEmit -p production/tsconfig.json"
   },
   "dependencies": {
     "@remotion/bundler": "4.0.549",
