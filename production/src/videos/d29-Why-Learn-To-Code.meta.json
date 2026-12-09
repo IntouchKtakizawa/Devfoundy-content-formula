@@ -1,0 +1,8 @@
+{
+  "id": "d29", "day": 29, "date": "2026-12-29", "slug": "Why-Learn-To-Code",
+  "title": "Why learning to code is valuable", "category": "Developer Culture", "style": "Motivational explainer",
+  "duration": 36, "bpm": 120, "root": 46, "mode": "major", "accent": "#7fd1b9", "seed": 29,
+  "energy": [[0, 0.6], [26, 0.85], [32, 0.45]],
+  "hits": [3, 8, 9.5, 13, 18, 22, 26, 32],
+  "ticks": [0.5, 1, 1.5, 2, 4, 4.5, 5, 5.5, 6, 6.5, 7, 10, 10.5, 11, 11.5, 14, 14.5, 15, 15.5, 16, 16.5, 19, 19.5, 20, 20.5, 23, 23.5, 24, 24.5, 27, 27.5, 28, 28.5, 29, 29.5, 30]
+}

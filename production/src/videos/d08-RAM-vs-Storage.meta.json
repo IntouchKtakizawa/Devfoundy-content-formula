@@ -1,0 +1,7 @@
+{
+  "id": "d08", "day": 8, "date": "2026-12-08", "slug": "RAM-vs-Storage",
+  "title": "RAM vs storage", "category": "Computer Science", "style": "Premium 3D comparison",
+  "duration": 43.125, "bpm": 96, "root": 40, "mode": "phrygian", "accent": "#7fd1b9", "seed": 8,
+  "hits": [3.125, 9.375, 16.25, 21.875, 30, 35, 37.5, 39.375],
+  "ticks": [0.625, 1.25, 1.875, 4.375, 5, 5.625, 6.25, 7.5, 10, 11.25, 12.5, 13.75, 14.375, 17.5, 18.75, 20, 22.5, 24.375, 26.25, 28.125, 28.75, 31.25, 32.5, 33.75, 36.25, 36.9]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "d10", "day": 10, "date": "2026-12-10", "slug": "How-Search-Engines-Work",
+  "title": "How search engines work", "category": "Technology", "style": "Animated explainer",
+  "duration": 42, "bpm": 120, "root": 44, "mode": "major", "accent": "#c7db7b", "seed": 10,
+  "hits": [3, 9, 15, 23, 29, 34, 38],
+  "ticks": [0.5, 1, 1.5, 2, 4, 4.5, 5, 5.5, 6, 6.5, 7, 7.5, 10, 11.5, 13, 14, 16, 17, 18, 19, 20, 21, 24, 25, 26, 30, 31, 32, 33, 35, 36, 36.5, 37]
+}

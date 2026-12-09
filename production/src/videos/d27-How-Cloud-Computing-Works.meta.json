@@ -1,0 +1,7 @@
+{
+  "id": "d27", "day": 27, "date": "2026-12-27", "slug": "How-Cloud-Computing-Works",
+  "title": "How cloud computing works", "category": "Computer Science", "style": "Premium 3D",
+  "duration": 42, "bpm": 120, "root": 43, "mode": "lydian", "accent": "#8fb7ef", "seed": 27,
+  "hits": [3, 8, 13, 14.5, 18, 23, 28, 30, 32, 38],
+  "ticks": [0.5, 1, 1.5, 2, 4, 4.5, 5, 9, 9.5, 10, 11, 14, 14.5, 15, 16, 19, 19.5, 20, 20.5, 21, 24, 24.5, 25, 26, 29, 29.5, 31, 33, 34, 35, 36, 38.5, 39]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "d25", "day": 25, "date": "2026-12-25", "slug": "Christmas-Lights-Technology",
+  "title": "The technology behind Christmas lights", "category": "Technology Fun Facts", "style": "Festive fun fact",
+  "duration": 30, "bpm": 120, "root": 50, "mode": "lydian", "accent": "#fb633e", "seed": 25,
+  "hits": [3, 6, 9, 10, 12, 15, 17.5, 20, 26],
+  "ticks": [0.5, 1, 1.5, 2, 4, 4.5, 5, 7, 7.5, 8, 10.5, 11, 13, 13.5, 14, 16, 16.5, 17, 18, 18.5, 19, 21, 21.5, 22, 22.5, 23, 24, 24.5, 25]
+}

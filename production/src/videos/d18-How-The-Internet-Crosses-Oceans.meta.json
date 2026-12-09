@@ -1,0 +1,7 @@
+{
+  "id": "d18", "day": 18, "date": "2026-12-18", "slug": "How-The-Internet-Crosses-Oceans",
+  "title": "How the internet crosses oceans", "category": "Interactive Educational Concepts", "style": "Cinematic explainer",
+  "duration": 40, "bpm": 96, "root": 40, "mode": "minor", "accent": "#8fb7ef", "seed": 18,
+  "hits": [3.125, 8.125, 12.5, 16.875, 21.25, 25.625, 30, 36.25],
+  "ticks": [0.625, 1.25, 1.875, 3.75, 4.375, 5, 6.25, 8.75, 9.375, 10, 10.625, 13.125, 13.75, 14.375, 17.5, 18.125, 18.75, 19.375, 22.5, 23.75, 26.25, 26.875, 27.5, 28.125, 31.25, 32.5, 33.75]
+}
