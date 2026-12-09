@@ -1,0 +1,185 @@
+/* DevFoundy carousel design system.
+   Tokens are lifted from the Academy site (academy/assets/css/tokens.css).
+   Canvas: 1080 x 1350 (4:5). Spacing grid: 8px. Safe margin: 88px. */
+
+:root {
+  /* canvas */
+  --w: 1080px;
+  --h: 1350px;
+  --m: 88px;
+
+  /* brand colour */
+  --night: #0d0c11;
+  --night-2: #1a191e;
+  --night-line: #524e57;
+  --paper: #faf8f1;
+  --surface: #fffdf6;
+  --panel: #eeece3;
+  --ink: #212023;
+  --ink-soft: #3a383d;
+  --muted: #5c585b;
+  --line: #cbc7bc;
+  --blue: #3339a9;
+  --blue-deep: #292e93;
+  --blue-ink: #14177a;
+  --lavender: #c0bbff;
+  --orange: #fb633e;
+  --orange-soft: #ffb482;
+  --cream: #f7f2e4;
+
+  /* school colours */
+  --s-ai: #ae9de9;
+  --s-programming: #c7db7b;
+  --s-cs: #8fb7ef;
+  --s-creative: #f398aa;
+  --s-professional: #f2c36b;
+  --s-education: #7fd1b9;
+
+  /* type */
+  --font-sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+
+  /* type scale (px at 1080 wide) */
+  --fs-mega: 440px;
+  --fs-display: 128px;
+  --fs-h1: 112px;
+  --fs-h2: 96px;
+  --fs-h3: 72px;
+  --fs-lead: 44px;
+  --fs-body: 38px;
+  --fs-label: 24px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: var(--w); height: var(--h); background: #000; }
+body { -webkit-font-smoothing: antialiased; text-rendering: geometricPrecision; font-family: var(--font-sans); }
+
+/* ---------- slide shell ---------- */
+.slide {
+  position: relative;
+  width: var(--w);
+  height: var(--h);
+  overflow: hidden;
+  background: var(--bg);
+  color: var(--fg);
+  isolation: isolate;
+}
+
+.theme-night {
+  --bg: var(--night);
+  --fg: var(--cream);
+  --fg-soft: #d8d3c6;
+  --muted: #a39ea8;
+  --accent: var(--lavender);
+  --rule: #34313a;
+  --chip-bg: #1a191e;
+}
+.theme-paper {
+  --bg: var(--paper);
+  --fg: var(--ink);
+  --fg-soft: var(--ink-soft);
+  --muted: #5c585b;
+  --accent: var(--blue);
+  --rule: #d9d5c9;
+  --chip-bg: #fffdf6;
+}
+.theme-blue {
+  --bg: var(--blue-deep);
+  --fg: var(--cream);
+  --fg-soft: #e4e1f7;
+  --muted: #c9c5f5;
+  --accent: var(--lavender);
+  --rule: #4a50c0;
+  --chip-bg: #232884;
+}
+
+/* backgrounds ---------------------------------------------------- */
+.bg { position: absolute; inset: 0; z-index: -1; }
+.bg::before, .bg::after { content: ""; position: absolute; inset: 0; }
+.theme-night .bg::before {
+  background:
+    radial-gradient(900px 760px at 96% -6%, rgba(51, 57, 169, .46), transparent 62%),
+    radial-gradient(760px 640px at -8% 104%, rgba(251, 99, 62, .13), transparent 62%),
+    radial-gradient(520px 420px at 50% 62%, rgba(192, 187, 255, .05), transparent 70%);
+}
+.theme-paper .bg::before {
+  background:
+    radial-gradient(900px 700px at 100% 0%, rgba(192, 187, 255, .38), transparent 60%),
+    radial-gradient(800px 620px at 0% 100%, rgba(255, 180, 130, .30), transparent 62%);
+}
+.theme-blue .bg::before {
+  background:
+    radial-gradient(900px 800px at 6% -8%, rgba(120, 128, 255, .42), transparent 62%),
+    radial-gradient(900px 760px at 100% 108%, rgba(14, 16, 90, .65), transparent 62%);
+}
+/* fine dot grid */
+.bg::after {
+  background-image: radial-gradient(currentColor 1.2px, transparent 1.6px);
+  background-size: 36px 36px;
+  background-position: 18px 18px;
+  opacity: .10;
+  color: var(--fg);
+  -webkit-mask-image: linear-gradient(180deg, #000 0%, transparent 70%);
+  mask-image: linear-gradient(180deg, #000 0%, transparent 70%);
+}
+/* film grain, deterministic (feTurbulence seed fixed) */
+.grain {
+  position: absolute; inset: 0; z-index: 50; pointer-events: none;
+  opacity: .085; mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' seed='7' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .5  0 0 0 0 .5  0 0 0 0 .5  0 0 0 .9 0'/></filter><rect width='300' height='300' filter='url(%23n)'/></svg>");
+}
+
+/* ---------- chrome: lockup, counter, progress, swipe ---------- */
+.chrome-top {
+  position: absolute; left: var(--m); right: var(--m); top: 64px;
+  display: flex; align-items: center; justify-content: space-between; z-index: 40;
+}
+.lockup { display: flex; align-items: center; gap: 14px; }
+.wordmark { font: 700 34px/1 var(--font-sans); letter-spacing: -.045em; color: var(--fg); }
+.wordmark i { font-style: normal; color: var(--orange); }
+.badge {
+  font: 500 var(--fs-label)/1 var(--font-mono); letter-spacing: .14em; text-transform: uppercase;
+  color: var(--fg-soft); border: 1.5px solid currentColor; padding: 7px 10px 6px; border-radius: 3px; opacity: .85;
+}
+.counter { font: 500 var(--fs-label)/1 var(--font-mono); letter-spacing: .12em; color: var(--muted); }
+.counter b { color: var(--fg); font-weight: 500; }
+
+.chrome-bottom {
+  position: absolute; left: var(--m); right: var(--m); bottom: 64px; height: 48px;
+  display: flex; align-items: center; justify-content: space-between; z-index: 40;
+}
+.ticks { display: flex; gap: 8px; align-items: center; }
+.tick { height: 5px; width: 28px; border-radius: 3px; background: var(--fg); opacity: .22; }
+.tick.on { width: 64px; background: var(--accent); opacity: 1; }
+.tick.done { opacity: .5; }
+.swipe { display: flex; align-items: center; gap: 16px; font: 500 var(--fs-label)/1 var(--font-mono); letter-spacing: .16em; text-transform: uppercase; color: var(--fg-soft); }
+.swipe .arrow {
+  width: 56px; height: 56px; border-radius: 50%; display: grid; place-items: center;
+  border: 1.5px solid var(--fg); color: var(--fg); opacity: .9;
+}
+.swipe .arrow svg { width: 24px; height: 24px; }
+.swipe.final { color: var(--fg); }
+
+/* ---------- shared type ---------- */
+.eyebrow {
+  display: flex; align-items: center; gap: 14px;
+  font: 500 var(--fs-label)/1.2 var(--font-mono); letter-spacing: .16em; text-transform: uppercase; color: var(--muted);
+}
+.eyebrow .mark { width: 26px; height: 26px; flex: none; }
+.h {
+  font-family: var(--font-sans); font-weight: 700; letter-spacing: -.048em; line-height: .94; color: var(--fg);
+}
+.h .ln { display: block; white-space: nowrap; }
+.h em, .body em, .lead em {
+  font-family: var(--font-serif); font-style: italic; font-weight: 400; letter-spacing: -.03em; color: var(--accent);
+}
+.h s { text-decoration-thickness: .06em; text-decoration-color: var(--orange); text-decoration-skip-ink: none; color: var(--muted); }
+.body, .lead { font-family: var(--font-sans); font-weight: 400; color: var(--fg-soft); letter-spacing: -.012em; }
+.body { font-size: var(--fs-body); line-height: 1.34; }
+.lead { font-size: var(--fs-lead); line-height: 1.24; }
+.mono { font-family: var(--font-mono); letter-spacing: .12em; text-transform: uppercase; }
+
+.abs { position: absolute; }
+.visual { position: absolute; z-index: 5; }
+.visual svg { display: block; overflow: visible; }

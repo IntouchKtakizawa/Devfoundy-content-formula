@@ -1,0 +1,5 @@
+node_modules/
+.DS_Store
+carousel/output/*/html/
+carousel/output/*/@2x/
+carousel/output/*-template/

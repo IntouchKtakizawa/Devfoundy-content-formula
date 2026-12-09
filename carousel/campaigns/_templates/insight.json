@@ -1,0 +1,21 @@
+{
+  "id": "insight-template",
+  "topic": "Write code for the next reader",
+  "type": "insight",
+  "brand": { "badge": "Academy", "url": "devfoundyacadamy.is-cool.dev", "finalCue": "Link in bio" },
+  "direction": { "mood": "Editorial and technical. Night slides lead, one paper slide for rhythm." },
+  "slides": [
+    { "id": "hook", "layout": "hook", "theme": "night", "eyebrow": "Developer insight", "title": "Write code\nfor the next\n*reader.*", "visual": { "type": "extruded-mark", "box": { "x": 0, "y": 690, "w": 1080, "h": 540 } } },
+    { "id": "code", "layout": "code", "theme": "night", "eyebrow": "Tip 01", "title": "Name the\n*intent.*", "body": "Say what it is for, not how it works.",
+      "visual": { "type": "code-window", "file": "users.js", "code": ["// before", "const d = u.filter(x => x.a)", "", "// after", "const activeUsers = users", "  .filter(user => user.isActive)"] } },
+    { "id": "habits", "layout": "list", "theme": "paper", "eyebrow": "Three habits", "title": "Small habits,\n*big* clarity.",
+      "items": [
+        { "title": "Name things plainly", "text": "A good name removes a comment." },
+        { "title": "Keep functions small", "text": "One job each, easy to test." },
+        { "title": "Delete dead code", "text": "Version control remembers it for you." }
+      ] },
+    { "id": "quote", "layout": "quote", "theme": "blue", "eyebrow": "Remember", "title": "Clever code is\na *loan* you\nrepay later." },
+    { "id": "cta", "layout": "cta", "theme": "night", "title": "Keep\n*learning.*", "lead": "More practical lessons on DevFoundy Academy.", "button": "Link in bio", "visual": { "type": "extruded-mark" } }
+  ],
+  "caption": { "hook": "Write code for the next reader.", "paragraphs": ["Three habits that make code easier to read, review and change."], "cta": "More practical lessons: link in bio.", "hashtags": ["DevFoundy", "CleanCode", "Programming", "LearnToCode"] }
+}

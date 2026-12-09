@@ -1,0 +1,14 @@
+{
+  "id": "promo-template",
+  "topic": "Promotional campaign",
+  "type": "promo",
+  "brand": { "badge": "Academy", "url": "devfoundyacadamy.is-cool.dev", "finalCue": "Link in bio" },
+  "direction": { "mood": "Bold and direct. Big numerals, strong CTA." },
+  "slides": [
+    { "id": "hook", "layout": "hook", "theme": "night", "eyebrow": "Offer", "title": "The headline\nthat stops\nthe *scroll.*", "visual": { "type": "slab-stack" } },
+    { "id": "proof", "layout": "stat", "theme": "blue", "eyebrow": "Why it matters", "stat": "54", "title": "*courses.*", "body": "Only use figures that are true today.", "chips": ["programming", "ai", "cs", "creative", "professional", "education"] },
+    { "id": "mission", "layout": "statement", "theme": "paper", "eyebrow": "Our promise", "title": "One clear promise\nin four short\nlines of *copy.*", "visual": { "type": "globe" } },
+    { "id": "cta", "layout": "cta", "theme": "night", "title": "Start\n*today.*", "lead": "Join in a minute.", "visual": { "type": "extruded-mark" } }
+  ],
+  "caption": { "hook": "Hook line.", "paragraphs": ["Body paragraph."], "cta": "Link in bio.", "hashtags": ["DevFoundy"] }
+}

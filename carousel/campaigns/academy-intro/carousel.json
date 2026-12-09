@@ -1,0 +1,81 @@
+{
+  "id": "academy-intro",
+  "topic": "Introducing DevFoundy Academy",
+  "type": "announcement",
+  "brand": {
+    "badge": "Academy",
+    "url": "devfoundyacadamy.is-cool.dev",
+    "fullUrl": "https://devfoundyacadamy.is-cool.dev/",
+    "finalCue": "Link in bio"
+  },
+  "direction": {
+    "mood": "Studio-quality and confident. Dark hero, warm paper and brand-blue slides alternate; depth comes from isometric slabs, perspective cards and extruded type rather than glow or blur."
+  },
+  "slides": [
+    {
+      "id": "hook", "layout": "hook", "theme": "night",
+      "eyebrow": "DevFoundy Academy",
+      "title": "Learning\nto code\nshouldn't be\n*expensive.*",
+      "alt": "Learning to code shouldn't be expensive. A stack of six colour-coded slabs topped by the glowing DevFoundy mark.",
+      "visual": { "type": "slab-stack" }
+    },
+    {
+      "id": "intro", "layout": "intro", "theme": "paper",
+      "eyebrow": "Introducing",
+      "title": "Meet\nDevFoundy\n*Academy.*",
+      "body": "A platform built to make technical education more accessible.",
+      "alt": "Meet DevFoundy Academy, a platform built to make technical education more accessible. Three course cards fanned in perspective.",
+      "visual": {
+        "type": "course-cards",
+        "cards": [
+          { "school": "creative", "title": "UI/UX Design Fundamentals" },
+          { "school": "programming", "title": "JavaScript Fundamentals" },
+          { "school": "ai", "code": "A·01", "title": "AI-Assisted Software Development" }
+        ]
+      }
+    },
+    {
+      "id": "scale", "layout": "stat", "theme": "blue",
+      "eyebrow": "The catalogue",
+      "stat": "50+",
+      "title": "*courses.*",
+      "body": "Explore programming, artificial intelligence, software development and more.",
+      "chips": ["programming", "ai", "cs", "creative", "professional", "education"],
+      "alt": "50+ courses. Explore programming, artificial intelligence, software development and more."
+    },
+    {
+      "id": "philosophy", "layout": "principle", "theme": "night",
+      "eyebrow": "How we teach",
+      "kicker": "Don't just ~memorise.~",
+      "title": "Build.\nExperiment.\n*Understand.*",
+      "alt": "Don't just memorise. Build. Experiment. Understand. Three ascending blocks numbered one to three.",
+      "visual": { "type": "staircase", "steps": ["01", "02", "03"], "colors": ["#c7db7b", "#fb633e", "#c0bbff"] }
+    },
+    {
+      "id": "mission", "layout": "statement", "theme": "paper",
+      "eyebrow": "Our mission",
+      "title": "Making technical\nknowledge more\naccessible to\n*everyone.*",
+      "alt": "Making technical knowledge more accessible to everyone. A wireframe globe with connected nodes and an orbit ring.",
+      "visual": { "type": "globe" }
+    },
+    {
+      "id": "cta", "layout": "cta", "theme": "night",
+      "title": "Your next skill\n*starts here.*",
+      "lead": "Explore DevFoundy Academy.",
+      "button": "Link in bio",
+      "url": "devfoundyacadamy.is-cool.dev",
+      "alt": "Your next skill starts here. Explore DevFoundy Academy. Link in bio. devfoundyacadamy.is-cool.dev",
+      "visual": { "type": "extruded-mark" }
+    }
+  ],
+  "caption": {
+    "hook": "Learning to code shouldn't be expensive.",
+    "paragraphs": [
+      "Meet DevFoundy Academy, a platform built to make technical education more accessible.",
+      "50+ courses across programming, artificial intelligence, software development and more. No memorising for the sake of it: build, experiment and understand.",
+      "Free and open to everyone."
+    ],
+    "cta": "Your next skill starts here. Link in bio: devfoundyacadamy.is-cool.dev",
+    "hashtags": ["DevFoundy", "DevFoundyAcademy", "LearnToCode", "FreeCourses", "TechEducation", "OnlineLearning", "Programming", "ArtificialIntelligence", "SoftwareDevelopment", "ComputerScience", "EdTech", "LearnProgramming"]
+  }
+}

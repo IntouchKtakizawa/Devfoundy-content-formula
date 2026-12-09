@@ -1,0 +1,15 @@
+{
+  "id": "educational-template",
+  "topic": "Topic title goes here",
+  "type": "educational",
+  "brand": { "badge": "Academy", "url": "devfoundyacadamy.is-cool.dev", "finalCue": "Link in bio" },
+  "direction": { "mood": "Clear and teacherly. Alternate night and paper; one hero 3D visual per slide." },
+  "slides": [
+    { "id": "hook", "layout": "hook", "theme": "night", "eyebrow": "Learn", "title": "A question\nthat makes\nyou *curious.*", "visual": { "type": "slab-stack" } },
+    { "id": "steps", "layout": "list", "theme": "paper", "eyebrow": "How it works", "title": "Three steps,\n*one idea.*",
+      "items": [ { "title": "Start small", "text": "One concept at a time." }, { "title": "Try it", "text": "Run it, break it, fix it." }, { "title": "Explain it", "text": "If you can teach it, you know it." } ] },
+    { "id": "principle", "layout": "principle", "theme": "night", "eyebrow": "The takeaway", "kicker": "Not ~theory only.~", "title": "Try.\nFail.\n*Learn.*", "visual": { "type": "staircase", "steps": ["01", "02", "03"] } },
+    { "id": "cta", "layout": "cta", "theme": "night", "title": "Keep\n*going.*", "lead": "Continue on DevFoundy Academy.", "visual": { "type": "extruded-mark" } }
+  ],
+  "caption": { "hook": "Hook line.", "paragraphs": ["Body paragraph."], "cta": "Link in bio.", "hashtags": ["DevFoundy"] }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "devfoundy-carousel",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Config-driven Instagram carousel generator for DevFoundy (HTML/CSS templates rendered to PNG with Playwright).",
+  "scripts": {
+    "build": "node src/cli.mjs build",
+    "academy": "node src/cli.mjs build campaigns/academy-intro/carousel.json",
+    "new": "node src/cli.mjs new"
+  },
+  "dependencies": {
+    "playwright-core": "^1.65.2"
+  },
+  "engines": { "node": ">=20" }
+}

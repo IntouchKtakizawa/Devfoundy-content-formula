@@ -1,0 +1,15 @@
+{
+  "id": "announcement-template",
+  "topic": "Introducing a new thing",
+  "type": "announcement",
+  "brand": { "badge": "Academy", "url": "devfoundyacadamy.is-cool.dev", "finalCue": "Link in bio" },
+  "direction": { "mood": "Confident launch. Dark hero, one blue stat slide, orange CTA." },
+  "slides": [
+    { "id": "hook", "layout": "hook", "theme": "night", "eyebrow": "New", "title": "Something\nnew is\n*here.*", "visual": { "type": "extruded-mark", "box": { "x": 0, "y": 690, "w": 1080, "h": 540 } } },
+    { "id": "meet", "layout": "intro", "theme": "paper", "eyebrow": "Introducing", "title": "Meet\nThe Thing\n*Name.*", "body": "One sentence on what it is and who it helps.",
+      "visual": { "type": "course-cards", "cards": [ { "school": "programming", "kind": "Feature", "title": "Feature one" }, { "school": "cs", "kind": "Feature", "title": "Feature two" }, { "school": "ai", "kind": "Feature", "code": "NEW", "title": "Headline feature" } ] } },
+    { "id": "number", "layout": "stat", "theme": "blue", "eyebrow": "By the numbers", "stat": "12", "title": "*new things.*", "body": "One line that explains the number.", "chips": ["ai", "programming", "cs", "creative", "professional", "education"] },
+    { "id": "cta", "layout": "cta", "theme": "night", "title": "Try it\n*today.*", "lead": "Available now.", "visual": { "type": "extruded-mark" } }
+  ],
+  "caption": { "hook": "Hook line.", "paragraphs": ["Body paragraph."], "cta": "Link in bio.", "hashtags": ["DevFoundy"] }
+}
