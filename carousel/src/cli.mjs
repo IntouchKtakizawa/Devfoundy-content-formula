@@ -45,10 +45,10 @@ async function build(cfgPath, o) {
   if (problems.length) { console.error("Config problems:\n - " + problems.join("\n - ")); process.exit(2); }
 
   const out = path.join(root, "output", config.id);
-  fs.rmSync(out, { recursive: true, force: true });
+  const only = o.only ? String(o.only).split(",").map(Number) : null;
+  if (!only) fs.rmSync(out, { recursive: true, force: true }); // partial rebuilds keep the other slides
   for (const d of ["html", "@2x"]) fs.mkdirSync(path.join(out, d), { recursive: true });
   const scales = o.scale ? [1, Number(o.scale)] : [1];
-  const only = o.only ? String(o.only).split(",").map(Number) : null;
 
   const browser = await launch();
   const report = [];
@@ -76,8 +76,8 @@ async function build(cfgPath, o) {
     }
     await ctx.close();
   }
-  if (scales.length === 1) fs.rmSync(path.join(out, "@2x"), { recursive: true, force: true });
-  fs.writeFileSync(path.join(out, "qa-report.json"), JSON.stringify(report, null, 2));
+  if (scales.length === 1 && fs.existsSync(path.join(out, "@2x")) && fs.readdirSync(path.join(out, "@2x")).length === 0) fs.rmSync(path.join(out, "@2x"), { recursive: true, force: true });
+  if (!only) fs.writeFileSync(path.join(out, "qa-report.json"), JSON.stringify(report, null, 2));
   if (!only) {
     writeCaption(config, out);
     await writePreview(config, out, browser, slideName);

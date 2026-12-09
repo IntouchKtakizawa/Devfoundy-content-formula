@@ -4,7 +4,7 @@ Learning to code shouldn't be expensive.
 
 Meet DevFoundy Academy, a platform built to make technical education more accessible.
 
-50+ courses across programming, artificial intelligence, software development and more. No memorising for the sake of it: build, experiment and understand.
+50+ courses. Explore programming, artificial intelligence, software development and more. Don't just memorise: build, experiment, understand.
 
 Free and open to everyone.
 
