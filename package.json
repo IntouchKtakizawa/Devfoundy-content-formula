@@ -1,0 +1,36 @@
+{
+  "name": "devfoundy-content-formula",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "DevFoundy's reusable toolkit for premium, deterministic 3D promo videos (Remotion + three.js).",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "check:docs": "node scripts/check-doc-paths.mjs",
+    "studio:original": "remotion studio examples/original-devfoundy-promo/src/index.ts --public-dir=examples/original-devfoundy-promo/public",
+    "music:original": "python3 scripts/music.py examples/original-devfoundy-promo/public/audio/devfoundy-theme.wav",
+    "still:original": "node scripts/stills.mjs --entry examples/original-devfoundy-promo/src/index.ts --comp DevFoundyLaunch --public-dir examples/original-devfoundy-promo/public --out out/stills",
+    "render:original": "npm run music:original && remotion render examples/original-devfoundy-promo/src/index.ts DevFoundyLaunch out/devfoundy-launch.mp4 --public-dir=examples/original-devfoundy-promo/public --props='{\"subsamples\":8,\"overlay\":true,\"audio\":true}' --gl=angle --crf 16 --pixel-format yuv420p --concurrency=4",
+    "studio:launch": "remotion studio templates/product-launch/src/index.ts --public-dir=templates/product-launch/public",
+    "still:launch": "node scripts/stills.mjs --entry templates/product-launch/src/index.ts --comp ProductLaunch --public-dir templates/product-launch/public --out out/launch-stills",
+    "render:launch": "remotion render templates/product-launch/src/index.ts ProductLaunch out/product-launch.mp4 --public-dir=templates/product-launch/public --props='{\"subsamples\":8,\"overlay\":true}' --gl=angle --crf 16 --pixel-format yuv420p --concurrency=4"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.549",
+    "@remotion/cli": "4.0.549",
+    "@remotion/renderer": "4.0.549",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.549",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.187.0",
+    "typescript": "^7.0.2"
+  }
+}
