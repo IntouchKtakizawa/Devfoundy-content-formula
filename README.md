@@ -11,6 +11,11 @@ true motion blur, kinetic typography, original score).
 
 **If you are a Claude agent, read [`CLAUDE.md`](CLAUDE.md) first.**
 
+## Contents for Upload
+
+- [README](contents-for-upload/README.md)
+- [December 2026](contents-for-upload/december-2026/README.md)
+
 ## What is in here
 
 | Path | What it is | Status |
