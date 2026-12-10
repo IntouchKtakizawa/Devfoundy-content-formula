@@ -54,4 +54,4 @@ node examples/stagewrite-trailer/scripts/render.mjs StageWriteTrailer out/sw/Sta
 node examples/stagewrite-trailer/scripts/render.mjs StageWriteTrailerVertical out/sw/StageWrite-Studio-Trailer_9x16.mp4
 ```
 
-`render.mjs` uses system Chrome (the headless shell fails on this machine) with `gl=angle`, 8 motion-blur subsamples and CRF 16. A full render takes about 6 minutes per cut on an Apple Silicon Mac. Set `SUB=1` for a fast draft.
+`render.mjs` uses system Chrome (the headless shell fails on this machine) with `gl=angle`, 8 motion-blur subsamples and CRF 16. A full render takes about 6 minutes per cut on an Apple Silicon Mac. Full renders go in 600-frame chunks, each retried up to three times, so one Chrome stall costs a chunk rather than the film. Both scripts delete their ~550 MB temporary webpack bundle when they finish; Remotion does not. Set `SUB=1` for a fast draft.

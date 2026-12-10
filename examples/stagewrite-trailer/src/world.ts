@@ -657,7 +657,8 @@ export class TrailerWorld implements SceneWorld {
     const newFrame = fk !== this.lastPaint;
 
     // R1 staff + notes
-    const staffO = smooth(inv(0.0, 1.6, t)) * (1 - smooth(inv(14.6, 16.2, t)));
+    // gone by 15.5 s: the camera passes through the staff plane (z = 0, top line at y 0.54) at ~15.75 s
+    const staffO = smooth(inv(0.0, 1.6, t)) * (1 - smooth(inv(14.4, 15.5, t)));
     this.staff.forEach((m, i) => {
       (m.material as THREE.MeshBasicMaterial).opacity = staffO * 0.55;
       m.visible = staffO > 0.003;
@@ -665,7 +666,7 @@ export class TrailerWorld implements SceneWorld {
     });
     this.notes.forEach((n) => {
       const k = inv(n.at - 0.05, n.at + 0.55, t);
-      const fade = 1 - smooth(inv(14.6, 16.0, t));
+      const fade = 1 - smooth(inv(14.4, 15.5, t));
       const mat = n.mesh.material as THREE.MeshBasicMaterial;
       mat.opacity = smooth(clamp(k * 3)) * fade;
       n.mesh.visible = mat.opacity > 0.003;

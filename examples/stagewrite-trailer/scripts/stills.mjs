@@ -1,6 +1,7 @@
 // Stills for QA: node examples/stagewrite-trailer/scripts/stills.mjs <comp> <outDir> <seconds...>   (env SUB=subsamples, GL=angle)
 import { bundle } from "@remotion/bundler";
 import { openBrowser, renderStill, selectComposition } from "@remotion/renderer";
+import fs from "node:fs";
 import path from "node:path";
 const here = import.meta.dirname;
 const [comp, outDir, ...secs] = process.argv.slice(2);
@@ -17,3 +18,5 @@ for (const s of secs) {
   console.log("t", s, ((Date.now() - t0) / 1000).toFixed(1) + "s");
 }
 await browser.close({ silent: true });
+// each bundle is ~550 MB in the system temp folder and Remotion never removes it
+fs.rmSync(serveUrl, { recursive: true, force: true });

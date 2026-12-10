@@ -78,23 +78,25 @@ The StageWrite card on `projects.html` now opens with a poster and a play button
 
 ## Verification (10 December 2026)
 
-Both cuts were rendered in full (3600 frames each, 8 motion-blur subsamples; about 6 minutes per cut) and inspected end to end.
+Both cuts were rendered in full (3600 frames each, 8 motion-blur subsamples; about 6 minutes per cut, rendered in 600-frame chunks that are joined without re-encoding) and inspected end to end.
 
 | Check | 16:9 master | 9:16 master |
 |---|---|---|
 | Spec | 1920×1080, 60 fps, H.264, AAC 48 kHz stereo, 60.0 s | 1080×1920, 60 fps, H.264, AAC 48 kHz stereo, 60.0 s |
 | Frame contact sheets (every 1.25 s / 2.5 s) | Pass | Pass |
 | `production/scripts/glitch-scan.mjs` | Clean | Clean |
-| `examples/stagewrite-trailer/scripts/flicker-scan.py` (per-tile single-frame dropouts) | No dropouts; flagged frames reviewed, all fast camera motion, flashes or cuts | Same |
+| `examples/stagewrite-trailer/scripts/flicker-scan.py` (per-tile single-frame dropouts) | No dropouts; flagged frames reviewed: fast tunnel motion, the 42.2 s whip and flash | Same |
 | `production/scripts/tile-scan-mp4.sh` | Flags only intentionally dark frames (fade-in, the dark beat before the reveal, the 45 s drop, the 53 s dip) | — |
-| Audio sync against the mix | 0 ms offset (cross-correlation at 20–22 s) | Same mix |
-| Audio level | Peak −1.2 dBFS; hits measured at 8.0, 26.0 and 56.5 s; −27 dBFS in the drop | Peak −1.0 dBFS, RMS −16.8 dBFS |
+| Audio sync against the mix | 0 ms offset (cross-correlation at 5, 20 and 50 s) | Same mix |
+| Audio level | Peak −0.6 dBFS; hits measured at 8.0, 26.0 and 56.5 s; −27 dBFS in the drop | Peak −1.0 dBFS, RMS −16.8 dBFS |
 
 **A bug found and fixed in QA.** The first full renders dropped supers on single frames (for example "Imagine." vanished on alternate frames at 41.8 s). It happened with one render tab as well as four, and on different frames each run, so it was not a timing or font problem: the per-letter `translate3d`/`rotateX` transforms promoted every letter to its own GPU layer, and headless Chrome sometimes took the frame before those layers had rasterised. The repo's glitch scan averages the whole frame and missed it. The letters now use an equivalent 2D transform (vertical squash for the tilt, a small shrink for the push-back), two test renders of the same range now match frame for frame, and `examples/stagewrite-trailer/scripts/flicker-scan.py` was added to catch local single-frame losses.
 
-**Upload copy.** `contents-for-upload/december-2026/2026-12-10_StageWrite-Studio-Trailer.mp4` is a re-encode of the vertical master: limited-range yuv420p, bt709 tags, CRF 19 (41.5 MB). `production/scripts/qa-video.mjs` passes it on resolution, codec, pixel format, colour tags, audio, duration and size. Two of its checks fail by design: `fps30` (the brief asks for 60 fps, which Reels, Shorts and TikTok accept) and `no_black_frames` (the hard cut to black at 45 s is part of the edit). It was copied by hand rather than through `publish-videos.mjs`, which only takes files whose QA passes in full. December 10 is already the calendar slot for "How Search Engines Work"; the trailer is an extra post, not a replacement.
+**A second artefact found in QA.** At 15.75 s the camera passes through the plane of the opening staff while the staff is still fading out, and the top line smeared across the lens as a grey band for three frames. The staff and notes now finish fading by 15.5 s, before the camera arrives. Both cuts were re-rendered after this fix, and every figure in this section comes from those final renders.
 
-**Web encodes.** 1080p60 MP4 (H.264, CRF 22 capped at 3 Mbit/s, 21.5 MB), 720p60 MP4 (10 MB), 1080p60 WebM (VP9 + Opus), and a 1280×720 poster (42 KB). All are limited range with bt709 tags; MP4s use fast start.
+**Upload copy.** `contents-for-upload/december-2026/2026-12-10_StageWrite-Studio-Trailer.mp4` is a re-encode of the vertical master: limited-range yuv420p, bt709 tags, CRF 19 (41.7 MB). `production/scripts/qa-video.mjs` passes it on resolution, codec, pixel format, colour tags, audio, duration and size. Two of its checks fail by design: `fps30` (the brief asks for 60 fps, which Reels, Shorts and TikTok accept) and `no_black_frames` (the hard cut to black at 45 s is part of the edit). It was copied by hand rather than through `publish-videos.mjs`, which only takes files whose QA passes in full. December 10 is already the calendar slot for "How Search Engines Work"; the trailer is an extra post, not a replacement.
+
+**Web encodes.** 1080p60 MP4 (H.264, CRF 22 capped at 3 Mbit/s, 22.7 MB), 720p60 MP4 (10.2 MB), 1080p60 WebM (VP9 + Opus, 15.0 MB), and a 1280×720 poster (42 KB). All are limited range with bt709 tags; MP4s use fast start.
 
 ## Remaining notes
 
