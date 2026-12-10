@@ -1,0 +1,420 @@
+{
+ "id": "dec26-02-how-the-internet-works",
+ "topic": "How the internet actually works",
+ "type": "educational",
+ "brand": {
+  "badge": "Academy",
+  "url": "devfoundyacadamy.is-cool.dev",
+  "fullUrl": "https://devfoundyacadamy.is-cool.dev/",
+  "finalCue": "Link in bio"
+ },
+ "direction": {
+  "mood": "Dark hero, then paper, blue and night alternate."
+ },
+ "slides": [
+  {
+   "id": "hook",
+   "layout": "hook",
+   "theme": "night",
+   "eyebrow": "How the internet works",
+   "title": "What happens\nwhen you\nopen a\n*website?*",
+   "alt": "What happens when you open a website? A route of four boxes from your device through a router and ISP to a web server, with small packets travelling along it.",
+   "visual": {
+    "type": "flow",
+    "dir": "zigzag",
+    "size": 38,
+    "nh": 104,
+    "box": {
+     "x": 88,
+     "y": 740,
+     "w": 904,
+     "h": 470
+    },
+    "items": [
+     {
+      "label": "You",
+      "color": "lavender",
+      "w": 150
+     },
+     {
+      "label": "Router",
+      "color": "programming",
+      "w": 190
+     },
+     {
+      "label": "ISP",
+      "color": "professional",
+      "w": 150
+     },
+     {
+      "label": "Server",
+      "color": "creative",
+      "w": 190
+     }
+    ],
+    "packets": {
+     "0": [
+      0.5
+     ],
+     "1": [
+      0.35,
+      0.7
+     ],
+     "2": [
+      0.5
+     ]
+    },
+    "pad": 20
+   }
+  },
+  {
+   "id": "dns",
+   "layout": "diagram",
+   "theme": "paper",
+   "eyebrow": "The address",
+   "title": "Names become\n*addresses.*",
+   "body": "Computers find each other by IP address. DNS first looks up the address of a domain name.",
+   "alt": "Names become addresses. The name example.com goes to a DNS lookup, which returns the example IP address 192.0.2.1.",
+   "visual": {
+    "type": "flow",
+    "dir": "column",
+    "size": 42,
+    "nh": 130,
+    "items": [
+     {
+      "label": "example.com",
+      "sub": "domain name",
+      "color": "lavender",
+      "w": 640
+     },
+     {
+      "label": "DNS lookup",
+      "sub": "the internet's phone book",
+      "color": "professional",
+      "w": 640
+     },
+     {
+      "label": "192.0.2.1",
+      "sub": "IP address (example)",
+      "color": "cs",
+      "w": 640
+     }
+    ],
+    "box": {
+     "x": 88,
+     "y": 605,
+     "w": 904,
+     "h": 625
+    }
+   }
+  },
+  {
+   "id": "request",
+   "layout": "diagram",
+   "theme": "blue",
+   "eyebrow": "The request",
+   "title": "Your browser\nasks a *server.*",
+   "body": "A server is a computer that stores a site. Your browser sends a request, and the server sends back a response.",
+   "alt": "Your browser asks a server. A browser box and a server box joined by a two-way arrow labelled request and response.",
+   "visual": {
+    "type": "diagram",
+    "nodes": [
+     {
+      "id": "a",
+      "x": 170,
+      "y": 312.5,
+      "w": 280,
+      "h": 200,
+      "label": "Browser",
+      "sub": "your device",
+      "color": "lavender",
+      "size": 44
+     },
+     {
+      "id": "b",
+      "x": 734,
+      "y": 312.5,
+      "w": 280,
+      "h": 200,
+      "label": "Server",
+      "sub": "stores the site",
+      "color": "programming",
+      "size": 44
+     }
+    ],
+    "edges": [
+     {
+      "from": "a",
+      "to": "b",
+      "both": true,
+      "label": "request",
+      "label2": "response",
+      "dy": -26
+     }
+    ],
+    "box": {
+     "x": 88,
+     "y": 605,
+     "w": 904,
+     "h": 625
+    }
+   }
+  },
+  {
+   "id": "packets",
+   "layout": "diagram",
+   "theme": "paper",
+   "eyebrow": "The packets",
+   "title": "Data travels\nin *packets.*",
+   "body": "Big files are split into small packets. Each one carries a piece of the data and its destination.",
+   "alt": "Data travels in packets. A file is split into four numbered packets and put back together at the other end.",
+   "visual": {
+    "type": "diagram",
+    "nodes": [
+     {
+      "id": "f1",
+      "x": 130,
+      "y": 312.5,
+      "w": 190,
+      "h": 110,
+      "label": "File",
+      "color": "lavender",
+      "size": 40
+     },
+     {
+      "id": "p1",
+      "x": 452,
+      "y": 102.5,
+      "w": 110,
+      "h": 84,
+      "label": "1",
+      "color": "orange",
+      "size": 44
+     },
+     {
+      "id": "p2",
+      "x": 452,
+      "y": 242.5,
+      "w": 110,
+      "h": 84,
+      "label": "2",
+      "color": "orangeSoft",
+      "size": 44
+     },
+     {
+      "id": "p3",
+      "x": 452,
+      "y": 382.5,
+      "w": 110,
+      "h": 84,
+      "label": "3",
+      "color": "professional",
+      "size": 44
+     },
+     {
+      "id": "p4",
+      "x": 452,
+      "y": 522.5,
+      "w": 110,
+      "h": 84,
+      "label": "4",
+      "color": "programming",
+      "size": 44
+     },
+     {
+      "id": "f2",
+      "x": 774,
+      "y": 312.5,
+      "w": 190,
+      "h": 110,
+      "label": "File",
+      "color": "lavender",
+      "size": 40
+     }
+    ],
+    "edges": [
+     {
+      "from": "f1",
+      "to": "p1"
+     },
+     {
+      "from": "f1",
+      "to": "p2"
+     },
+     {
+      "from": "f1",
+      "to": "p3"
+     },
+     {
+      "from": "f1",
+      "to": "p4"
+     },
+     {
+      "from": "p1",
+      "to": "f2"
+     },
+     {
+      "from": "p2",
+      "to": "f2"
+     },
+     {
+      "from": "p3",
+      "to": "f2"
+     },
+     {
+      "from": "p4",
+      "to": "f2"
+     }
+    ],
+    "texts": [
+     {
+      "x": 130,
+      "y": 422.5,
+      "t": "split"
+     },
+     {
+      "x": 774,
+      "y": 422.5,
+      "t": "rebuilt"
+     }
+    ],
+    "box": {
+     "x": 88,
+     "y": 605,
+     "w": 904,
+     "h": 625
+    }
+   }
+  },
+  {
+   "id": "routers",
+   "layout": "diagram",
+   "theme": "night",
+   "eyebrow": "The route",
+   "title": "Routers pass\nthem *along.*",
+   "body": "Each router forwards a packet towards its destination. Packets from one file can take different routes.",
+   "alt": "Routers pass packets along. A path from your device through a router, your ISP and other networks to a web server.",
+   "visual": {
+    "type": "flow",
+    "dir": "zigzag",
+    "size": 36,
+    "nh": 104,
+    "pad": 10,
+    "items": [
+     {
+      "label": "You",
+      "color": "lavender",
+      "w": 170
+     },
+     {
+      "label": "Router",
+      "color": "programming",
+      "w": 190
+     },
+     {
+      "label": "ISP",
+      "color": "professional",
+      "w": 150
+     },
+     {
+      "label": "Networks",
+      "color": "cs",
+      "w": 230
+     },
+     {
+      "label": "Server",
+      "color": "creative",
+      "w": 190
+     }
+    ],
+    "packets": {
+     "0": [
+      0.5
+     ],
+     "1": [
+      0.3,
+      0.7
+     ],
+     "2": [
+      0.5
+     ],
+     "3": [
+      0.4
+     ]
+    },
+    "box": {
+     "x": 88,
+     "y": 605,
+     "w": 904,
+     "h": 625
+    }
+   }
+  },
+  {
+   "id": "terms",
+   "layout": "list",
+   "theme": "paper",
+   "eyebrow": "Quick glossary",
+   "title": "Four terms\nto *remember*",
+   "items": [
+    {
+     "title": "IP address",
+     "text": "A number that identifies a device on a network."
+    },
+    {
+     "title": "Domain name",
+     "text": "A readable name, like example.com."
+    },
+    {
+     "title": "Packet",
+     "text": "A small chunk of data with a destination."
+    },
+    {
+     "title": "HTTPS",
+     "text": "Browser and server talk over an encrypted link."
+    }
+   ],
+   "compact": true,
+   "alt": "Four terms to *remember*. IP address: A number that identifies a device on a network. Domain name: A readable name, like example.com. Packet: A small chunk of data with a destination. HTTPS: Browser and server talk over an encrypted link."
+  },
+  {
+   "id": "cta",
+   "layout": "cta",
+   "theme": "night",
+   "title": "That's the web,\n*explained.*",
+   "lead": "Keep exploring how technology works.",
+   "button": "Link in bio",
+   "url": "devfoundyacadamy.is-cool.dev",
+   "alt": "That's the web, explained. Keep exploring how technology works. DevFoundy Academy, link in bio.",
+   "visual": {
+    "type": "extruded-mark",
+    "box": {
+     "x": 0,
+     "y": 70,
+     "w": 1080,
+     "h": 440
+    }
+   }
+  }
+ ],
+ "caption": {
+  "hook": "What actually happens when you open a website?",
+  "paragraphs": [
+   "Your browser sends a request, DNS turns a name into an address, the data is split into packets, and routers pass those packets along until they reach the server. Then the response comes back as packets too.",
+   "Four steps, one idea each. Swipe through and save it for later."
+  ],
+  "cta": "Free technology education at DevFoundy Academy. Link in bio: devfoundyacadamy.is-cool.dev",
+  "hashtags": [
+   "DevFoundy",
+   "HowTheInternetWorks",
+   "LearnToCode",
+   "ComputerScience",
+   "Networking",
+   "WebDevelopment",
+   "DNS",
+   "TechExplained",
+   "Programming",
+   "LearnTech"
+  ]
+ }
+}

@@ -63,7 +63,40 @@ function cta(s, ctx) {
 /** List: 3-5 numbered points. */
 function list(s, ctx) {
   const items = (s.items || []).map((it, i) => `<li><span class="n mono">${String(i + 1).padStart(2, "0")}</span><div><h3>${inline(it.title)}</h3>${it.text ? `<p>${inline(it.text)}</p>` : ""}</div></li>`).join("");
-  return `${eyebrow(s)}<div class="stack"><h2 class="h t-list">${lines(s.title)}</h2><ol class="items">${items}</ol></div>`;
+  return `${eyebrow(s)}<div class="stack"><h2 class="h t-list">${lines(s.title)}</h2><ol class="items${s.compact ? " compact" : ""}">${items}</ol></div>`;
+}
+
+
+/** Diagram: headline + short body above a large diagram. Optional ghost number (s.num). */
+function diagram(s, ctx) {
+  return `${eyebrow(s)}${s.num ? `<div class="abs bignum" data-decor aria-hidden="true">${esc(s.num)}</div>` : ""}<div class="stack"><h2 class="h t-diagram">${lines(s.title)}</h2>
+  ${s.body ? `<p class="body b-diagram">${inline(s.body)}</p>` : ""}</div>
+  ${V(s, ctx, { x: 88, y: 620, w: 904, h: 610 })}`;
+}
+
+/** Cards: headline + 2-4 stacked colour-coded cards {tag,title,text,color}. */
+function cards(s, ctx) {
+  const items = (s.items || []).map((it) => `<li style="--c:${esc(cardColor(it.color))}"><span class="tag mono">${esc(it.tag || "")}</span><div><h3>${inline(it.title)}</h3>${it.text ? `<p>${inline(it.text)}</p>` : ""}</div></li>`).join("");
+  return `${eyebrow(s)}<div class="stack"><h2 class="h t-cards">${lines(s.title)}</h2><ul class="cardlist${(s.items || []).length <= 2 ? " roomy" : (s.items || []).length === 3 ? " three" : ""}">${items}</ul></div>
+  ${V(s, ctx, { x: 88, y: 940, w: 904, h: 290 })}`;
+}
+const CARD = { ai: "#ae9de9", programming: "#c7db7b", cs: "#8fb7ef", creative: "#f398aa", professional: "#f2c36b", education: "#7fd1b9", orange: "#fb633e", lavender: "#c0bbff" };
+const cardColor = (c) => CARD[c] || c || "#c0bbff";
+
+/** Myth: struck-through claim, then the precise reality. */
+function myth(s, ctx) {
+  return `${eyebrow(s)}<div class="stack stack-myth"><span class="pill pill-myth mono">${esc(s.mythLabel || "Myth")}</span>
+  <p class="h myth-text">${lines(s.myth)}</p>
+  <span class="pill pill-real mono">${esc(s.realLabel || "Reality")}</span>
+  <h2 class="h t-real">${lines(s.title)}</h2>
+  ${s.body ? `<p class="body b-real">${inline(s.body)}</p>` : ""}</div>
+  ${V(s, ctx, { x: 88, y: 900, w: 904, h: 330 })}`;
+}
+
+/** Timeline: vertical rail of dated events {when,title,text}. */
+function timeline(s, ctx) {
+  const items = (s.items || []).map((it) => `<li><span class="when">${esc(it.when)}</span><div><h3>${inline(it.title)}</h3>${it.text ? `<p>${inline(it.text)}</p>` : ""}</div></li>`).join("");
+  return `${eyebrow(s)}<div class="stack"><h2 class="h t-timeline">${lines(s.title)}</h2><ol class="rail${(s.items || []).length <= 3 ? " roomy" : ""}${(s.items || []).some((i) => String(i.when).length > 5) ? " wide" : ""}">${items}</ol></div>`;
 }
 
 /** Code: developer insight with a tilted editor window. */
@@ -79,4 +112,4 @@ function quote(s, ctx) {
   ${s.by ? `<div class="abs by mono">${esc(s.by)}</div>` : ""}`;
 }
 
-export const LAYOUTS = { hook, intro, stat, principle, statement, cta, list, code, quote };
+export const LAYOUTS = { hook, intro, stat, principle, statement, cta, list, code, quote, diagram, cards, myth, timeline };

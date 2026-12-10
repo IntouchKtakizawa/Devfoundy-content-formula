@@ -1,0 +1,9 @@
+Git is a time machine for your code. GitHub is where you share it.
+
+Git tracks changes as commits. Branches let you try ideas safely. GitHub is a website that hosts Git projects, so they are two different things.
+
+Save this for your first repo.
+
+Git and GitHub is a free course at DevFoundy Academy. Link in bio: devfoundyacadamy.is-cool.dev
+
+#DevFoundy #Git #GitHub #VersionControl #LearnToCode #Programming #SoftwareDevelopment #GitCommands #CodeNewbie #TechEducation

@@ -1,0 +1,316 @@
+{
+ "id": "dec26-09-ai-myths",
+ "topic": "Five myths about AI",
+ "type": "educational",
+ "brand": {
+  "badge": "Academy",
+  "url": "devfoundyacadamy.is-cool.dev",
+  "fullUrl": "https://devfoundyacadamy.is-cool.dev/",
+  "finalCue": "Link in bio"
+ },
+ "direction": {
+  "mood": "Dark hero, then paper, blue and night alternate."
+ },
+ "slides": [
+  {
+   "id": "hook",
+   "layout": "hook",
+   "theme": "night",
+   "eyebrow": "Fact check",
+   "title": "5 myths\nabout *AI.*",
+   "alt": "Five myths about AI. A myth box pointing to a reality box.",
+   "visual": {
+    "type": "diagram",
+    "box": {
+     "x": 88,
+     "y": 560,
+     "w": 904,
+     "h": 640
+    },
+    "nodes": [
+     {
+      "id": "m",
+      "x": 250,
+      "y": 200,
+      "w": 400,
+      "h": 190,
+      "label": "Myth",
+      "color": "orange",
+      "size": 64
+     },
+     {
+      "id": "r",
+      "x": 654,
+      "y": 460,
+      "w": 400,
+      "h": 190,
+      "label": "Reality",
+      "color": "programming",
+      "size": 64
+     }
+    ],
+    "edges": [
+     {
+      "from": "m",
+      "to": "r"
+     }
+    ]
+   }
+  },
+  {
+   "id": "m1",
+   "layout": "myth",
+   "theme": "paper",
+   "eyebrow": "Myth 1",
+   "myth": "AI ~thinks like~\n~a person.~",
+   "title": "It learns\n*patterns.*",
+   "body": "Models find patterns in data. Whether that counts as understanding is debated, but it isn't human thinking.",
+   "alt": "Myth: AI thinks like\na person. Reality: It learns patterns. Models find patterns in data. Whether that counts as understanding is debated, but it isn't human thinking.",
+   "visual": {
+    "type": "neural",
+    "box": {
+     "x": 88,
+     "y": 950,
+     "w": 904,
+     "h": 280
+    },
+    "layers": [
+     3,
+     4,
+     4,
+     2
+    ],
+    "r": 22,
+    "path": [
+     1,
+     2,
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "id": "m2",
+   "layout": "cards",
+   "theme": "blue",
+   "eyebrow": "Myth 2",
+   "title": "AI is always\n*right.*",
+   "items": [
+    {
+     "tag": "MYTH",
+     "title": "“AI never makes mistakes”",
+     "text": "",
+     "color": "orange"
+    },
+    {
+     "tag": "REALITY",
+     "title": "It can be wrong",
+     "text": "Language models can sound sure and still be wrong. Check what matters.",
+     "color": "programming"
+    }
+   ],
+   "alt": "AI is always *right.*. “AI never makes mistakes”:  It can be wrong: Language models can sound sure and still be wrong. Check what matters.",
+   "visual": {
+    "type": "flow",
+    "dir": "row",
+    "box": {
+     "x": 88,
+     "y": 950,
+     "w": 904,
+     "h": 280
+    },
+    "pad": 0,
+    "size": 34,
+    "nh": 150,
+    "items": [
+     {
+      "label": "AI answer",
+      "color": "lavender",
+      "w": 240
+     },
+     {
+      "label": "You check",
+      "color": "professional",
+      "w": 240
+     },
+     {
+      "label": "Then trust",
+      "color": "programming",
+      "w": 240
+     }
+    ]
+   }
+  },
+  {
+   "id": "m3",
+   "layout": "myth",
+   "theme": "night",
+   "eyebrow": "Myth 3",
+   "myth": "AI means ~chatbots.~",
+   "title": "A broad\n*field.*",
+   "body": "Chatbots are one kind. Others include image recognition, recommendations and spam filters.",
+   "alt": "Myth: AI means chatbots. Reality: A broad field. Chatbots are one kind. Others include image recognition, recommendations and spam filters.",
+   "visual": {
+    "type": "tree",
+    "box": {
+     "x": 88,
+     "y": 950,
+     "w": 904,
+     "h": 280
+    },
+    "nh": 60,
+    "root": {
+     "label": "AI",
+     "color": "orange",
+     "children": [
+      {
+       "label": "chat",
+       "color": "lavender"
+      },
+      {
+       "label": "vision",
+       "color": "programming"
+      },
+      {
+       "label": "spam filter",
+       "color": "professional"
+      },
+      {
+       "label": "recommend",
+       "color": "cs"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "m4",
+   "layout": "cards",
+   "theme": "paper",
+   "eyebrow": "Myth 4",
+   "title": "AI is neutral\nbecause it's *maths.*",
+   "items": [
+    {
+     "tag": "MYTH",
+     "title": "“Maths can't be biased”",
+     "text": "",
+     "color": "orange"
+    },
+    {
+     "tag": "REALITY",
+     "title": "Data can be biased",
+     "text": "AI learns from data that people made, so it can reflect their biases.",
+     "color": "programming"
+    }
+   ],
+   "alt": "AI is neutral because it's *maths.*. “Maths can't be biased”:  Data can be biased: AI learns from data that people made, so it can reflect their biases.",
+   "visual": {
+    "type": "flow",
+    "dir": "row",
+    "box": {
+     "x": 88,
+     "y": 950,
+     "w": 904,
+     "h": 280
+    },
+    "pad": 0,
+    "size": 32,
+    "nh": 150,
+    "items": [
+     {
+      "label": "People's data",
+      "color": "lavender",
+      "w": 270
+     },
+     {
+      "label": "Model",
+      "color": "orange",
+      "w": 200
+     },
+     {
+      "label": "Output",
+      "color": "programming",
+      "w": 220
+     }
+    ]
+   }
+  },
+  {
+   "id": "m5",
+   "layout": "myth",
+   "theme": "blue",
+   "eyebrow": "Myth 5",
+   "myth": "AI is ~brand new.~",
+   "title": "Decades\n*old.*",
+   "body": "The term was coined in the 1950s. Lately it grew with more data, more computing power and better methods.",
+   "alt": "Myth: AI is brand new. Reality: Decades old. The term was coined in the 1950s. Lately it grew with more data, more computing power and better methods.",
+   "visual": {
+    "type": "flow",
+    "dir": "row",
+    "box": {
+     "x": 88,
+     "y": 950,
+     "w": 904,
+     "h": 280
+    },
+    "pad": 0,
+    "size": 38,
+    "nh": 150,
+    "dash": "4 10",
+    "items": [
+     {
+      "label": "1950s",
+      "sub": "term coined",
+      "color": "lavender",
+      "w": 270
+     },
+     {
+      "label": "Today",
+      "sub": "data + compute + methods",
+      "color": "programming",
+      "w": 440
+     }
+    ]
+   }
+  },
+  {
+   "id": "cta",
+   "layout": "cta",
+   "theme": "night",
+   "title": "Question\n*everything.*",
+   "lead": "Learn AI basics for free.",
+   "button": "Link in bio",
+   "url": "devfoundyacadamy.is-cool.dev",
+   "alt": "Question everything. Learn AI basics for free. DevFoundy Academy, link in bio.",
+   "visual": {
+    "type": "extruded-mark",
+    "box": {
+     "x": 0,
+     "y": 70,
+     "w": 1080,
+     "h": 440
+    }
+   }
+  }
+ ],
+ "caption": {
+  "hook": "Five common myths about AI, and what is actually true.",
+  "paragraphs": [
+   "AI learns patterns, it can be wrong, it is much more than chatbots, it can reflect bias in its data, and the field is decades old.",
+   "Which myth did you believe? No judgement."
+  ],
+  "cta": "Introduction to Artificial Intelligence is a free course at DevFoundy Academy. Link in bio: devfoundyacadamy.is-cool.dev",
+  "hashtags": [
+   "DevFoundy",
+   "ArtificialIntelligence",
+   "AIMyths",
+   "AIFacts",
+   "MachineLearning",
+   "TechExplained",
+   "LearnAI",
+   "MythBusting",
+   "ComputerScience",
+   "TechEducation"
+  ]
+ }
+}

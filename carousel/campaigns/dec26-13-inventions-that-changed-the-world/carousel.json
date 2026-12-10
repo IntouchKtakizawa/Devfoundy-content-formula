@@ -1,0 +1,202 @@
+{
+ "id": "dec26-13-inventions-that-changed-the-world",
+ "topic": "Technology inventions that changed the world",
+ "type": "educational",
+ "brand": {
+  "badge": "Academy",
+  "url": "devfoundyacadamy.is-cool.dev",
+  "fullUrl": "https://devfoundyacadamy.is-cool.dev/",
+  "finalCue": "Link in bio"
+ },
+ "direction": {
+  "mood": "Dark hero, then paper, blue and night alternate."
+ },
+ "slides": [
+  {
+   "id": "hook",
+   "layout": "hook",
+   "theme": "night",
+   "eyebrow": "Tech history",
+   "title": "Inventions\nthat changed\nthe *world.*",
+   "alt": "Inventions that changed the world. Five ascending blocks labelled 1947, 1958, 1971, 1983 and 1989.",
+   "visual": {
+    "type": "bars",
+    "box": {
+     "x": 88,
+     "y": 640,
+     "w": 904,
+     "h": 570
+    },
+    "values": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "top": [
+     "1947",
+     "1958",
+     "1971",
+     "1983",
+     "1989"
+    ],
+    "topSize": 22,
+    "topKind": "code",
+    "colors": [
+     "professional",
+     "creative",
+     "cs",
+     "programming",
+     "ai"
+    ],
+    "hMax": 300,
+    "stepX": 150
+   }
+  },
+  {
+   "id": "chips",
+   "layout": "timeline",
+   "theme": "paper",
+   "eyebrow": "The chip story",
+   "title": "From switch\nto *chip*",
+   "items": [
+    {
+     "when": "1947",
+     "title": "The transistor",
+     "text": "A tiny electronic switch, invented at Bell Labs."
+    },
+    {
+     "when": "1958",
+     "title": "Integrated circuit",
+     "text": "Kilby, then Noyce, put several parts on one chip."
+    },
+    {
+     "when": "1971",
+     "title": "Microprocessor",
+     "text": "Intel's 4004 put a CPU on one chip."
+    }
+   ],
+   "alt": "From switch to *chip*. 1947: The transistor. A tiny electronic switch, invented at Bell Labs. 1958: Integrated circuit. Kilby, then Noyce, put several parts on one chip. 1971: Microprocessor. Intel's 4004 put a CPU on one chip."
+  },
+  {
+   "id": "network",
+   "layout": "timeline",
+   "theme": "blue",
+   "eyebrow": "The network story",
+   "title": "Connecting\nthe *world*",
+   "items": [
+    {
+     "when": "1969",
+     "title": "ARPANET",
+     "text": "The first message crossed this early network."
+    },
+    {
+     "when": "1983",
+     "title": "TCP/IP",
+     "text": "ARPANET switched to the protocols the internet uses."
+    },
+    {
+     "when": "1989",
+     "title": "The Web",
+     "text": "Tim Berners-Lee proposed it at CERN."
+    },
+    {
+     "when": "2007",
+     "title": "iPhone",
+     "text": "Apple introduced it, with a multi-touch display."
+    }
+   ],
+   "alt": "Connecting the *world*. 1969: ARPANET. The first message crossed this early network. 1983: TCP/IP. ARPANET switched to the protocols the internet uses. 1989: The Web. Tim Berners-Lee proposed it at CERN. 2007: iPhone. Apple introduced it, with a multi-touch display."
+  },
+  {
+   "id": "built",
+   "layout": "diagram",
+   "theme": "night",
+   "eyebrow": "How they connect",
+   "title": "Layers\nstacked on\n*layers.*",
+   "body": "The web runs on the internet, which runs on computers built from chips.",
+   "alt": "Layers stacked on layers. A stack from the transistor in 1947, to the microprocessor in 1971, internet protocols in 1983 and the Web in 1989.",
+   "visual": {
+    "type": "layers",
+    "gap": 56,
+    "layers": [
+     {
+      "label": "The Web",
+      "sub": "proposed 1989",
+      "color": "ai"
+     },
+     {
+      "label": "Internet protocols",
+      "sub": "adopted 1983",
+      "color": "cs"
+     },
+     {
+      "label": "Microprocessor",
+      "sub": "1971",
+      "color": "professional"
+     },
+     {
+      "label": "Transistor",
+      "sub": "1947",
+      "color": "programming"
+     }
+    ],
+    "box": {
+     "x": 88,
+     "y": 554,
+     "w": 904,
+     "h": 676
+    }
+   }
+  },
+  {
+   "id": "quote",
+   "layout": "quote",
+   "theme": "paper",
+   "eyebrow": "Your turn",
+   "title": "Which invention\nwould you add\nto *the list?*",
+   "by": "Tell us below",
+   "alt": "Which invention would you add to the list? Tell us below."
+  },
+  {
+   "id": "cta",
+   "layout": "cta",
+   "theme": "night",
+   "title": "Tomorrow's tech\nneeds *learners.*",
+   "lead": "Explore free courses.",
+   "button": "Link in bio",
+   "url": "devfoundyacadamy.is-cool.dev",
+   "alt": "Tomorrow's tech needs learners. Explore free courses. DevFoundy Academy, link in bio.",
+   "visual": {
+    "type": "extruded-mark",
+    "box": {
+     "x": 0,
+     "y": 70,
+     "w": 1080,
+     "h": 440
+    }
+   }
+  }
+ ],
+ "caption": {
+  "hook": "Six technology milestones that changed how we live and work.",
+  "paragraphs": [
+   "The transistor (1947), the integrated circuit (1958), the microprocessor (1971), TCP/IP on ARPANET (1983) and the Web (1989), plus the 2007 iPhone launch. The web runs on the internet, which runs on chips.",
+   "Which invention would you add?"
+  ],
+  "cta": "Free technology education at DevFoundy Academy. Link in bio: devfoundyacadamy.is-cool.dev",
+  "hashtags": [
+   "DevFoundy",
+   "TechHistory",
+   "Transistor",
+   "Internet",
+   "WorldWideWeb",
+   "ComputerHistory",
+   "Innovation",
+   "TechExplained",
+   "ComputerScience",
+   "TechEducation"
+  ]
+ }
+}

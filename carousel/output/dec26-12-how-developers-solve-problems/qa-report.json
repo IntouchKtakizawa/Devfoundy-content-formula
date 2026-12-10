@@ -1,0 +1,37 @@
+[
+  {
+    "slide": 1,
+    "name": "01-hook",
+    "issues": []
+  },
+  {
+    "slide": 2,
+    "name": "02-break",
+    "issues": []
+  },
+  {
+    "slide": 3,
+    "name": "03-plan",
+    "issues": []
+  },
+  {
+    "slide": 4,
+    "name": "04-small",
+    "issues": []
+  },
+  {
+    "slide": 5,
+    "name": "05-debug",
+    "issues": []
+  },
+  {
+    "slide": 6,
+    "name": "06-help",
+    "issues": []
+  },
+  {
+    "slide": 7,
+    "name": "07-cta",
+    "issues": []
+  }
+]

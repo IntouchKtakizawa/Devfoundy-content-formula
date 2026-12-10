@@ -1,0 +1,320 @@
+{
+ "id": "dec26-07-git-and-github",
+ "topic": "Git and GitHub explained",
+ "type": "educational",
+ "brand": {
+  "badge": "Academy",
+  "url": "devfoundyacadamy.is-cool.dev",
+  "fullUrl": "https://devfoundyacadamy.is-cool.dev/",
+  "finalCue": "Link in bio"
+ },
+ "direction": {
+  "mood": "Dark hero, then paper, blue and night alternate."
+ },
+ "slides": [
+  {
+   "id": "hook",
+   "layout": "hook",
+   "theme": "night",
+   "eyebrow": "Version control",
+   "title": "A time machine\nfor your\n*code.*",
+   "alt": "Git is a time machine for your code. Four stacked slabs are commits: first commit, add login, fix header bug and add search.",
+   "visual": {
+    "type": "layers",
+    "box": {
+     "x": 0,
+     "y": 640,
+     "w": 1080,
+     "h": 580
+    },
+    "gap": 58,
+    "layers": [
+     {
+      "label": "Add search",
+      "sub": "commit 4",
+      "color": "ai"
+     },
+     {
+      "label": "Fix header bug",
+      "sub": "commit 3",
+      "color": "cs"
+     },
+     {
+      "label": "Add login",
+      "sub": "commit 2",
+      "color": "programming"
+     },
+     {
+      "label": "First commit",
+      "sub": "commit 1",
+      "color": "professional"
+     }
+    ]
+   }
+  },
+  {
+   "id": "flow",
+   "layout": "diagram",
+   "theme": "paper",
+   "eyebrow": "How Git works",
+   "title": "Edit. Stage.\n*Commit.*",
+   "body": "You choose which changes to save, then record them as a commit.",
+   "alt": "Edit, stage, commit. You edit files, run git add to stage changes, then git commit to save a snapshot.",
+   "visual": {
+    "type": "flow",
+    "dir": "row",
+    "pad": 0,
+    "size": 40,
+    "nh": 180,
+    "items": [
+     {
+      "label": "Edit files",
+      "sub": "your code",
+      "color": "lavender",
+      "w": 250
+     },
+     {
+      "label": "git add",
+      "sub": "stage changes",
+      "color": "professional",
+      "w": 250
+     },
+     {
+      "label": "git commit",
+      "sub": "save snapshot",
+      "color": "programming",
+      "w": 250
+     }
+    ],
+    "box": {
+     "x": 88,
+     "y": 554,
+     "w": 904,
+     "h": 676
+    }
+   }
+  },
+  {
+   "id": "log",
+   "layout": "code",
+   "theme": "blue",
+   "eyebrow": "Commits",
+   "title": "A commit is\na *snapshot.*",
+   "body": "Each one has a message and an ID, so you can see what changed and why.",
+   "alt": "A commit is a snapshot. A git log lists three example commits with IDs and messages.",
+   "visual": {
+    "type": "code-window",
+    "file": "terminal",
+    "code": [
+     "$ git log --oneline",
+     "a3f9c21 Add login form",
+     "7be0d44 Fix header bug",
+     "1c5aa90 Initial commit"
+    ]
+   }
+  },
+  {
+   "id": "branches",
+   "layout": "diagram",
+   "theme": "night",
+   "eyebrow": "Branches",
+   "title": "Try ideas on\na *branch.*",
+   "body": "A branch is a separate line of work. Merge it back when it is ready.",
+   "alt": "Branches. A main line of commits and a feature branch that splits off and merges back.",
+   "visual": {
+    "type": "branches",
+    "lanes": [
+     {
+      "name": "main",
+      "color": "cs"
+     },
+     {
+      "name": "feature",
+      "color": "orange"
+     }
+    ],
+    "commits": [
+     {
+      "lane": 0,
+      "x": 0,
+      "parents": []
+     },
+     {
+      "lane": 0,
+      "x": 1,
+      "parents": [
+       0
+      ]
+     },
+     {
+      "lane": 1,
+      "x": 2,
+      "parents": [
+       1
+      ]
+     },
+     {
+      "lane": 1,
+      "x": 3,
+      "parents": [
+       2
+      ]
+     },
+     {
+      "lane": 0,
+      "x": 3.5,
+      "parents": [
+       1
+      ]
+     },
+     {
+      "lane": 0,
+      "x": 5,
+      "parents": [
+       4,
+       3
+      ],
+      "tag": "merge"
+     }
+    ],
+    "gapY": 250,
+    "box": {
+     "x": 88,
+     "y": 554,
+     "w": 904,
+     "h": 676
+    }
+   }
+  },
+  {
+   "id": "vs",
+   "layout": "cards",
+   "theme": "paper",
+   "eyebrow": "Not the same",
+   "title": "Git is not\n*GitHub.*",
+   "items": [
+    {
+     "tag": "GIT",
+     "title": "A tool on your computer",
+     "text": "Tracks the history of your files.",
+     "color": "cs"
+    },
+    {
+     "tag": "GITHUB",
+     "title": "A website for Git projects",
+     "text": "Host repositories and work with others.",
+     "color": "orange"
+    }
+   ],
+   "alt": "Git is not *GitHub.*. A tool on your computer: Tracks the history of your files. A website for Git projects: Host repositories and work with others.",
+   "visual": {
+    "type": "diagram",
+    "box": {
+     "x": 88,
+     "y": 960,
+     "w": 904,
+     "h": 270
+    },
+    "nodes": [
+     {
+      "id": "a",
+      "x": 170,
+      "y": 135,
+      "w": 260,
+      "h": 130,
+      "label": "Your computer",
+      "color": "cs",
+      "size": 32,
+      "sub": "Git"
+     },
+     {
+      "id": "b",
+      "x": 734,
+      "y": 135,
+      "w": 260,
+      "h": 130,
+      "label": "GitHub",
+      "color": "orange",
+      "size": 36,
+      "sub": "online"
+     }
+    ],
+    "edges": [
+     {
+      "from": "a",
+      "to": "b",
+      "both": true,
+      "label": "push / pull",
+      "dy": -24
+     }
+    ]
+   }
+  },
+  {
+   "id": "commands",
+   "layout": "list",
+   "theme": "blue",
+   "eyebrow": "Starter kit",
+   "title": "Four commands\nto *begin*",
+   "items": [
+    {
+     "title": "git add",
+     "text": "Stage the changes you choose."
+    },
+    {
+     "title": "git commit",
+     "text": "Save a snapshot with a message."
+    },
+    {
+     "title": "git push",
+     "text": "Send commits to GitHub."
+    },
+    {
+     "title": "git pull",
+     "text": "Fetch and merge new changes."
+    }
+   ],
+   "compact": true,
+   "alt": "Four commands to *begin*. git add: Stage the changes you choose. git commit: Save a snapshot with a message. git push: Send commits to GitHub. git pull: Fetch and merge new changes."
+  },
+  {
+   "id": "cta",
+   "layout": "cta",
+   "theme": "night",
+   "title": "Commit to\n*learning Git.*",
+   "lead": "Try the Git and GitHub course.",
+   "button": "Link in bio",
+   "url": "devfoundyacadamy.is-cool.dev",
+   "alt": "Commit to learning Git. Try the Git and GitHub course. DevFoundy Academy, link in bio.",
+   "visual": {
+    "type": "extruded-mark",
+    "box": {
+     "x": 0,
+     "y": 70,
+     "w": 1080,
+     "h": 440
+    }
+   }
+  }
+ ],
+ "caption": {
+  "hook": "Git is a time machine for your code. GitHub is where you share it.",
+  "paragraphs": [
+   "Git tracks changes as commits. Branches let you try ideas safely. GitHub is a website that hosts Git projects, so they are two different things.",
+   "Save this for your first repo."
+  ],
+  "cta": "Git and GitHub is a free course at DevFoundy Academy. Link in bio: devfoundyacadamy.is-cool.dev",
+  "hashtags": [
+   "DevFoundy",
+   "Git",
+   "GitHub",
+   "VersionControl",
+   "LearnToCode",
+   "Programming",
+   "SoftwareDevelopment",
+   "GitCommands",
+   "CodeNewbie",
+   "TechEducation"
+  ]
+ }
+}

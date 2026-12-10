@@ -1,0 +1,178 @@
+{
+ "id": "dec26-14-explore-devfoundy-academy",
+ "topic": "Explore DevFoundy Academy",
+ "type": "educational",
+ "brand": {
+  "badge": "Academy",
+  "url": "devfoundyacadamy.is-cool.dev",
+  "fullUrl": "https://devfoundyacadamy.is-cool.dev/",
+  "finalCue": "Link in bio"
+ },
+ "direction": {
+  "mood": "Dark hero, then paper, blue and night alternate."
+ },
+ "slides": [
+  {
+   "id": "hook",
+   "layout": "hook",
+   "theme": "night",
+   "eyebrow": "DevFoundy Academy",
+   "title": "Learn the\ntechnology.\nBuild the\n*future.*",
+   "alt": "Learn the technology. Build the future. A stack of six colour-coded slabs topped by the DevFoundy mark.",
+   "visual": {
+    "type": "slab-stack"
+   }
+  },
+  {
+   "id": "intro",
+   "layout": "intro",
+   "theme": "paper",
+   "eyebrow": "Explore",
+   "title": "Free, practical\ntechnology\n*education.*",
+   "body": "The free education project of DevFoundy, an independent developer studio.",
+   "alt": "Free, practical technology education. The free education project of DevFoundy, an independent developer studio. Three course cards.",
+   "visual": {
+    "type": "course-cards",
+    "cards": [
+     {
+      "school": "programming",
+      "title": "Python for Beginners"
+     },
+     {
+      "school": "cs",
+      "title": "Algorithms and Data Structures"
+     },
+     {
+      "school": "ai",
+      "title": "Introduction to Artificial Intelligence"
+     }
+    ]
+   }
+  },
+  {
+   "id": "scale",
+   "layout": "stat",
+   "theme": "blue",
+   "eyebrow": "The catalogue",
+   "stat": "50+",
+   "title": "*courses.*",
+   "body": "Technology, programming, artificial intelligence, education and learning design.",
+   "chips": [
+    "programming",
+    "ai",
+    "cs",
+    "creative",
+    "professional",
+    "education"
+   ],
+   "alt": "50+ courses covering technology, programming, artificial intelligence, education and learning design."
+  },
+  {
+   "id": "how",
+   "layout": "cards",
+   "theme": "night",
+   "eyebrow": "How it works",
+   "title": "Learn by\n*doing.*",
+   "items": [
+    {
+     "tag": "LESSONS",
+     "title": "Explained, then practised",
+     "text": "Most lessons include an interactive exercise.",
+     "color": "programming"
+    },
+    {
+     "tag": "PATHWAYS",
+     "title": "Ordered routes",
+     "text": "Course sequences towards a goal.",
+     "color": "professional"
+    },
+    {
+     "tag": "LABS",
+     "title": "In your browser",
+     "text": "Hands-on labs that run in the browser.",
+     "color": "ai"
+    }
+   ],
+   "alt": "Learn by *doing.*. Explained, then practised: Most lessons include an interactive exercise. Ordered routes: Course sequences towards a goal. In your browser: Hands-on labs that run in the browser."
+  },
+  {
+   "id": "honest",
+   "layout": "list",
+   "theme": "paper",
+   "eyebrow": "Built to be honest",
+   "title": "Built on\n*trust.*",
+   "items": [
+    {
+     "title": "Free and open source",
+     "text": "Corrections and ideas are welcome."
+    },
+    {
+     "title": "No ad trackers",
+     "text": "No advertising or analytics trackers."
+    },
+    {
+     "title": "Code stays local",
+     "text": "Exercises run in your browser."
+    }
+   ],
+   "compact": false,
+   "alt": "Built on *trust.*. Free and open source: Corrections and ideas are welcome. No ad trackers: No advertising or analytics trackers. Code stays local: Exercises run in your browser."
+  },
+  {
+   "id": "mission",
+   "layout": "statement",
+   "theme": "blue",
+   "eyebrow": "Our aim",
+   "title": "Accessible.\nPractical.\nAccurate.\n*Enjoyable.*",
+   "alt": "Accessible. Practical. Accurate. Enjoyable. A wireframe globe with connected nodes.",
+   "visual": {
+    "type": "globe",
+    "box": {
+     "x": 0,
+     "y": 720,
+     "w": 1080,
+     "h": 500
+    }
+   }
+  },
+  {
+   "id": "cta",
+   "layout": "cta",
+   "theme": "night",
+   "title": "Your next skill\n*starts here.*",
+   "lead": "Explore DevFoundy Academy.",
+   "button": "Link in bio",
+   "url": "devfoundyacadamy.is-cool.dev",
+   "alt": "Your next skill starts here. Explore DevFoundy Academy. DevFoundy Academy, link in bio.",
+   "visual": {
+    "type": "extruded-mark",
+    "box": {
+     "x": 0,
+     "y": 70,
+     "w": 1080,
+     "h": 440
+    }
+   }
+  }
+ ],
+ "caption": {
+  "hook": "Learn the technology. Build the future.",
+  "paragraphs": [
+   "DevFoundy Academy is free, practical technology education from DevFoundy. 50+ courses across technology, programming, artificial intelligence, education and learning design, with pathways and interactive labs that run in your browser.",
+   "The Academy is free and open source, with no advertising or analytics trackers."
+  ],
+  "cta": "Explore DevFoundy Academy. Link in bio: devfoundyacadamy.is-cool.dev",
+  "hashtags": [
+   "DevFoundy",
+   "DevFoundyAcademy",
+   "LearnToCode",
+   "FreeCourses",
+   "TechEducation",
+   "OnlineLearning",
+   "Programming",
+   "ArtificialIntelligence",
+   "OpenSource",
+   "EdTech"
+  ]
+ }
+}

@@ -1,0 +1,264 @@
+{
+ "id": "dec26-06-start-learning-programming",
+ "topic": "How to start learning programming",
+ "type": "educational",
+ "brand": {
+  "badge": "Academy",
+  "url": "devfoundyacadamy.is-cool.dev",
+  "fullUrl": "https://devfoundyacadamy.is-cool.dev/",
+  "finalCue": "Link in bio"
+ },
+ "direction": {
+  "mood": "Dark hero, then paper, blue and night alternate."
+ },
+ "slides": [
+  {
+   "id": "hook",
+   "layout": "hook",
+   "theme": "night",
+   "eyebrow": "Beginner guide",
+   "title": "Want to learn\nto code?\nStart *here.*",
+   "alt": "Want to learn to code? Start here. Five ascending blocks numbered one to five.",
+   "visual": {
+    "type": "bars",
+    "box": {
+     "x": 88,
+     "y": 640,
+     "w": 904,
+     "h": 570
+    },
+    "values": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "top": [
+     "01",
+     "02",
+     "03",
+     "04",
+     "05"
+    ],
+    "topSize": 26,
+    "topKind": "code",
+    "colors": [
+     "programming",
+     "professional",
+     "creative",
+     "cs",
+     "ai"
+    ],
+    "hMax": 300,
+    "stepX": 150,
+    "below": {
+     "0": "BASICS",
+     "1": "BUILD",
+     "2": "DEBUG",
+     "3": "SHARE",
+     "4": "GROW"
+    }
+   }
+  },
+  {
+   "id": "language",
+   "layout": "diagram",
+   "theme": "paper",
+   "eyebrow": "Step 1",
+   "title": "Pick one\n*language.*",
+   "body": "Python and JavaScript are both popular first choices. The best one is the one you stick with.",
+   "alt": "Step 1. Pick one language. Python and JavaScript are both popular first choices.",
+   "visual": {
+    "type": "diagram",
+    "nodes": [
+     {
+      "id": "a",
+      "x": 230,
+      "y": 312.5,
+      "w": 380,
+      "h": 190,
+      "label": "Python",
+      "sub": "readable syntax",
+      "color": "programming",
+      "size": 50
+     },
+     {
+      "id": "b",
+      "x": 674,
+      "y": 312.5,
+      "w": 380,
+      "h": 190,
+      "label": "JavaScript",
+      "sub": "runs in browsers",
+      "color": "professional",
+      "size": 50
+     }
+    ],
+    "edges": [],
+    "box": {
+     "x": 88,
+     "y": 605,
+     "w": 904,
+     "h": 625
+    }
+   },
+   "num": "01"
+  },
+  {
+   "id": "core",
+   "layout": "code",
+   "theme": "blue",
+   "eyebrow": "Step 2",
+   "title": "Learn the\ncore *ideas.*",
+   "body": "Variables, conditions, loops and functions appear in almost every language.",
+   "alt": "Step 2. Learn the core ideas: variables, conditions, loops and functions. A short Python example.",
+   "visual": {
+    "type": "code-window",
+    "file": "hello.py",
+    "code": [
+     "name = \"Sam\"  # variable",
+     "for i in range(3):  # loop",
+     "    print(name)",
+     "",
+     "def double(n):     # function",
+     "    return n * 2"
+    ]
+   }
+  },
+  {
+   "id": "projects",
+   "layout": "list",
+   "theme": "night",
+   "eyebrow": "Step 3",
+   "title": "Build tiny\n*projects*",
+   "items": [
+    {
+     "title": "A calculator",
+     "text": "Practise input, maths and functions."
+    },
+    {
+     "title": "A quiz",
+     "text": "Practise lists, loops and conditions."
+    },
+    {
+     "title": "A to-do list",
+     "text": "Practise storing and changing data."
+    }
+   ],
+   "compact": false,
+   "alt": "Build tiny *projects*. A calculator: Practise input, maths and functions. A quiz: Practise lists, loops and conditions. A to-do list: Practise storing and changing data."
+  },
+  {
+   "id": "steady",
+   "layout": "diagram",
+   "theme": "paper",
+   "eyebrow": "Step 4",
+   "title": "Small steps\nadd *up.*",
+   "body": "Short, regular practice and a few small finished projects often beat one huge plan.",
+   "alt": "Step 4. Small steps add up. Four ascending blocks: learn, build, fix, share.",
+   "visual": {
+    "type": "bars",
+    "values": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "top": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "colors": [
+     "programming",
+     "professional",
+     "creative",
+     "ai"
+    ],
+    "below": {
+     "0": "LEARN",
+     "1": "BUILD",
+     "2": "FIX",
+     "3": "SHARE"
+    },
+    "stepX": 160,
+    "hMax": 376,
+    "box": {
+     "x": 88,
+     "y": 554,
+     "w": 904,
+     "h": 676
+    }
+   }
+  },
+  {
+   "id": "academy",
+   "layout": "cards",
+   "theme": "blue",
+   "eyebrow": "Where to begin",
+   "title": "Free beginner\ncourses *to try.*",
+   "items": [
+    {
+     "tag": "PY",
+     "title": "Python for Beginners",
+     "text": "A first language.",
+     "color": "programming"
+    },
+    {
+     "tag": "JS",
+     "title": "JavaScript Fundamentals",
+     "text": "The language of the web.",
+     "color": "professional"
+    },
+    {
+     "tag": "CORE",
+     "title": "Programming Fundamentals",
+     "text": "Ideas every language shares.",
+     "color": "cs"
+    }
+   ],
+   "alt": "Where to begin: free beginner courses at DevFoundy Academy. Python for Beginners, JavaScript Fundamentals and Programming Fundamentals."
+  },
+  {
+   "id": "cta",
+   "layout": "cta",
+   "theme": "night",
+   "title": "Your first line\nof code *awaits.*",
+   "lead": "Start free at DevFoundy Academy.",
+   "button": "Link in bio",
+   "url": "devfoundyacadamy.is-cool.dev",
+   "alt": "Your first line of code awaits. Start free at DevFoundy Academy. DevFoundy Academy, link in bio.",
+   "visual": {
+    "type": "extruded-mark",
+    "box": {
+     "x": 0,
+     "y": 70,
+     "w": 1080,
+     "h": 440
+    }
+   }
+  }
+ ],
+ "caption": {
+  "hook": "Want to learn programming? Here is a simple way to start.",
+  "paragraphs": [
+   "Pick one language, learn the core ideas, build tiny projects, practise in small steps. No hype and no promises, just a clear first path.",
+   "Which language are you starting with?"
+  ],
+  "cta": "Free beginner courses at DevFoundy Academy. Link in bio: devfoundyacadamy.is-cool.dev",
+  "hashtags": [
+   "DevFoundy",
+   "LearnToCode",
+   "Programming",
+   "Python",
+   "JavaScript",
+   "BeginnerProgrammer",
+   "CodingForBeginners",
+   "LearnProgramming",
+   "CodeNewbie",
+   "TechEducation"
+  ]
+ }
+}

@@ -1,0 +1,627 @@
+{
+ "id": "dec26-03-ram-cpu-gpu",
+ "topic": "RAM vs CPU vs GPU",
+ "type": "educational",
+ "brand": {
+  "badge": "Academy",
+  "url": "devfoundyacadamy.is-cool.dev",
+  "fullUrl": "https://devfoundyacadamy.is-cool.dev/",
+  "finalCue": "Link in bio"
+ },
+ "direction": {
+  "mood": "Dark hero, then paper, blue and night alternate."
+ },
+ "slides": [
+  {
+   "id": "hook",
+   "layout": "hook",
+   "theme": "night",
+   "eyebrow": "Inside your computer",
+   "title": "RAM, CPU\nor GPU?\nWhat does\neach *do?*",
+   "alt": "RAM, CPU or GPU: what does each do? An isometric motherboard with a CPU, RAM sticks, a GPU and storage.",
+   "visual": {
+    "type": "board",
+    "box": {
+     "x": 0,
+     "y": 700,
+     "w": 1080,
+     "h": 520
+    }
+   }
+  },
+  {
+   "id": "cpu",
+   "layout": "diagram",
+   "theme": "paper",
+   "eyebrow": "The CPU",
+   "title": "The CPU runs\nthe *instructions.*",
+   "body": "It executes a program's instructions, one small step after another, very fast.",
+   "alt": "The CPU runs the instructions. It executes a program's instructions one small step after another. Program goes to CPU, which produces a result.",
+   "visual": {
+    "type": "flow",
+    "dir": "row",
+    "pad": 0,
+    "size": 40,
+    "nh": 180,
+    "items": [
+     {
+      "label": "Program",
+      "sub": "instructions",
+      "color": "lavender",
+      "w": 250
+     },
+     {
+      "label": "CPU",
+      "sub": "does the work",
+      "color": "orange",
+      "w": 260
+     },
+     {
+      "label": "Result",
+      "sub": "on screen",
+      "color": "programming",
+      "w": 250
+     }
+    ],
+    "box": {
+     "x": 88,
+     "y": 554,
+     "w": 904,
+     "h": 676
+    }
+   }
+  },
+  {
+   "id": "ram",
+   "layout": "diagram",
+   "theme": "blue",
+   "eyebrow": "The RAM",
+   "title": "RAM is short-term\n*memory.*",
+   "body": "It holds the data your programs are using right now. It is cleared when power is lost.",
+   "alt": "RAM is short-term memory. Data moves from storage into RAM, and the CPU works on it there.",
+   "visual": {
+    "type": "flow",
+    "dir": "column",
+    "size": 40,
+    "nh": 120,
+    "items": [
+     {
+      "label": "Storage",
+      "sub": "keeps your files",
+      "color": "professional",
+      "w": 560
+     },
+     {
+      "label": "RAM",
+      "sub": "working space",
+      "color": "cs",
+      "w": 560
+     },
+     {
+      "label": "CPU",
+      "sub": "runs the code",
+      "color": "orange",
+      "w": 560
+     }
+    ],
+    "box": {
+     "x": 88,
+     "y": 554,
+     "w": 904,
+     "h": 676
+    }
+   }
+  },
+  {
+   "id": "gpu",
+   "layout": "diagram",
+   "theme": "night",
+   "eyebrow": "The GPU",
+   "title": "The GPU does\nmany jobs at *once.*",
+   "body": "Built for parallel work, such as graphics, video and many AI calculations.",
+   "alt": "The GPU does many jobs at once. A CPU has a few strong cores, shown as four large squares. A GPU has many smaller cores, shown as a grid of thirty small squares.",
+   "visual": {
+    "type": "diagram",
+    "nodes": [
+     {
+      "id": "c00",
+      "shape": "rect",
+      "x": 120,
+      "y": 258.0,
+      "w": 120,
+      "h": 120,
+      "color": "lavender"
+     },
+     {
+      "id": "c01",
+      "shape": "rect",
+      "x": 270,
+      "y": 258.0,
+      "w": 120,
+      "h": 120,
+      "color": "lavender"
+     },
+     {
+      "id": "c10",
+      "shape": "rect",
+      "x": 120,
+      "y": 418.0,
+      "w": 120,
+      "h": 120,
+      "color": "lavender"
+     },
+     {
+      "id": "c11",
+      "shape": "rect",
+      "x": 270,
+      "y": 418.0,
+      "w": 120,
+      "h": 120,
+      "color": "lavender"
+     },
+     {
+      "id": "g00",
+      "shape": "rect",
+      "x": 520,
+      "y": 208.0,
+      "w": 48,
+      "h": 48,
+      "color": "programming",
+      "off": 4
+     },
+     {
+      "id": "g01",
+      "shape": "rect",
+      "x": 586,
+      "y": 208.0,
+      "w": 48,
+      "h": 48,
+      "color": "programming",
+      "off": 4
+     },
+     {
+      "id": "g02",
+      "shape": "rect",
+      "x": 652,
+      "y": 208.0,
+      "w": 48,
+      "h": 48,
+      "color": "programming",
+      "off": 4
+     },
+     {
+      "id": "g03",
+      "shape": "rect",
+      "x": 718,
+      "y": 208.0,
+      "w": 48,
+      "h": 48,
+      "color": "programming",
+      "off": 4
+     },
+     {
+      "id": "g04",
+      "shape": "rect",
+      "x": 784,
+      "y": 208.0,
+      "w": 48,
+      "h": 48,
+      "color": "programming",
+      "off": 4
+     },
+     {
+      "id": "g05",
+      "shape": "rect",
+      "x": 850,
+      "y": 208.0,
+      "w": 48,
+      "h": 48,
+      "color": "programming",
+      "off": 4
+     },
+     {
+      "id": "g10",
+      "shape": "rect",
+      "x": 520,
+      "y": 274.0,
+      "w": 48,
+      "h": 48,
+      "color": "programming",
+      "off": 4
+     },
+     {
+      "id": "g11",
+      "shape": "rect",
+      "x": 586,
+      "y": 274.0,
+      "w": 48,
+      "h": 48,
+      "color": "programming",
+      "off": 4
+     },
+     {
+      "id": "g12",
+      "shape": "rect",
+      "x": 652,
+      "y": 274.0,
+      "w": 48,
+      "h": 48,
+      "color": "programming",
+      "off": 4
+     },
+     {
+      "id": "g13",
+      "shape": "rect",
+      "x": 718,
+      "y": 274.0,
+      "w": 48,
+      "h": 48,
+      "color": "programming",
+      "off": 4
+     },
+     {
+      "id": "g14",
+      "shape": "rect",
+      "x": 784,
+      "y": 274.0,
+      "w": 48,
+      "h": 48,
+      "color": "programming",
+      "off": 4
+     },
+     {
+      "id": "g15",
+      "shape": "rect",
+      "x": 850,
+      "y": 274.0,
+      "w": 48,
+      "h": 48,
+      "color": "programming",
+      "off": 4
+     },
+     {
+      "id": "g20",
+      "shape": "rect",
+      "x": 520,
+      "y": 340.0,
+      "w": 48,
+      "h": 48,
+      "color": "programming",
+      "off": 4
+     },
+     {
+      "id": "g21",
+      "shape": "rect",
+      "x": 586,
+      "y": 340.0,
+      "w": 48,
+      "h": 48,
+      "color": "programming",
+      "off": 4
+     },
+     {
+      "id": "g22",
+      "shape": "rect",
+      "x": 652,
+      "y": 340.0,
+      "w": 48,
+      "h": 48,
+      "color": "programming",
+      "off": 4
+     },
+     {
+      "id": "g23",
+      "shape": "rect",
+      "x": 718,
+      "y": 340.0,
+      "w": 48,
+      "h": 48,
+      "color": "programming",
+      "off": 4
+     },
+     {
+      "id": "g24",
+      "shape": "rect",
+      "x": 784,
+      "y": 340.0,
+      "w": 48,
+      "h": 48,
+      "color": "programming",
+      "off": 4
+     },
+     {
+      "id": "g25",
+      "shape": "rect",
+      "x": 850,
+      "y": 340.0,
+      "w": 48,
+      "h": 48,
+      "color": "programming",
+      "off": 4
+     },
+     {
+      "id": "g30",
+      "shape": "rect",
+      "x": 520,
+      "y": 406.0,
+      "w": 48,
+      "h": 48,
+      "color": "programming",
+      "off": 4
+     },
+     {
+      "id": "g31",
+      "shape": "rect",
+      "x": 586,
+      "y": 406.0,
+      "w": 48,
+      "h": 48,
+      "color": "programming",
+      "off": 4
+     },
+     {
+      "id": "g32",
+      "shape": "rect",
+      "x": 652,
+      "y": 406.0,
+      "w": 48,
+      "h": 48,
+      "color": "programming",
+      "off": 4
+     },
+     {
+      "id": "g33",
+      "shape": "rect",
+      "x": 718,
+      "y": 406.0,
+      "w": 48,
+      "h": 48,
+      "color": "programming",
+      "off": 4
+     },
+     {
+      "id": "g34",
+      "shape": "rect",
+      "x": 784,
+      "y": 406.0,
+      "w": 48,
+      "h": 48,
+      "color": "programming",
+      "off": 4
+     },
+     {
+      "id": "g35",
+      "shape": "rect",
+      "x": 850,
+      "y": 406.0,
+      "w": 48,
+      "h": 48,
+      "color": "programming",
+      "off": 4
+     },
+     {
+      "id": "g40",
+      "shape": "rect",
+      "x": 520,
+      "y": 472.0,
+      "w": 48,
+      "h": 48,
+      "color": "programming",
+      "off": 4
+     },
+     {
+      "id": "g41",
+      "shape": "rect",
+      "x": 586,
+      "y": 472.0,
+      "w": 48,
+      "h": 48,
+      "color": "programming",
+      "off": 4
+     },
+     {
+      "id": "g42",
+      "shape": "rect",
+      "x": 652,
+      "y": 472.0,
+      "w": 48,
+      "h": 48,
+      "color": "programming",
+      "off": 4
+     },
+     {
+      "id": "g43",
+      "shape": "rect",
+      "x": 718,
+      "y": 472.0,
+      "w": 48,
+      "h": 48,
+      "color": "programming",
+      "off": 4
+     },
+     {
+      "id": "g44",
+      "shape": "rect",
+      "x": 784,
+      "y": 472.0,
+      "w": 48,
+      "h": 48,
+      "color": "programming",
+      "off": 4
+     },
+     {
+      "id": "g45",
+      "shape": "rect",
+      "x": 850,
+      "y": 472.0,
+      "w": 48,
+      "h": 48,
+      "color": "programming",
+      "off": 4
+     }
+    ],
+    "edges": [],
+    "texts": [
+     {
+      "x": 195,
+      "y": 553.0,
+      "t": "CPU: few big cores",
+      "accent": true
+     },
+     {
+      "x": 685,
+      "y": 553.0,
+      "t": "GPU: many small",
+      "accent": true
+     },
+     {
+      "x": 685,
+      "y": 586.0,
+      "t": "cores",
+      "accent": true
+     }
+    ],
+    "box": {
+     "x": 88,
+     "y": 554,
+     "w": 904,
+     "h": 676
+    }
+   }
+  },
+  {
+   "id": "compare",
+   "layout": "cards",
+   "theme": "paper",
+   "eyebrow": "Side by side",
+   "title": "Three parts,\nthree *roles.*",
+   "items": [
+    {
+     "tag": "CPU",
+     "title": "Few strong cores",
+     "text": "Flexible. Runs your programs and the system.",
+     "color": "lavender"
+    },
+    {
+     "tag": "RAM",
+     "title": "Fast workspace",
+     "text": "Holds what is in use right now.",
+     "color": "cs"
+    },
+    {
+     "tag": "GPU",
+     "title": "Many small cores",
+     "text": "Great when work can be split up.",
+     "color": "programming"
+    }
+   ],
+   "alt": "Three parts, three *roles.*. Few strong cores: Flexible. Runs your programs and the system. Fast workspace: Holds what is in use right now. Many small cores: Great when work can be split up."
+  },
+  {
+   "id": "more-ram",
+   "layout": "myth",
+   "theme": "blue",
+   "eyebrow": "Common myth",
+   "myth": "More RAM always\nmakes a computer ~faster.~",
+   "title": "Only if\nyou run *out.*",
+   "body": "Extra RAM helps when programs need more memory than you have. Beyond that, it changes little.",
+   "alt": "Myth: More RAM always\nmakes a computer faster. Reality: Only if you run out. Extra RAM helps when programs need more memory than you have. Beyond that, it changes little.",
+   "visual": {
+    "type": "diagram",
+    "box": {
+     "x": 88,
+     "y": 950,
+     "w": 904,
+     "h": 270
+    },
+    "nodes": [
+     {
+      "id": "o1",
+      "x": 560,
+      "y": 60,
+      "w": 680,
+      "h": 70,
+      "shape": "rect"
+     },
+     {
+      "id": "i1",
+      "x": 355,
+      "y": 60,
+      "w": 270,
+      "h": 70,
+      "color": "cs"
+     },
+     {
+      "id": "o2",
+      "x": 560,
+      "y": 200,
+      "w": 680,
+      "h": 70,
+      "shape": "rect"
+     },
+     {
+      "id": "i2",
+      "x": 560,
+      "y": 200,
+      "w": 680,
+      "h": 70,
+      "color": "orange"
+     }
+    ],
+    "texts": [
+     {
+      "x": 0,
+      "y": 70,
+      "t": "Enough",
+      "anchor": "start"
+     },
+     {
+      "x": 0,
+      "y": 210,
+      "t": "Running out",
+      "anchor": "start"
+     }
+    ]
+   }
+  },
+  {
+   "id": "cta",
+   "layout": "cta",
+   "theme": "night",
+   "title": "Now you know\nthe *trio.*",
+   "lead": "Explore free technology courses.",
+   "button": "Link in bio",
+   "url": "devfoundyacadamy.is-cool.dev",
+   "alt": "Now you know the trio. Explore free technology courses. DevFoundy Academy, link in bio.",
+   "visual": {
+    "type": "extruded-mark",
+    "box": {
+     "x": 0,
+     "y": 70,
+     "w": 1080,
+     "h": 440
+    }
+   }
+  }
+ ],
+ "caption": {
+  "hook": "RAM, CPU or GPU? Here is what each part of a computer actually does.",
+  "paragraphs": [
+   "The CPU follows instructions. RAM is the short-term workspace. The GPU handles lots of work in parallel. Storage keeps your files.",
+   "Save this for the next time someone asks what to upgrade."
+  ],
+  "cta": "Free technology education at DevFoundy Academy. Link in bio: devfoundyacadamy.is-cool.dev",
+  "hashtags": [
+   "DevFoundy",
+   "CPU",
+   "GPU",
+   "RAM",
+   "ComputerHardware",
+   "ComputerScience",
+   "TechExplained",
+   "LearnTech",
+   "HowComputersWork",
+   "TechEducation"
+  ]
+ }
+}

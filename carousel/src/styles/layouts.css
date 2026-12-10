@@ -108,3 +108,66 @@
 .win .no { color: #524e57; width: 40px; flex: none; }
 .win i { font-style: normal; }
 .win .k { color: #c0bbff; } .win .s { color: #c7db7b; } .win .n { color: #f2c36b; } .win .c { color: #7c7783; }
+
+/* ===== December 2026 additions (additive) ===== */
+.t-diagram { font-size: 92px; }
+.t-diagram .ln:last-child em { font-size: 1.04em; }
+.b-diagram { margin-top: 28px; width: 860px; }
+.bignum { right: 76px; top: 120px; font: 700 300px/1 var(--font-sans); letter-spacing: -.07em; color: var(--accent); opacity: .16; text-align: right; }
+
+.t-cards { font-size: 88px; }
+.cardlist { margin-top: 48px; list-style: none; display: flex; flex-direction: column; gap: 28px; }
+.cardlist li { display: grid; grid-template-columns: 176px 1fr; align-items: stretch; background: var(--chip-bg); border: 2.5px solid var(--fg); border-radius: 4px; box-shadow: 10px 10px 0 var(--c); }
+.cardlist .tag { display: grid; place-items: center; background: var(--c); color: #212023; font-size: 26px; font-weight: 700; letter-spacing: .1em; border-right: 2.5px solid var(--fg); padding: 12px 6px; text-align: center; }
+.cardlist li > div { padding: 22px 28px 24px; }
+.cardlist h3 { font: 700 46px/1.04 var(--font-sans); letter-spacing: -.035em; color: var(--fg); }
+.cardlist p { margin-top: 10px; font-size: 32px; line-height: 1.28; color: var(--fg-soft); }
+.cardlist h3 em, .items h3 em, .rail h3 em { font-family: var(--font-serif); font-style: normal; font-weight: 400; color: var(--accent); }
+
+.items.compact { margin-top: 44px; }
+.items.compact li { padding: 26px 0; }
+.items.compact h3 { font-size: 52px; }
+.items.compact p { font-size: 32px; margin-top: 8px; }
+.items.compact .n { padding-top: 12px; }
+
+.stack-myth { top: 190px; align-items: flex-start; }
+.pill { display: inline-block; font-size: 26px; font-weight: 700; letter-spacing: .16em; padding: 12px 18px 10px; border-radius: 3px; border: 2px solid var(--fg); }
+.pill-myth { background: var(--orange); color: #212023; }
+.pill-real { background: var(--accent); color: #212023; margin-top: 56px; }
+.theme-paper .pill-real { color: #faf8f1; }
+.myth-text { margin-top: 28px; font-size: 76px; line-height: 1; font-weight: 600; letter-spacing: -.04em; }
+.myth-text s { color: var(--muted); }
+.t-real { margin-top: 28px; font-size: 84px; }
+.t-real .ln:last-child em { font-size: 1.04em; }
+.b-real { margin-top: 24px; width: 860px; }
+
+.t-timeline { font-size: 92px; }
+.rail { margin-top: 56px; list-style: none; position: relative; }
+.rail::before { content: ""; position: absolute; left: 14px; top: 20px; bottom: 40px; width: 4px; background: var(--rule); }
+.rail li { position: relative; display: grid; grid-template-columns: 214px 1fr; padding: 0 0 38px 0; }
+.rail li::before { content: ""; position: absolute; left: 0; top: 14px; width: 32px; height: 32px; border-radius: 3px; background: var(--accent); border: 2.5px solid var(--bg); box-shadow: 0 0 0 2.5px var(--fg); }
+.rail .when { padding-left: 64px; font: 700 52px/1.1 var(--font-sans); letter-spacing: -.04em; color: var(--accent); padding-top: 2px; }
+.rail h3 { font: 700 46px/1.06 var(--font-sans); letter-spacing: -.035em; color: var(--fg); }
+.rail p { margin-top: 8px; font-size: 32px; line-height: 1.28; color: var(--fg-soft); }
+
+.cardlist.roomy { gap: 36px; margin-top: 56px; }
+.cardlist.roomy li { grid-template-columns: 200px 1fr; }
+.cardlist.roomy h3 { font-size: 54px; }
+.cardlist.roomy p { font-size: 36px; margin-top: 12px; }
+.cardlist.roomy li > div { padding: 28px 30px 30px; }
+.cardlist.three { gap: 34px; margin-top: 52px; }
+.cardlist.three h3 { font-size: 50px; }
+.cardlist.three p { font-size: 34px; }
+.cardlist.three li > div { padding: 28px 28px 30px; }
+.cardlist.three { gap: 44px; margin-top: 60px; }
+.cardlist.three h3 { font-size: 56px; }
+.cardlist.three p { font-size: 36px; margin-top: 12px; }
+.cardlist.three li > div { padding: 34px 30px 36px; }
+.cardlist.three li { grid-template-columns: 190px 1fr; }
+.rail.roomy { margin-top: 72px; }
+.rail.roomy li { padding-bottom: 84px; }
+.rail.roomy h3 { font-size: 54px; }
+.rail.roomy p { font-size: 36px; margin-top: 10px; }
+.rail.roomy .when { font-size: 56px; }
+.rail.wide li { grid-template-columns: 300px 1fr; }
+.rail.wide .when { font-size: 48px; white-space: nowrap; }

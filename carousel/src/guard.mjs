@@ -103,6 +103,19 @@ export function guard({ W, H, MX, MY, MIN_BODY, MIN_MONO }) {
     if (bt > foot.top - 8 && r > -1e9) issues.push({ kind: "visual-chrome", msg: `${v.className} touches the bottom bar (bottom ${Math.round(bt)} vs ${Math.round(foot.top)})` });
   }
 
-  // 6. text vs visual overlap (visual-bearing text must not sit on top of 3D art)
+  // 6. text outside a visual must not run into the visual's painted area
+  for (const v of slide.querySelectorAll(".visual[data-strict]")) {
+    const kids = [...v.querySelectorAll("svg *")].filter((e) => !(e.tagName === "defs" || e.closest("defs")) && !e.closest("[data-bleed]") && !(e.getAttribute && e.getAttribute("filter")) && !e.closest("[data-decor]"));
+    let l = 1e9, t = 1e9, r = -1e9, bt = -1e9;
+    for (const k of kids) { const q = k.getBoundingClientRect(); if (q.width === 0 && q.height === 0) continue; l = Math.min(l, q.left); t = Math.min(t, q.top); r = Math.max(r, q.right); bt = Math.max(bt, q.bottom); }
+    if (r < -1e8) continue;
+    for (const n of nodes) {
+      if (n.el.closest(".visual")) continue;
+      for (const q of n.rects) {
+        const ix = Math.min(q.right, r) - Math.max(q.left, l), iy = Math.min(q.bottom, bt) - Math.max(q.top, t);
+        if (ix > 6 && iy > 6) { issues.push({ kind: "text-visual", msg: `${label(n)} overlaps the visual (${Math.round(t)}px top vs text bottom ${Math.round(q.bottom)})` }); break; }
+      }
+    }
+  }
   return issues;
 }

@@ -1,0 +1,9 @@
+How do developers solve problems? Not by knowing everything.
+
+Break the problem into pieces, plan, build small, test often, debug on purpose and use good help. It is a loop, not a talent.
+
+What is the hardest bug you have ever fixed?
+
+Free technology education at DevFoundy Academy. Link in bio: devfoundyacadamy.is-cool.dev
+
+#DevFoundy #Programming #ProblemSolving #Debugging #SoftwareDevelopment #LearnToCode #CodingTips #ComputationalThinking #DeveloperLife #TechEducation

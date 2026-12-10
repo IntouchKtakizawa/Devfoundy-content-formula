@@ -1,0 +1,9 @@
+How do computers find things fast? With algorithms.
+
+An algorithm is a list of clear steps. Linear search checks everything. Binary search halves a sorted list each step, so a million items need at most 20 checks.
+
+Save this for your next coding interview prep, or just for curiosity.
+
+Algorithms and Data Structures is a free course at DevFoundy Academy. Link in bio: devfoundyacadamy.is-cool.dev
+
+#DevFoundy #Algorithms #DataStructures #BinarySearch #Sorting #ComputerScience #LearnToCode #Programming #CodingInterview #TechEducation

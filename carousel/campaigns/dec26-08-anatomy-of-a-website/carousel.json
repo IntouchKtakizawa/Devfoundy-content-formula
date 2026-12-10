@@ -1,0 +1,338 @@
+{
+ "id": "dec26-08-anatomy-of-a-website",
+ "topic": "The anatomy of a website",
+ "type": "educational",
+ "brand": {
+  "badge": "Academy",
+  "url": "devfoundyacadamy.is-cool.dev",
+  "fullUrl": "https://devfoundyacadamy.is-cool.dev/",
+  "finalCue": "Link in bio"
+ },
+ "direction": {
+  "mood": "Dark hero, then paper, blue and night alternate."
+ },
+ "slides": [
+  {
+   "id": "hook",
+   "layout": "hook",
+   "theme": "night",
+   "eyebrow": "Web basics",
+   "title": "What's inside\na *website?*",
+   "alt": "What's inside a website? A tree of HTML elements: html, head, body, and the elements title, meta, h1, p and img.",
+   "visual": {
+    "type": "tree",
+    "root": {
+     "label": "html",
+     "color": "orange",
+     "children": [
+      {
+       "label": "head",
+       "color": "lavender",
+       "children": [
+        {
+         "label": "title",
+         "color": "cs"
+        },
+        {
+         "label": "meta",
+         "color": "cs"
+        }
+       ]
+      },
+      {
+       "label": "body",
+       "color": "lavender",
+       "children": [
+        {
+         "label": "h1",
+         "color": "programming"
+        },
+        {
+         "label": "p",
+         "color": "programming"
+        },
+        {
+         "label": "img",
+         "color": "professional"
+        }
+       ]
+      }
+     ]
+    },
+    "box": {
+     "x": 88,
+     "y": 600,
+     "w": 904,
+     "h": 600
+    },
+    "nh": 78
+   }
+  },
+  {
+   "id": "layers",
+   "layout": "cards",
+   "theme": "paper",
+   "eyebrow": "Three layers",
+   "title": "HTML, CSS\nand *JavaScript.*",
+   "items": [
+    {
+     "tag": "HTML",
+     "title": "Structure",
+     "text": "The headings, text, links and images.",
+     "color": "orange"
+    },
+    {
+     "tag": "CSS",
+     "title": "Style",
+     "text": "Colours, fonts and layout.",
+     "color": "lavender"
+    },
+    {
+     "tag": "JS",
+     "title": "Behaviour",
+     "text": "What happens when you click or type.",
+     "color": "professional"
+    }
+   ],
+   "alt": "HTML, CSS and *JavaScript.*. Structure: The headings, text, links and images. Style: Colours, fonts and layout. Behaviour: What happens when you click or type."
+  },
+  {
+   "id": "html",
+   "layout": "code",
+   "theme": "blue",
+   "eyebrow": "HTML",
+   "title": "Tags give\ncontent *meaning.*",
+   "body": "Browsers read tags to know what each piece is.",
+   "alt": "HTML tags give content meaning. A small HTML page with a heading, a paragraph and a link.",
+   "visual": {
+    "type": "code-window",
+    "file": "index.html",
+    "code": [
+     "<h1>My page</h1>",
+     "<p>Hello, world.</p>",
+     "<a href=\"/about\">About</a>"
+    ]
+   }
+  },
+  {
+   "id": "render",
+   "layout": "diagram",
+   "theme": "night",
+   "eyebrow": "In the browser",
+   "title": "Files in,\n*page* out.",
+   "body": "Your browser downloads the files, reads them and draws the page you see.",
+   "alt": "Files in, page out. HTML, CSS and JavaScript files go into the browser, which draws the page you see.",
+   "visual": {
+    "type": "diagram",
+    "nodes": [
+     {
+      "id": "h",
+      "x": 120,
+      "y": 135.20000000000002,
+      "w": 180,
+      "h": 96,
+      "label": "HTML",
+      "color": "orange",
+      "size": 34
+     },
+     {
+      "id": "c",
+      "x": 120,
+      "y": 338.0,
+      "w": 180,
+      "h": 96,
+      "label": "CSS",
+      "color": "lavender",
+      "size": 34
+     },
+     {
+      "id": "j",
+      "x": 120,
+      "y": 540.8000000000001,
+      "w": 180,
+      "h": 96,
+      "label": "JS",
+      "color": "professional",
+      "size": 34
+     },
+     {
+      "id": "b",
+      "x": 452,
+      "y": 338.0,
+      "w": 210,
+      "h": 130,
+      "label": "Browser",
+      "sub": "reads + draws",
+      "color": "cs",
+      "size": 36
+     },
+     {
+      "id": "p",
+      "x": 790,
+      "y": 338.0,
+      "w": 200,
+      "h": 130,
+      "label": "Page",
+      "sub": "you see",
+      "color": "programming",
+      "size": 36
+     }
+    ],
+    "edges": [
+     {
+      "from": "h",
+      "to": "b"
+     },
+     {
+      "from": "c",
+      "to": "b"
+     },
+     {
+      "from": "j",
+      "to": "b"
+     },
+     {
+      "from": "b",
+      "to": "p"
+     }
+    ],
+    "box": {
+     "x": 88,
+     "y": 554,
+     "w": 904,
+     "h": 676
+    }
+   }
+  },
+  {
+   "id": "parts",
+   "layout": "list",
+   "theme": "paper",
+   "eyebrow": "Page parts",
+   "title": "Common parts\nof a *page*",
+   "items": [
+    {
+     "title": "<header>",
+     "text": "The top: logo, title or intro."
+    },
+    {
+     "title": "<nav>",
+     "text": "Links to the main sections."
+    },
+    {
+     "title": "<main>",
+     "text": "The page's main content."
+    },
+    {
+     "title": "<footer>",
+     "text": "The bottom: links and credits."
+    }
+   ],
+   "compact": true,
+   "alt": "Common parts of a *page*. <header>: The top: logo, title or intro. <nav>: Links to the main sections. <main>: The page's main content. <footer>: The bottom: links and credits."
+  },
+  {
+   "id": "sides",
+   "layout": "cards",
+   "theme": "blue",
+   "eyebrow": "Two sides",
+   "title": "Front end,\nback *end.*",
+   "items": [
+    {
+     "tag": "FRONT",
+     "title": "What you see",
+     "text": "Runs in your browser.",
+     "color": "programming"
+    },
+    {
+     "tag": "BACK",
+     "title": "What serves it",
+     "text": "Runs on a server: data and logic.",
+     "color": "ai"
+    }
+   ],
+   "alt": "Front end, back *end.*. What you see: Runs in your browser. What serves it: Runs on a server: data and logic.",
+   "visual": {
+    "type": "diagram",
+    "box": {
+     "x": 88,
+     "y": 960,
+     "w": 904,
+     "h": 270
+    },
+    "nodes": [
+     {
+      "id": "a",
+      "x": 170,
+      "y": 135,
+      "w": 260,
+      "h": 130,
+      "label": "Browser",
+      "color": "programming",
+      "size": 36,
+      "sub": "front end"
+     },
+     {
+      "id": "b",
+      "x": 734,
+      "y": 135,
+      "w": 260,
+      "h": 130,
+      "label": "Server",
+      "color": "ai",
+      "size": 36,
+      "sub": "back end"
+     }
+    ],
+    "edges": [
+     {
+      "from": "a",
+      "to": "b",
+      "both": true,
+      "label": "request / response",
+      "dy": -24
+     }
+    ]
+   }
+  },
+  {
+   "id": "cta",
+   "layout": "cta",
+   "theme": "night",
+   "title": "Build your\nfirst *page.*",
+   "lead": "Try HTML and CSS Foundations.",
+   "button": "Link in bio",
+   "url": "devfoundyacadamy.is-cool.dev",
+   "alt": "Build your first page. Try HTML and CSS Foundations. DevFoundy Academy, link in bio.",
+   "visual": {
+    "type": "extruded-mark",
+    "box": {
+     "x": 0,
+     "y": 70,
+     "w": 1080,
+     "h": 440
+    }
+   }
+  }
+ ],
+ "caption": {
+  "hook": "What is actually inside a website? A quick tour.",
+  "paragraphs": [
+   "HTML gives structure, CSS gives style and JavaScript gives behaviour. Your browser turns those files into the page you see.",
+   "Which part would you like to learn first?"
+  ],
+  "cta": "HTML and CSS Foundations is a free course at DevFoundy Academy. Link in bio: devfoundyacadamy.is-cool.dev",
+  "hashtags": [
+   "DevFoundy",
+   "WebDevelopment",
+   "HTML",
+   "CSS",
+   "JavaScript",
+   "LearnToCode",
+   "FrontEnd",
+   "Programming",
+   "WebDesign",
+   "TechEducation"
+  ]
+ }
+}

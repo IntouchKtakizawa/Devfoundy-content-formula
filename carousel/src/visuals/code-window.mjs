@@ -5,7 +5,7 @@ function hl(line) {
   let s = esc(line);
   s = s.replace(/(\/\/.*$)/, '<i class="c">$1</i>');
   if (!s.includes('class="c"')) {
-    s = s.replace(/(&quot;[^&]*?&quot;|'[^']*?')/g, '<i class="s">$1</i>').replace(KW, '<i class="k">$1</i>').replace(/\b(\d+)\b/g, '<i class="n">$1</i>');
+    s = s.replace(/(&quot;[^&]*?&quot;|'[^']*?')/g, '<i class="s">$1</i>').replace(/(<[^>]*>)|\b(const|let|var|function|return|if|else|await|async|import|from|export|new|for|of|true|false|null|def|in)\b/g, (m, t, k) => t || `<i class="k">${k}</i>`).replace(/(<[^>]*>)|\b(\d+)\b/g, (m, t, n) => t || `<i class="n">${n}</i>`);
   }
   return s;
 }

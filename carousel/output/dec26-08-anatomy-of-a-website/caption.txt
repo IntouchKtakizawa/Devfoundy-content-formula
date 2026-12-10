@@ -1,0 +1,9 @@
+What is actually inside a website? A quick tour.
+
+HTML gives structure, CSS gives style and JavaScript gives behaviour. Your browser turns those files into the page you see.
+
+Which part would you like to learn first?
+
+HTML and CSS Foundations is a free course at DevFoundy Academy. Link in bio: devfoundyacadamy.is-cool.dev
+
+#DevFoundy #WebDevelopment #HTML #CSS #JavaScript #LearnToCode #FrontEnd #Programming #WebDesign #TechEducation

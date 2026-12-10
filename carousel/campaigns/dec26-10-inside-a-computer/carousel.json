@@ -1,0 +1,254 @@
+{
+ "id": "dec26-10-inside-a-computer",
+ "topic": "What happens inside a computer",
+ "type": "educational",
+ "brand": {
+  "badge": "Academy",
+  "url": "devfoundyacadamy.is-cool.dev",
+  "fullUrl": "https://devfoundyacadamy.is-cool.dev/",
+  "finalCue": "Link in bio"
+ },
+ "direction": {
+  "mood": "Dark hero, then paper, blue and night alternate."
+ },
+ "slides": [
+  {
+   "id": "hook",
+   "layout": "hook",
+   "theme": "night",
+   "eyebrow": "Under the hood",
+   "title": "What happens\ninside a\n*computer?*",
+   "alt": "What happens inside a computer? An isometric motherboard with a highlighted CPU, RAM, GPU and storage.",
+   "visual": {
+    "type": "board",
+    "box": {
+     "x": 0,
+     "y": 680,
+     "w": 1080,
+     "h": 540
+    },
+    "hot": "cpu"
+   }
+  },
+  {
+   "id": "ipo",
+   "layout": "diagram",
+   "theme": "paper",
+   "eyebrow": "The big picture",
+   "title": "Input, process,\n*output.*",
+   "body": "Every computer takes input, processes it and produces output. Storage keeps data.",
+   "alt": "Input, process, output. A keyboard provides input, the CPU and RAM process it, and a screen shows the output.",
+   "visual": {
+    "type": "flow",
+    "dir": "row",
+    "pad": 0,
+    "size": 40,
+    "nh": 180,
+    "items": [
+     {
+      "label": "Input",
+      "sub": "keyboard",
+      "color": "lavender",
+      "w": 210
+     },
+     {
+      "label": "Process",
+      "sub": "CPU + RAM",
+      "color": "orange",
+      "w": 230
+     },
+     {
+      "label": "Output",
+      "sub": "screen",
+      "color": "programming",
+      "w": 210
+     }
+    ],
+    "box": {
+     "x": 88,
+     "y": 554,
+     "w": 904,
+     "h": 676
+    }
+   }
+  },
+  {
+   "id": "cycle",
+   "layout": "diagram",
+   "theme": "night",
+   "eyebrow": "The CPU loop",
+   "title": "Fetch. Decode.\n*Execute.*",
+   "body": "The CPU repeats three steps for every instruction in a program.",
+   "alt": "Fetch, decode, execute. The CPU repeats these three steps for each instruction.",
+   "visual": {
+    "type": "cycle",
+    "rx": 250,
+    "ry": 258.0,
+    "center": "repeat",
+    "items": [
+     {
+      "label": "Fetch",
+      "sub": "get instruction",
+      "color": "lavender",
+      "w": 260
+     },
+     {
+      "label": "Decode",
+      "sub": "work out what",
+      "color": "professional",
+      "w": 260
+     },
+     {
+      "label": "Execute",
+      "sub": "do it",
+      "color": "programming",
+      "w": 260
+     }
+    ],
+    "nh": 116,
+    "size": 38,
+    "box": {
+     "x": 88,
+     "y": 554,
+     "w": 904,
+     "h": 676
+    }
+   }
+  },
+  {
+   "id": "bits",
+   "layout": "diagram",
+   "theme": "blue",
+   "eyebrow": "Underneath",
+   "title": "It all comes\ndown to *bits.*",
+   "body": "Chips are made of tiny electronic switches, on or off: 1 or 0.",
+   "alt": "It all comes down to bits. The word Hi is stored as two bytes: 01001000 for H and 01101001 for i.",
+   "visual": {
+    "type": "bits",
+    "rows": [
+     {
+      "bits": "01001000",
+      "label": "72 = “H”"
+     },
+     {
+      "bits": "01101001",
+      "label": "105 = “i”"
+     }
+    ],
+    "box": {
+     "x": 88,
+     "y": 554,
+     "w": 904,
+     "h": 676
+    }
+   }
+  },
+  {
+   "id": "memory",
+   "layout": "diagram",
+   "theme": "paper",
+   "eyebrow": "Memory",
+   "title": "Closer to the CPU\nmeans *faster.*",
+   "body": "Small, fast memory sits near the CPU. Large, slower storage sits further away.",
+   "alt": "Closer to the CPU means faster. Memory layers from fastest and smallest at the top, registers and cache, through RAM, to storage.",
+   "visual": {
+    "type": "layers",
+    "gap": 56,
+    "layers": [
+     {
+      "label": "Registers",
+      "sub": "fastest · smallest",
+      "color": "orange"
+     },
+     {
+      "label": "Cache",
+      "sub": "very fast",
+      "color": "professional"
+     },
+     {
+      "label": "RAM",
+      "sub": "working memory",
+      "color": "cs"
+     },
+     {
+      "label": "Storage",
+      "sub": "slowest · largest",
+      "color": "programming"
+     }
+    ],
+    "box": {
+     "x": 88,
+     "y": 554,
+     "w": 904,
+     "h": 676
+    }
+   }
+  },
+  {
+   "id": "keypress",
+   "layout": "list",
+   "theme": "blue",
+   "eyebrow": "One key press",
+   "title": "From key\nto *screen*",
+   "items": [
+    {
+     "title": "Keyboard",
+     "text": "Sends a signal to the computer."
+    },
+    {
+     "title": "Operating system",
+     "text": "Passes it to the active app."
+    },
+    {
+     "title": "CPU",
+     "text": "Runs the app's code for that key."
+    },
+    {
+     "title": "Screen",
+     "text": "Shows the new letter."
+    }
+   ],
+   "compact": true,
+   "alt": "From key to *screen*. Keyboard: Sends a signal to the computer. Operating system: Passes it to the active app. CPU: Runs the app's code for that key. Screen: Shows the new letter."
+  },
+  {
+   "id": "cta",
+   "layout": "cta",
+   "theme": "night",
+   "title": "Peek under\nthe *hood.*",
+   "lead": "Explore free technology courses.",
+   "button": "Link in bio",
+   "url": "devfoundyacadamy.is-cool.dev",
+   "alt": "Peek under the hood. Explore free technology courses. DevFoundy Academy, link in bio.",
+   "visual": {
+    "type": "extruded-mark",
+    "box": {
+     "x": 0,
+     "y": 70,
+     "w": 1080,
+     "h": 440
+    }
+   }
+  }
+ ],
+ "caption": {
+  "hook": "What really happens inside a computer when you press a key?",
+  "paragraphs": [
+   "Input, processing and output. The CPU fetches, decodes and executes instructions, memory feeds it data, and everything is stored as bits.",
+   "Follow for more tech explained simply."
+  ],
+  "cta": "Free technology education at DevFoundy Academy. Link in bio: devfoundyacadamy.is-cool.dev",
+  "hashtags": [
+   "DevFoundy",
+   "ComputerScience",
+   "HowComputersWork",
+   "CPU",
+   "RAM",
+   "Binary",
+   "TechExplained",
+   "LearnTech",
+   "Hardware",
+   "TechEducation"
+  ]
+ }
+}

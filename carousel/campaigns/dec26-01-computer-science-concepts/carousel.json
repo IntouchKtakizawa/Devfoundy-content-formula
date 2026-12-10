@@ -1,0 +1,262 @@
+{
+ "id": "dec26-01-computer-science-concepts",
+ "topic": "Five computer science concepts everyone should know",
+ "type": "educational",
+ "brand": {
+  "badge": "Academy",
+  "url": "devfoundyacadamy.is-cool.dev",
+  "fullUrl": "https://devfoundyacadamy.is-cool.dev/",
+  "finalCue": "Link in bio"
+ },
+ "direction": {
+  "mood": "Dark hero, then paper, blue and night alternate."
+ },
+ "slides": [
+  {
+   "id": "hook",
+   "layout": "hook",
+   "theme": "night",
+   "eyebrow": "Computer science basics",
+   "title": "5 computer\nscience ideas\neveryone\nshould *know.*",
+   "alt": "Five computer science concepts everyone should know. The letter A written as eight bits: 01000001.",
+   "visual": {
+    "type": "bits",
+    "box": {
+     "x": 88,
+     "y": 720,
+     "w": 904,
+     "h": 420
+    },
+    "rows": [
+     {
+      "bits": "01000001",
+      "label": "The letter “A”, stored as bits"
+     }
+    ]
+   }
+  },
+  {
+   "id": "binary",
+   "layout": "diagram",
+   "theme": "paper",
+   "eyebrow": "Concept 01",
+   "title": "Everything\nis *bits.*",
+   "body": "Computers store data as 0s and 1s. Eight bits make one byte.",
+   "alt": "Concept 1. Everything is bits. Eight bits make a byte. 01000001 is 65, the letter A. 01000010 is 66, the letter B.",
+   "visual": {
+    "type": "bits",
+    "rows": [
+     {
+      "bits": "01000001",
+      "label": "65 = “A”"
+     },
+     {
+      "bits": "01000010",
+      "label": "66 = “B”"
+     }
+    ],
+    "box": {
+     "x": 88,
+     "y": 554,
+     "w": 904,
+     "h": 676
+    }
+   },
+   "num": "01"
+  },
+  {
+   "id": "algorithm",
+   "layout": "diagram",
+   "theme": "blue",
+   "eyebrow": "Concept 02",
+   "title": "An algorithm\nis a *recipe.*",
+   "body": "A finite list of clear steps that turns an input into a result.",
+   "alt": "Concept 2. An algorithm is a recipe: a finite list of clear steps that turns an input into a result. Input, steps, output.",
+   "visual": {
+    "type": "flow",
+    "dir": "row",
+    "pad": 0,
+    "size": 40,
+    "nh": 180,
+    "items": [
+     {
+      "label": "Input",
+      "sub": "numbers",
+      "color": "lavender",
+      "w": 230
+     },
+     {
+      "label": "Steps",
+      "sub": "the algorithm",
+      "color": "professional",
+      "w": 230
+     },
+     {
+      "label": "Output",
+      "sub": "sorted list",
+      "color": "programming",
+      "w": 230
+     }
+    ],
+    "box": {
+     "x": 88,
+     "y": 554,
+     "w": 904,
+     "h": 676
+    }
+   },
+   "num": "02"
+  },
+  {
+   "id": "structures",
+   "layout": "diagram",
+   "theme": "night",
+   "eyebrow": "Concept 03",
+   "title": "Data needs\na *shape.*",
+   "body": "Arrays, lists and trees organise data so programs can use it quickly.",
+   "alt": "Concept 3. Data needs a shape. Arrays, lists and trees organise data. A tree diagram with a root, two nodes and four leaves.",
+   "visual": {
+    "type": "tree",
+    "root": {
+     "label": "tree",
+     "color": "orange",
+     "children": [
+      {
+       "label": "node",
+       "color": "lavender",
+       "children": [
+        {
+         "label": "leaf",
+         "color": "programming"
+        },
+        {
+         "label": "leaf",
+         "color": "programming"
+        }
+       ]
+      },
+      {
+       "label": "node",
+       "color": "lavender",
+       "children": [
+        {
+         "label": "leaf",
+         "color": "programming"
+        },
+        {
+         "label": "leaf",
+         "color": "programming"
+        }
+       ]
+      }
+     ]
+    },
+    "nh": 78,
+    "box": {
+     "x": 88,
+     "y": 554,
+     "w": 904,
+     "h": 676
+    }
+   },
+   "num": "03"
+  },
+  {
+   "id": "abstraction",
+   "layout": "diagram",
+   "theme": "paper",
+   "eyebrow": "Concept 04",
+   "title": "Hide the\n*detail.*",
+   "body": "You press a key without thinking about circuits. Each layer hides the one below it.",
+   "alt": "Concept 4. Hide the detail. Layers: your app on top, the operating system in the middle, hardware at the bottom.",
+   "visual": {
+    "type": "layers",
+    "layers": [
+     {
+      "label": "Your app",
+      "sub": "what you use",
+      "color": "ai"
+     },
+     {
+      "label": "Operating system",
+      "sub": "manages everything",
+      "color": "cs"
+     },
+     {
+      "label": "Hardware",
+      "sub": "circuits and chips",
+      "color": "professional"
+     }
+    ],
+    "gap": 64,
+    "box": {
+     "x": 88,
+     "y": 554,
+     "w": 904,
+     "h": 676
+    }
+   },
+   "num": "04"
+  },
+  {
+   "id": "recursion",
+   "layout": "code",
+   "theme": "blue",
+   "eyebrow": "Concept 05",
+   "title": "Recursion:\na function calls *itself.*",
+   "body": "It stops at a base case, so the calls can unwind.",
+   "alt": "Concept 5. Recursion: a function that calls itself. A factorial function with a base case.",
+   "visual": {
+    "type": "code-window",
+    "file": "factorial.js",
+    "code": [
+     "function factorial(n) {",
+     "  if (n <= 1) return 1; // base case",
+     "  return n * factorial(n - 1);",
+     "}",
+     "",
+     "factorial(4); // 24"
+    ]
+   }
+  },
+  {
+   "id": "cta",
+   "layout": "cta",
+   "theme": "night",
+   "title": "Now you know\nthe *basics.*",
+   "lead": "Build on them with free courses.",
+   "button": "Link in bio",
+   "url": "devfoundyacadamy.is-cool.dev",
+   "alt": "Now you know the basics. Build on them with free courses. DevFoundy Academy, link in bio.",
+   "visual": {
+    "type": "extruded-mark",
+    "box": {
+     "x": 0,
+     "y": 70,
+     "w": 1080,
+     "h": 440
+    }
+   }
+  }
+ ],
+ "caption": {
+  "hook": "Five computer science ideas that sit under almost everything you do with a computer.",
+  "paragraphs": [
+   "Binary, algorithms, data structures, abstraction and recursion. One idea per slide, in plain language.",
+   "Which one clicked for you first? Tell us below."
+  ],
+  "cta": "Free technology education at DevFoundy Academy. Link in bio: devfoundyacadamy.is-cool.dev",
+  "hashtags": [
+   "DevFoundy",
+   "ComputerScience",
+   "LearnToCode",
+   "Programming",
+   "Algorithms",
+   "DataStructures",
+   "Binary",
+   "Recursion",
+   "TechEducation",
+   "LearnProgramming"
+  ]
+ }
+}

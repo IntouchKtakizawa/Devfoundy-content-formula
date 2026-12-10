@@ -1,0 +1,9 @@
+RAM, CPU or GPU? Here is what each part of a computer actually does.
+
+The CPU follows instructions. RAM is the short-term workspace. The GPU handles lots of work in parallel. Storage keeps your files.
+
+Save this for the next time someone asks what to upgrade.
+
+Free technology education at DevFoundy Academy. Link in bio: devfoundyacadamy.is-cool.dev
+
+#DevFoundy #CPU #GPU #RAM #ComputerHardware #ComputerScience #TechExplained #LearnTech #HowComputersWork #TechEducation

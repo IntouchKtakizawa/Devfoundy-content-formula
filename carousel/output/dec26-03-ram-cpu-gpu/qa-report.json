@@ -1,0 +1,37 @@
+[
+  {
+    "slide": 1,
+    "name": "01-hook",
+    "issues": []
+  },
+  {
+    "slide": 2,
+    "name": "02-cpu",
+    "issues": []
+  },
+  {
+    "slide": 3,
+    "name": "03-ram",
+    "issues": []
+  },
+  {
+    "slide": 4,
+    "name": "04-gpu",
+    "issues": []
+  },
+  {
+    "slide": 5,
+    "name": "05-compare",
+    "issues": []
+  },
+  {
+    "slide": 6,
+    "name": "06-more-ram",
+    "issues": []
+  },
+  {
+    "slide": 7,
+    "name": "07-cta",
+    "issues": []
+  }
+]

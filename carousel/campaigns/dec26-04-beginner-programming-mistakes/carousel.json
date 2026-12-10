@@ -1,0 +1,307 @@
+{
+ "id": "dec26-04-beginner-programming-mistakes",
+ "topic": "Five programming mistakes beginners make",
+ "type": "educational",
+ "brand": {
+  "badge": "Academy",
+  "url": "devfoundyacadamy.is-cool.dev",
+  "fullUrl": "https://devfoundyacadamy.is-cool.dev/",
+  "finalCue": "Link in bio"
+ },
+ "direction": {
+  "mood": "Dark hero, then paper, blue and night alternate."
+ },
+ "slides": [
+  {
+   "id": "hook",
+   "layout": "hook",
+   "theme": "night",
+   "eyebrow": "For beginners",
+   "title": "5 mistakes\nbeginners\noften\n*make.*",
+   "alt": "Five mistakes beginner programmers often make. A code window with a typo, totl instead of total, and the error it produces.",
+   "visual": {
+    "type": "code-window",
+    "box": {
+     "x": 0,
+     "y": 700,
+     "w": 1080,
+     "h": 520
+    },
+    "file": "app.js",
+    "code": [
+     "let total = 3;",
+     "console.log(totl);",
+     "// ReferenceError:",
+     "// totl is not defined"
+    ]
+   }
+  },
+  {
+   "id": "copy",
+   "layout": "diagram",
+   "theme": "paper",
+   "eyebrow": "Mistake 01",
+   "title": "Copying code\nyou don't *get.*",
+   "body": "If you can't explain a line, you can't fix it when it breaks. Read it first.",
+   "alt": "Mistake 1. Copying code you don't understand. If you can't explain a line, you can't fix it. Code from the internet goes into your app.",
+   "visual": {
+    "type": "diagram",
+    "nodes": [
+     {
+      "id": "a",
+      "x": 170,
+      "y": 338.0,
+      "w": 260,
+      "h": 150,
+      "label": "Code from",
+      "sub": "the internet",
+      "color": "lavender",
+      "size": 38
+     },
+     {
+      "id": "b",
+      "x": 734,
+      "y": 338.0,
+      "w": 260,
+      "h": 150,
+      "label": "Your app",
+      "sub": "does it work?",
+      "color": "professional",
+      "size": 38
+     }
+    ],
+    "edges": [
+     {
+      "from": "a",
+      "to": "b",
+      "label": "why does",
+      "label2": "it work?",
+      "dy": -26
+     }
+    ],
+    "box": {
+     "x": 88,
+     "y": 554,
+     "w": 904,
+     "h": 676
+    }
+   },
+   "num": "01"
+  },
+  {
+   "id": "errors",
+   "layout": "code",
+   "theme": "blue",
+   "eyebrow": "Mistake 02",
+   "title": "Ignoring\nerror *messages.*",
+   "body": "They usually name the problem and where it happened.",
+   "alt": "Mistake 2. Ignoring error messages. An error message names the problem and the line where it happened.",
+   "visual": {
+    "type": "code-window",
+    "file": "error.txt",
+    "code": [
+     "TypeError: x is not a function",
+     "  at app.js:12",
+     "",
+     "// What failed: x",
+     "// Where: line 12 of app.js"
+    ]
+   }
+  },
+  {
+   "id": "many",
+   "layout": "cards",
+   "theme": "night",
+   "eyebrow": "Mistake 03",
+   "title": "Learning five\nlanguages at *once.*",
+   "items": [
+    {
+     "tag": "AT ONCE",
+     "title": "Five languages",
+     "text": "You keep restarting at the basics.",
+     "color": "orange"
+    },
+    {
+     "tag": "ONE FIRST",
+     "title": "One language",
+     "text": "Ideas carry over once you know one well.",
+     "color": "programming"
+    }
+   ],
+   "alt": "Learning five languages at *once.*. Five languages: You keep restarting at the basics. One language: Ideas carry over once you know one well.",
+   "visual": {
+    "type": "bars",
+    "box": {
+     "x": 88,
+     "y": 930,
+     "w": 904,
+     "h": 300
+    },
+    "values": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     9
+    ],
+    "top": [
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "colors": [
+     "orange",
+     "orange",
+     "orange",
+     "orange",
+     "orange",
+     "programming"
+    ],
+    "hMax": 170,
+    "stepX": 120,
+    "below": {
+     "2": "SPREAD THIN",
+     "5": "DEEP"
+    }
+   }
+  },
+  {
+   "id": "tutorials",
+   "layout": "diagram",
+   "theme": "paper",
+   "eyebrow": "Mistake 04",
+   "title": "Watching,\nnever *building.*",
+   "body": "Tutorials show the path. You learn by typing, breaking and fixing things yourself.",
+   "alt": "Mistake 4. Watching tutorials but never building. A loop: watch, build, break, fix.",
+   "visual": {
+    "type": "cycle",
+    "rx": 270,
+    "ry": 268.0,
+    "center": "practise",
+    "items": [
+     {
+      "label": "Watch",
+      "color": "lavender",
+      "w": 210
+     },
+     {
+      "label": "Build",
+      "color": "programming",
+      "w": 210
+     },
+     {
+      "label": "Break",
+      "color": "orange",
+      "w": 210
+     },
+     {
+      "label": "Fix",
+      "color": "professional",
+      "w": 210
+     }
+    ],
+    "nh": 116,
+    "size": 38,
+    "box": {
+     "x": 88,
+     "y": 554,
+     "w": 904,
+     "h": 676
+    }
+   },
+   "num": "04"
+  },
+  {
+   "id": "batches",
+   "layout": "diagram",
+   "theme": "blue",
+   "eyebrow": "Mistake 05",
+   "title": "Running code\ntoo *late.*",
+   "body": "Run your code after every small change. Then a bug has only one place to hide.",
+   "alt": "Mistake 5. Writing a lot before you run it. Write a few lines, run, check the output, repeat.",
+   "visual": {
+    "type": "flow",
+    "dir": "row",
+    "pad": 0,
+    "size": 40,
+    "nh": 180,
+    "items": [
+     {
+      "label": "Write",
+      "sub": "a few lines",
+      "color": "lavender",
+      "w": 190
+     },
+     {
+      "label": "Run",
+      "sub": "it now",
+      "color": "professional",
+      "w": 190
+     },
+     {
+      "label": "Check",
+      "sub": "the output",
+      "color": "cs",
+      "w": 190
+     },
+     {
+      "label": "Repeat",
+      "sub": "",
+      "color": "programming",
+      "w": 190
+     }
+    ],
+    "box": {
+     "x": 88,
+     "y": 554,
+     "w": 904,
+     "h": 676
+    }
+   },
+   "num": "05"
+  },
+  {
+   "id": "cta",
+   "layout": "cta",
+   "theme": "night",
+   "title": "Mistakes are\n*part of it.*",
+   "lead": "Start with Programming Fundamentals.",
+   "button": "Link in bio",
+   "url": "devfoundyacadamy.is-cool.dev",
+   "alt": "Mistakes are part of it. Start with Programming Fundamentals. DevFoundy Academy, link in bio.",
+   "visual": {
+    "type": "extruded-mark",
+    "box": {
+     "x": 0,
+     "y": 70,
+     "w": 1080,
+     "h": 440
+    }
+   }
+  }
+ ],
+ "caption": {
+  "hook": "Five mistakes beginner programmers often make, and the simple fix for each.",
+  "paragraphs": [
+   "Copying code you don't understand, ignoring error messages, learning too many languages at once, only watching tutorials, and writing too much before running it.",
+   "Which one have you made? (We have made all five.)"
+  ],
+  "cta": "Programming Fundamentals is a free course at DevFoundy Academy. Link in bio: devfoundyacadamy.is-cool.dev",
+  "hashtags": [
+   "DevFoundy",
+   "LearnToCode",
+   "Programming",
+   "BeginnerProgrammer",
+   "Coding",
+   "Debugging",
+   "SoftwareDevelopment",
+   "CodeNewbie",
+   "LearnProgramming",
+   "TechEducation"
+  ]
+ }
+}

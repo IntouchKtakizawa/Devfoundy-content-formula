@@ -1,0 +1,9 @@
+What actually happens when you open a website?
+
+Your browser sends a request, DNS turns a name into an address, the data is split into packets, and routers pass those packets along until they reach the server. Then the response comes back as packets too.
+
+Four steps, one idea each. Swipe through and save it for later.
+
+Free technology education at DevFoundy Academy. Link in bio: devfoundyacadamy.is-cool.dev
+
+#DevFoundy #HowTheInternetWorks #LearnToCode #ComputerScience #Networking #WebDevelopment #DNS #TechExplained #Programming #LearnTech

@@ -1,0 +1,259 @@
+{
+ "id": "dec26-12-how-developers-solve-problems",
+ "topic": "How software developers solve problems",
+ "type": "educational",
+ "brand": {
+  "badge": "Academy",
+  "url": "devfoundyacadamy.is-cool.dev",
+  "fullUrl": "https://devfoundyacadamy.is-cool.dev/",
+  "finalCue": "Link in bio"
+ },
+ "direction": {
+  "mood": "Dark hero, then paper, blue and night alternate."
+ },
+ "slides": [
+  {
+   "id": "hook",
+   "layout": "hook",
+   "theme": "night",
+   "eyebrow": "Developer habits",
+   "title": "How developers\nsolve\n*problems.*",
+   "alt": "How developers solve problems. A loop of five steps: understand, plan, build, test, refine.",
+   "visual": {
+    "type": "cycle",
+    "box": {
+     "x": 88,
+     "y": 640,
+     "w": 904,
+     "h": 570
+    },
+    "rx": 300,
+    "ry": 210,
+    "center": "loop",
+    "items": [
+     {
+      "label": "Understand",
+      "color": "lavender",
+      "w": 260
+     },
+     {
+      "label": "Plan",
+      "color": "professional",
+      "w": 170
+     },
+     {
+      "label": "Build",
+      "color": "programming",
+      "w": 190
+     },
+     {
+      "label": "Test",
+      "color": "creative",
+      "w": 170
+     },
+     {
+      "label": "Refine",
+      "color": "cs",
+      "w": 200
+     }
+    ]
+   }
+  },
+  {
+   "id": "break",
+   "layout": "diagram",
+   "theme": "paper",
+   "eyebrow": "Step 1",
+   "title": "Break it\ninto *pieces.*",
+   "body": "A big problem is just several small ones. Solve them one at a time.",
+   "alt": "Step 1. Break it into pieces. A to-do app splits into show list, add item, tick off and save.",
+   "visual": {
+    "type": "tree",
+    "root": {
+     "label": "to-do app",
+     "color": "orange",
+     "children": [
+      {
+       "label": "list",
+       "color": "lavender"
+      },
+      {
+       "label": "add",
+       "color": "lavender"
+      },
+      {
+       "label": "done",
+       "color": "lavender"
+      },
+      {
+       "label": "save",
+       "color": "lavender"
+      }
+     ]
+    },
+    "nh": 84,
+    "box": {
+     "x": 88,
+     "y": 554,
+     "w": 904,
+     "h": 676
+    }
+   }
+  },
+  {
+   "id": "plan",
+   "layout": "code",
+   "theme": "blue",
+   "eyebrow": "Step 2",
+   "title": "Plan before\nyou *type.*",
+   "body": "Plain-language comments turn a task into steps.",
+   "alt": "Step 2. Plan before you type. Comments listing the steps to add a to-do item.",
+   "visual": {
+    "type": "code-window",
+    "file": "plan.js",
+    "code": [
+     "// 1. read the input",
+     "// 2. is it empty? stop",
+     "// 3. add it to the list",
+     "// 4. show the list again"
+    ]
+   }
+  },
+  {
+   "id": "small",
+   "layout": "diagram",
+   "theme": "night",
+   "eyebrow": "Step 3",
+   "title": "Build small.\nTest *often.*",
+   "body": "Get one piece working, then check it before you move on.",
+   "alt": "Step 3. Build small, test often. Build one piece, test it, then move to the next.",
+   "visual": {
+    "type": "flow",
+    "dir": "row",
+    "pad": 0,
+    "size": 40,
+    "nh": 180,
+    "items": [
+     {
+      "label": "Build",
+      "sub": "one piece",
+      "color": "programming",
+      "w": 240
+     },
+     {
+      "label": "Test",
+      "sub": "does it work?",
+      "color": "professional",
+      "w": 270
+     },
+     {
+      "label": "Next",
+      "sub": "piece",
+      "color": "lavender",
+      "w": 240
+     }
+    ],
+    "box": {
+     "x": 88,
+     "y": 554,
+     "w": 904,
+     "h": 676
+    }
+   }
+  },
+  {
+   "id": "debug",
+   "layout": "list",
+   "theme": "paper",
+   "eyebrow": "Step 4",
+   "title": "Debug,\ndon't *guess*",
+   "items": [
+    {
+     "title": "Reproduce it",
+     "text": "Find steps that reliably trigger the bug."
+    },
+    {
+     "title": "Read the error",
+     "text": "It often points to the file and line."
+    },
+    {
+     "title": "Isolate",
+     "text": "Shrink the problem to the smallest case."
+    },
+    {
+     "title": "Change one thing",
+     "text": "Then test again."
+    }
+   ],
+   "compact": true,
+   "alt": "Debug, don't *guess*. Reproduce it: Find steps that reliably trigger the bug. Read the error: It often points to the file and line. Isolate: Shrink the problem to the smallest case. Change one thing: Then test again."
+  },
+  {
+   "id": "help",
+   "layout": "cards",
+   "theme": "blue",
+   "eyebrow": "Step 5",
+   "title": "Use the\nright *help.*",
+   "items": [
+    {
+     "tag": "DOCS",
+     "title": "Read the docs",
+     "text": "The official answer to how it works.",
+     "color": "programming"
+    },
+    {
+     "tag": "SEARCH",
+     "title": "Search the error",
+     "text": "Someone has likely hit it before.",
+     "color": "professional"
+    },
+    {
+     "tag": "ASK",
+     "title": "Ask clearly",
+     "text": "Share a small example and what you tried.",
+     "color": "lavender"
+    }
+   ],
+   "alt": "Use the right *help.*. Read the docs: The official answer to how it works. Search the error: Someone has likely hit it before. Ask clearly: Share a small example and what you tried."
+  },
+  {
+   "id": "cta",
+   "layout": "cta",
+   "theme": "night",
+   "title": "Think like\na *developer.*",
+   "lead": "Practise with free courses.",
+   "button": "Link in bio",
+   "url": "devfoundyacadamy.is-cool.dev",
+   "alt": "Think like a developer. Practise with free courses. DevFoundy Academy, link in bio.",
+   "visual": {
+    "type": "extruded-mark",
+    "box": {
+     "x": 0,
+     "y": 70,
+     "w": 1080,
+     "h": 440
+    }
+   }
+  }
+ ],
+ "caption": {
+  "hook": "How do developers solve problems? Not by knowing everything.",
+  "paragraphs": [
+   "Break the problem into pieces, plan, build small, test often, debug on purpose and use good help. It is a loop, not a talent.",
+   "What is the hardest bug you have ever fixed?"
+  ],
+  "cta": "Free technology education at DevFoundy Academy. Link in bio: devfoundyacadamy.is-cool.dev",
+  "hashtags": [
+   "DevFoundy",
+   "Programming",
+   "ProblemSolving",
+   "Debugging",
+   "SoftwareDevelopment",
+   "LearnToCode",
+   "CodingTips",
+   "ComputationalThinking",
+   "DeveloperLife",
+   "TechEducation"
+  ]
+ }
+}

@@ -1,0 +1,9 @@
+What really happens inside a computer when you press a key?
+
+Input, processing and output. The CPU fetches, decodes and executes instructions, memory feeds it data, and everything is stored as bits.
+
+Follow for more tech explained simply.
+
+Free technology education at DevFoundy Academy. Link in bio: devfoundyacadamy.is-cool.dev
+
+#DevFoundy #ComputerScience #HowComputersWork #CPU #RAM #Binary #TechExplained #LearnTech #Hardware #TechEducation

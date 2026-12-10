@@ -1,0 +1,340 @@
+{
+ "id": "dec26-05-ai-explained",
+ "topic": "Artificial intelligence explained",
+ "type": "educational",
+ "brand": {
+  "badge": "Academy",
+  "url": "devfoundyacadamy.is-cool.dev",
+  "fullUrl": "https://devfoundyacadamy.is-cool.dev/",
+  "finalCue": "Link in bio"
+ },
+ "direction": {
+  "mood": "Dark hero, then paper, blue and night alternate."
+ },
+ "slides": [
+  {
+   "id": "hook",
+   "layout": "hook",
+   "theme": "night",
+   "eyebrow": "AI explained",
+   "title": "What is\nartificial\n*intelligence?*",
+   "alt": "What is artificial intelligence? A neural network diagram with input, hidden and output layers and one highlighted path.",
+   "visual": {
+    "type": "neural",
+    "box": {
+     "x": 88,
+     "y": 640,
+     "w": 904,
+     "h": 560
+    },
+    "layers": [
+     3,
+     5,
+     5,
+     2
+    ],
+    "names": [
+     "input",
+     "hidden",
+     "output"
+    ],
+    "path": [
+     1,
+     2,
+     2,
+     0
+    ]
+   }
+  },
+  {
+   "id": "learn",
+   "layout": "diagram",
+   "theme": "paper",
+   "eyebrow": "The idea",
+   "title": "Software that\nlearns from *examples.*",
+   "body": "Instead of hand-written rules for everything, many AI systems learn patterns from data.",
+   "alt": "AI is software that learns from examples. Data goes into a model that learns patterns, then produces a prediction.",
+   "visual": {
+    "type": "flow",
+    "dir": "row",
+    "pad": 0,
+    "size": 40,
+    "nh": 180,
+    "items": [
+     {
+      "label": "Data",
+      "sub": "examples",
+      "color": "lavender",
+      "w": 210
+     },
+     {
+      "label": "Model",
+      "sub": "learns patterns",
+      "color": "orange",
+      "w": 240
+     },
+     {
+      "label": "Output",
+      "sub": "prediction",
+      "color": "programming",
+      "w": 210
+     }
+    ],
+    "box": {
+     "x": 88,
+     "y": 605,
+     "w": 904,
+     "h": 625
+    }
+   }
+  },
+  {
+   "id": "phases",
+   "layout": "diagram",
+   "theme": "blue",
+   "eyebrow": "Two phases",
+   "title": "First train.\nThen *use.*",
+   "body": "Training adjusts the model using lots of examples. Using it means giving new input.",
+   "alt": "Two phases. In training, examples build a model. In use, new input goes into the model, which gives an answer.",
+   "visual": {
+    "type": "diagram",
+    "nodes": [
+     {
+      "id": "e",
+      "x": 140,
+      "y": 148.72,
+      "w": 220,
+      "h": 110,
+      "label": "Examples",
+      "color": "lavender",
+      "size": 36
+     },
+     {
+      "id": "t",
+      "x": 452,
+      "y": 148.72,
+      "w": 220,
+      "h": 110,
+      "label": "Training",
+      "color": "professional",
+      "size": 36
+     },
+     {
+      "id": "m",
+      "x": 764,
+      "y": 148.72,
+      "w": 220,
+      "h": 110,
+      "label": "Model",
+      "color": "orange",
+      "size": 36
+     },
+     {
+      "id": "n",
+      "x": 764,
+      "y": 507.0,
+      "w": 220,
+      "h": 110,
+      "label": "New input",
+      "color": "cs",
+      "size": 36
+     },
+     {
+      "id": "a",
+      "x": 300,
+      "y": 507.0,
+      "w": 220,
+      "h": 110,
+      "label": "Answer",
+      "color": "programming",
+      "size": 36
+     }
+    ],
+    "edges": [
+     {
+      "from": "e",
+      "to": "t"
+     },
+     {
+      "from": "t",
+      "to": "m"
+     },
+     {
+      "from": "n",
+      "to": "m"
+     },
+     {
+      "from": "m",
+      "to": "a"
+     }
+    ],
+    "texts": [
+     {
+      "x": 0,
+      "y": 58.72,
+      "t": "1  Train",
+      "anchor": "start",
+      "accent": true
+     },
+     {
+      "x": 0,
+      "y": 417.0,
+      "t": "2  Use",
+      "anchor": "start",
+      "accent": true
+     }
+    ],
+    "box": {
+     "x": 88,
+     "y": 554,
+     "w": 904,
+     "h": 676
+    }
+   }
+  },
+  {
+   "id": "neural",
+   "layout": "diagram",
+   "theme": "night",
+   "eyebrow": "Neural networks",
+   "title": "Layers of tiny\n*calculations.*",
+   "body": "A neural network passes numbers through layers. Training adjusts the connections.",
+   "alt": "Neural networks are layers of tiny calculations. Numbers pass through layers, and training adjusts the connections.",
+   "visual": {
+    "type": "neural",
+    "layers": [
+     4,
+     6,
+     6,
+     3
+    ],
+    "names": [
+     "input",
+     "hidden layers",
+     "output"
+    ],
+    "path": [
+     2,
+     3,
+     3,
+     1
+    ],
+    "box": {
+     "x": 88,
+     "y": 554,
+     "w": 904,
+     "h": 676
+    }
+   }
+  },
+  {
+   "id": "llm",
+   "layout": "diagram",
+   "theme": "paper",
+   "eyebrow": "Language models",
+   "title": "Chatbots\npredict *text.*",
+   "body": "A language model learns from huge amounts of text to predict what comes next.",
+   "alt": "Language models predict text. Given the cat sat on the, the model scores likely next words, such as mat.",
+   "visual": {
+    "type": "flow",
+    "dir": "column",
+    "size": 34,
+    "nh": 116,
+    "items": [
+     {
+      "label": "the cat sat on the",
+      "sub": "input text",
+      "color": "lavender",
+      "w": 640,
+      "kind": "code"
+     },
+     {
+      "label": "Language model",
+      "sub": "scores likely next words",
+      "color": "orange",
+      "w": 640
+     },
+     {
+      "label": "mat",
+      "sub": "a likely next word",
+      "color": "programming",
+      "w": 640
+     }
+    ],
+    "box": {
+     "x": 88,
+     "y": 554,
+     "w": 904,
+     "h": 676
+    }
+   }
+  },
+  {
+   "id": "limits",
+   "layout": "cards",
+   "theme": "blue",
+   "eyebrow": "Good to know",
+   "title": "Strong at patterns.\nNot *magic.*",
+   "items": [
+    {
+     "tag": "GOOD AT",
+     "title": "Finding patterns",
+     "text": "Recognising images, sorting, translating.",
+     "color": "programming"
+    },
+    {
+     "tag": "WATCH FOR",
+     "title": "Confident mistakes",
+     "text": "It can sound sure and still be wrong.",
+     "color": "orange"
+    },
+    {
+     "tag": "REMEMBER",
+     "title": "It learns from data",
+     "text": "People choose and shape that data.",
+     "color": "cs"
+    }
+   ],
+   "alt": "Strong at patterns. Not *magic.*. Finding patterns: Recognising images, sorting, translating. Confident mistakes: It can sound sure and still be wrong. It learns from data: People choose and shape that data."
+  },
+  {
+   "id": "cta",
+   "layout": "cta",
+   "theme": "night",
+   "title": "Curious\nabout *AI?*",
+   "lead": "Start with Introduction to Artificial Intelligence.",
+   "button": "Link in bio",
+   "url": "devfoundyacadamy.is-cool.dev",
+   "alt": "Curious about AI? Start with Introduction to Artificial Intelligence. DevFoundy Academy, link in bio.",
+   "visual": {
+    "type": "extruded-mark",
+    "box": {
+     "x": 0,
+     "y": 70,
+     "w": 1080,
+     "h": 440
+    }
+   }
+  }
+ ],
+ "caption": {
+  "hook": "Artificial intelligence explained in seven slides, without the hype.",
+  "paragraphs": [
+   "Many AI systems learn patterns from data. Training builds the model, using it gives answers, and language models predict text. They are powerful, and they can be wrong.",
+   "Save this for the next AI debate you end up in."
+  ],
+  "cta": "Introduction to Artificial Intelligence is a free course at DevFoundy Academy. Link in bio: devfoundyacadamy.is-cool.dev",
+  "hashtags": [
+   "DevFoundy",
+   "ArtificialIntelligence",
+   "AIExplained",
+   "MachineLearning",
+   "NeuralNetworks",
+   "LLM",
+   "LearnAI",
+   "TechExplained",
+   "ComputerScience",
+   "TechEducation"
+  ]
+ }
+}

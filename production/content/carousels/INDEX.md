@@ -1,0 +1,25 @@
+# December 2026 Instagram carousels
+
+All slides are 1080x1350 PNG. Alt text for each slide is in that carousel's `caption.md` (paste into Instagram's accessibility field). Source and claim checks: [sources/](sources/).
+
+Dates come from [../CALENDAR.md](../CALENDAR.md) (carousel suggested the same day as that day's video, every second day, 2 to 30 Dec). They are suggestions; nothing is auto-published. Carousels 01 to 04 fall on dates before 2026-12-10, so reschedule if they were not posted.
+
+| # | Id / output folder | Topic | Slides | Suggested date | Caption | Sources |
+|---|---|---|---|---|---|---|
+| 01 | [dec26-01-computer-science-concepts](../../../carousel/output/dec26-01-computer-science-concepts/) | Five computer science concepts everyone should know | 7 | 2026-12-02 (Wed) | [caption.md](../../../carousel/output/dec26-01-computer-science-concepts/caption.md) | [carousel-01.md](sources/carousel-01.md) |
+| 02 | [dec26-02-how-the-internet-works](../../../carousel/output/dec26-02-how-the-internet-works/) | How the internet actually works | 7 | 2026-12-04 (Fri) | [caption.md](../../../carousel/output/dec26-02-how-the-internet-works/caption.md) | [carousel-02.md](sources/carousel-02.md) |
+| 03 | [dec26-03-ram-cpu-gpu](../../../carousel/output/dec26-03-ram-cpu-gpu/) | RAM vs CPU vs GPU | 7 | 2026-12-06 (Sun) | [caption.md](../../../carousel/output/dec26-03-ram-cpu-gpu/caption.md) | [carousel-03.md](sources/carousel-03.md) |
+| 04 | [dec26-04-beginner-programming-mistakes](../../../carousel/output/dec26-04-beginner-programming-mistakes/) | Five programming mistakes beginners make | 7 | 2026-12-08 (Tue) | [caption.md](../../../carousel/output/dec26-04-beginner-programming-mistakes/caption.md) | [carousel-04.md](sources/carousel-04.md) |
+| 05 | [dec26-05-ai-explained](../../../carousel/output/dec26-05-ai-explained/) | Artificial intelligence explained | 7 | 2026-12-10 (Thu) | [caption.md](../../../carousel/output/dec26-05-ai-explained/caption.md) | [carousel-05.md](sources/carousel-05.md) |
+| 06 | [dec26-06-start-learning-programming](../../../carousel/output/dec26-06-start-learning-programming/) | How to start learning programming | 7 | 2026-12-12 (Sat) | [caption.md](../../../carousel/output/dec26-06-start-learning-programming/caption.md) | [carousel-06.md](sources/carousel-06.md) |
+| 07 | [dec26-07-git-and-github](../../../carousel/output/dec26-07-git-and-github/) | Git and GitHub explained | 7 | 2026-12-14 (Mon) | [caption.md](../../../carousel/output/dec26-07-git-and-github/caption.md) | [carousel-07.md](sources/carousel-07.md) |
+| 08 | [dec26-08-anatomy-of-a-website](../../../carousel/output/dec26-08-anatomy-of-a-website/) | The anatomy of a website | 7 | 2026-12-16 (Wed) | [caption.md](../../../carousel/output/dec26-08-anatomy-of-a-website/caption.md) | [carousel-08.md](sources/carousel-08.md) |
+| 09 | [dec26-09-ai-myths](../../../carousel/output/dec26-09-ai-myths/) | Five myths about AI | 7 | 2026-12-18 (Fri) | [caption.md](../../../carousel/output/dec26-09-ai-myths/caption.md) | [carousel-09.md](sources/carousel-09.md) |
+| 10 | [dec26-10-inside-a-computer](../../../carousel/output/dec26-10-inside-a-computer/) | What happens inside a computer | 7 | 2026-12-20 (Sun) | [caption.md](../../../carousel/output/dec26-10-inside-a-computer/caption.md) | [carousel-10.md](sources/carousel-10.md) |
+| 11 | [dec26-11-understanding-algorithms](../../../carousel/output/dec26-11-understanding-algorithms/) | Understanding algorithms | 7 | 2026-12-22 (Tue) | [caption.md](../../../carousel/output/dec26-11-understanding-algorithms/caption.md) | [carousel-11.md](sources/carousel-11.md) |
+| 12 | [dec26-12-how-developers-solve-problems](../../../carousel/output/dec26-12-how-developers-solve-problems/) | How software developers solve problems | 7 | 2026-12-24 (Thu) | [caption.md](../../../carousel/output/dec26-12-how-developers-solve-problems/caption.md) | [carousel-12.md](sources/carousel-12.md) |
+| 13 | [dec26-13-inventions-that-changed-the-world](../../../carousel/output/dec26-13-inventions-that-changed-the-world/) | Technology inventions that changed the world | 6 | 2026-12-26 (Sat) | [caption.md](../../../carousel/output/dec26-13-inventions-that-changed-the-world/caption.md) | [carousel-13.md](sources/carousel-13.md) |
+| 14 | [dec26-14-explore-devfoundy-academy](../../../carousel/output/dec26-14-explore-devfoundy-academy/) | Explore DevFoundy Academy | 7 | 2026-12-28 (Mon) | [caption.md](../../../carousel/output/dec26-14-explore-devfoundy-academy/caption.md) | [carousel-14.md](sources/carousel-14.md) |
+| 15 | [dec26-15-learning-roadmap-2027](../../../carousel/output/dec26-15-learning-roadmap-2027/) | Your technology learning roadmap for 2027 | 6 | 2026-12-30 (Wed) | [caption.md](../../../carousel/output/dec26-15-learning-roadmap-2027/caption.md) | [carousel-15.md](sources/carousel-15.md) |
+
+Promo claims about DevFoundy Academy (carousels 14, 15 and every closing slide) must match the live site https://devfoundyacadamy.is-cool.dev/ at posting time.

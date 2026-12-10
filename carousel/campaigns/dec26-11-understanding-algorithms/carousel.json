@@ -1,0 +1,289 @@
+{
+ "id": "dec26-11-understanding-algorithms",
+ "topic": "Understanding algorithms",
+ "type": "educational",
+ "brand": {
+  "badge": "Academy",
+  "url": "devfoundyacadamy.is-cool.dev",
+  "fullUrl": "https://devfoundyacadamy.is-cool.dev/",
+  "finalCue": "Link in bio"
+ },
+ "direction": {
+  "mood": "Dark hero, then paper, blue and night alternate."
+ },
+ "slides": [
+  {
+   "id": "hook",
+   "layout": "hook",
+   "theme": "night",
+   "eyebrow": "Algorithms",
+   "title": "How do\ncomputers find\nthings *fast?*",
+   "alt": "How do computers find things fast? Eight sorted bars rising in height, one highlighted in orange.",
+   "visual": {
+    "type": "bars",
+    "box": {
+     "x": 88,
+     "y": 640,
+     "w": 904,
+     "h": 570
+    },
+    "values": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "top": [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "colors": [
+     "lavender",
+     "lavender",
+     "lavender",
+     "lavender",
+     "orange",
+     "lavender",
+     "lavender",
+     "lavender"
+    ],
+    "hMax": 330,
+    "stepX": 110
+   }
+  },
+  {
+   "id": "largest",
+   "layout": "code",
+   "theme": "paper",
+   "eyebrow": "An algorithm",
+   "title": "Clear steps,\none *goal.*",
+   "body": "This one finds the largest number in a list.",
+   "alt": "An algorithm is clear steps toward one goal. A function that finds the largest number in a list.",
+   "visual": {
+    "type": "code-window",
+    "file": "largest.js",
+    "code": [
+     "function largest(nums) {",
+     "  let max = nums[0];",
+     "  for (const n of nums) {",
+     "    if (n > max) max = n;",
+     "  }",
+     "  return max;",
+     "}"
+    ]
+   }
+  },
+  {
+   "id": "linear",
+   "layout": "diagram",
+   "theme": "blue",
+   "eyebrow": "Searching",
+   "title": "Linear search:\ncheck *everything.*",
+   "body": "Look at items one by one until you find the target. Works on any list.",
+   "alt": "Linear search checks items one by one. Searching for 42, the first five bars are checked and faded; the sixth bar, 42, is found.",
+   "visual": {
+    "type": "bars",
+    "values": [
+     18,
+     7,
+     31,
+     12,
+     26,
+     42,
+     9,
+     35
+    ],
+    "colors": [
+     "lavender",
+     "lavender",
+     "lavender",
+     "lavender",
+     "lavender",
+     "orange",
+     "lavender",
+     "lavender"
+    ],
+    "dim": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "stepX": 110,
+    "hMax": 386,
+    "below": {
+     "5": "FOUND 42"
+    },
+    "box": {
+     "x": 88,
+     "y": 554,
+     "w": 904,
+     "h": 676
+    }
+   }
+  },
+  {
+   "id": "binary",
+   "layout": "diagram",
+   "theme": "night",
+   "eyebrow": "Searching, faster",
+   "title": "Binary search:\nhalve the *list.*",
+   "body": "In a sorted list, check the middle and discard the half that cannot hold the target.",
+   "alt": "Binary search on a sorted list. The target is 57. The first middle value, 23, is too small, so the left half is faded. Low is 42, mid is 57 and high is 91.",
+   "visual": {
+    "type": "bars",
+    "values": [
+     3,
+     8,
+     15,
+     23,
+     42,
+     57,
+     68,
+     91
+    ],
+    "colors": [
+     "lavender",
+     "lavender",
+     "lavender",
+     "lavender",
+     "lavender",
+     "orange",
+     "lavender",
+     "lavender"
+    ],
+    "dim": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "stepX": 110,
+    "hMax": 386,
+    "below": {
+     "4": "LOW",
+     "5": "MID",
+     "7": "HIGH"
+    },
+    "topSize": 30,
+    "box": {
+     "x": 88,
+     "y": 554,
+     "w": 904,
+     "h": 676
+    }
+   }
+  },
+  {
+   "id": "twenty",
+   "layout": "stat",
+   "theme": "blue",
+   "eyebrow": "Why it matters",
+   "stat": "20",
+   "title": "*steps.*",
+   "body": "Binary search finds one item among a million sorted items in at most 20 comparisons.",
+   "chips": [],
+   "alt": "20 steps. Binary search finds one item among a million sorted items in at most 20 comparisons."
+  },
+  {
+   "id": "sort",
+   "layout": "diagram",
+   "theme": "paper",
+   "eyebrow": "Sorting",
+   "title": "Sorting: compare,\nswap, *repeat.*",
+   "body": "Bubble sort swaps neighbours that are out of order. Simple, but slow on long lists.",
+   "alt": "Sorting by comparing and swapping. Bubble sort swaps out-of-order neighbours; the first two bars, 5 and 2, are highlighted for a swap.",
+   "visual": {
+    "type": "bars",
+    "values": [
+     5,
+     2,
+     7,
+     3,
+     6,
+     1,
+     4
+    ],
+    "top": [
+     "5",
+     "2",
+     "7",
+     "3",
+     "6",
+     "1",
+     "4"
+    ],
+    "colors": [
+     "orange",
+     "orange",
+     "lavender",
+     "lavender",
+     "lavender",
+     "lavender",
+     "lavender"
+    ],
+    "stepX": 120,
+    "hMax": 406,
+    "below": {
+     "0": "SWAP"
+    },
+    "box": {
+     "x": 88,
+     "y": 554,
+     "w": 904,
+     "h": 676
+    }
+   }
+  },
+  {
+   "id": "cta",
+   "layout": "cta",
+   "theme": "night",
+   "title": "Think in\n*algorithms.*",
+   "lead": "Try Algorithms and Data Structures.",
+   "button": "Link in bio",
+   "url": "devfoundyacadamy.is-cool.dev",
+   "alt": "Think in algorithms. Try Algorithms and Data Structures. DevFoundy Academy, link in bio.",
+   "visual": {
+    "type": "extruded-mark",
+    "box": {
+     "x": 0,
+     "y": 70,
+     "w": 1080,
+     "h": 440
+    }
+   }
+  }
+ ],
+ "caption": {
+  "hook": "How do computers find things fast? With algorithms.",
+  "paragraphs": [
+   "An algorithm is a list of clear steps. Linear search checks everything. Binary search halves a sorted list each step, so a million items need at most 20 checks.",
+   "Save this for your next coding interview prep, or just for curiosity."
+  ],
+  "cta": "Algorithms and Data Structures is a free course at DevFoundy Academy. Link in bio: devfoundyacadamy.is-cool.dev",
+  "hashtags": [
+   "DevFoundy",
+   "Algorithms",
+   "DataStructures",
+   "BinarySearch",
+   "Sorting",
+   "ComputerScience",
+   "LearnToCode",
+   "Programming",
+   "CodingInterview",
+   "TechEducation"
+  ]
+ }
+}

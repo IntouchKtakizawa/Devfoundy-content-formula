@@ -1,0 +1,219 @@
+{
+ "id": "dec26-15-learning-roadmap-2027",
+ "topic": "Your technology learning roadmap for 2027",
+ "type": "educational",
+ "brand": {
+  "badge": "Academy",
+  "url": "devfoundyacadamy.is-cool.dev",
+  "fullUrl": "https://devfoundyacadamy.is-cool.dev/",
+  "finalCue": "Link in bio"
+ },
+ "direction": {
+  "mood": "Dark hero, then paper, blue and night alternate."
+ },
+ "slides": [
+  {
+   "id": "hook",
+   "layout": "hook",
+   "theme": "night",
+   "eyebrow": "Roadmap",
+   "title": "Your 2027\nlearning\n*roadmap.*",
+   "alt": "Your 2027 learning roadmap. Six blocks rising from stage one to stage six.",
+   "visual": {
+    "type": "bars",
+    "box": {
+     "x": 88,
+     "y": 600,
+     "w": 904,
+     "h": 610
+    },
+    "values": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "top": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6"
+    ],
+    "colors": [
+     "professional",
+     "programming",
+     "creative",
+     "cs",
+     "ai",
+     "lavender"
+    ],
+    "hMax": 360,
+    "stepX": 136,
+    "below": {
+     "0": "BASE",
+     "2": "WEB",
+     "5": "BUILD"
+    }
+   }
+  },
+  {
+   "id": "early",
+   "layout": "timeline",
+   "theme": "paper",
+   "eyebrow": "Stages 1 to 3",
+   "title": "From zero\nto *web.*",
+   "items": [
+    {
+     "when": "Stage 1",
+     "title": "Foundations",
+     "text": "How programs work. Programming Fundamentals."
+    },
+    {
+     "when": "Stage 2",
+     "title": "One language",
+     "text": "Python for Beginners first, then JavaScript Fundamentals."
+    },
+    {
+     "when": "Stage 3",
+     "title": "Web and Git",
+     "text": "HTML and CSS Foundations, then Git and GitHub."
+    }
+   ],
+   "alt": "From zero to *web.*. Stage 1: Foundations. How programs work. Programming Fundamentals. Stage 2: One language. Python for Beginners first, then JavaScript Fundamentals. Stage 3: Web and Git. HTML and CSS Foundations, then Git and GitHub."
+  },
+  {
+   "id": "later",
+   "layout": "timeline",
+   "theme": "blue",
+   "eyebrow": "Stages 4 to 6",
+   "title": "Go\n*deeper.*",
+   "items": [
+    {
+     "when": "Stage 4",
+     "title": "Data",
+     "text": "Databases and SQL, then Algorithms and Data Structures."
+    },
+    {
+     "when": "Stage 5",
+     "title": "AI",
+     "text": "Introduction to AI, then Prompt Engineering Fundamentals."
+    },
+    {
+     "when": "Stage 6",
+     "title": "Build",
+     "text": "A project of your own, finished and shared."
+    }
+   ],
+   "alt": "Go *deeper.*. Stage 4: Data. Databases and SQL, then Algorithms and Data Structures. Stage 5: AI. Introduction to AI, then Prompt Engineering Fundamentals. Stage 6: Build. A project of your own, finished and shared."
+  },
+  {
+   "id": "loop",
+   "layout": "diagram",
+   "theme": "night",
+   "eyebrow": "The habit",
+   "title": "Learn. Build.\n*Repeat.*",
+   "body": "Each stage ends with something you made. Revisit what felt hard.",
+   "alt": "Learn, build, repeat. A loop of learn, build and share.",
+   "visual": {
+    "type": "cycle",
+    "rx": 250,
+    "ry": 258.0,
+    "center": "repeat",
+    "items": [
+     {
+      "label": "Learn",
+      "color": "lavender",
+      "w": 220
+     },
+     {
+      "label": "Build",
+      "color": "programming",
+      "w": 220
+     },
+     {
+      "label": "Share",
+      "color": "professional",
+      "w": 220
+     }
+    ],
+    "nh": 116,
+    "size": 38,
+    "box": {
+     "x": 88,
+     "y": 554,
+     "w": 904,
+     "h": 676
+    }
+   }
+  },
+  {
+   "id": "rules",
+   "layout": "list",
+   "theme": "paper",
+   "eyebrow": "Rules of the road",
+   "title": "Keep it\n*simple*",
+   "items": [
+    {
+     "title": "One stage at a time",
+     "text": "Finish one before the next."
+    },
+    {
+     "title": "Build something small",
+     "text": "Make it at every stage."
+    },
+    {
+     "title": "Revisit the hard parts",
+     "text": "Spaced practice helps ideas stick."
+    },
+    {
+     "title": "Go at your pace",
+     "text": "There is no deadline."
+    }
+   ],
+   "compact": true,
+   "alt": "Keep it *simple*. One stage at a time: Finish one before the next. Build something small: Make it at every stage. Revisit the hard parts: Spaced practice helps ideas stick. Go at your pace: There is no deadline."
+  },
+  {
+   "id": "cta",
+   "layout": "cta",
+   "theme": "night",
+   "title": "Start your\n*roadmap.*",
+   "lead": "Free courses at DevFoundy Academy.",
+   "button": "Link in bio",
+   "url": "devfoundyacadamy.is-cool.dev",
+   "alt": "Start your roadmap. Free courses at DevFoundy Academy. DevFoundy Academy, link in bio.",
+   "visual": {
+    "type": "extruded-mark",
+    "box": {
+     "x": 0,
+     "y": 70,
+     "w": 1080,
+     "h": 440
+    }
+   }
+  }
+ ],
+ "caption": {
+  "hook": "Your 2027 technology learning roadmap: a simple path from beginner to builder.",
+  "paragraphs": [
+   "Six stages: foundations, one language, web and Git, data, AI, and a project of your own. No timelines and no promises, just an order that makes sense.",
+   "Which stage are you at?"
+  ],
+  "cta": "Every course named here is free at DevFoundy Academy. Link in bio: devfoundyacadamy.is-cool.dev",
+  "hashtags": [
+   "DevFoundy",
+   "LearningRoadmap",
+   "LearnToCode",
+   "Programming",
+   "Roadmap2027",
+   "WebDevelopment",
+   "AI",
+   "SoftwareDevelopment",
+   "TechEducation"
+  ]
+ }
+}

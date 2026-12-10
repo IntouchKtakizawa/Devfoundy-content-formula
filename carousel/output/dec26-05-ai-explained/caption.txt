@@ -1,0 +1,9 @@
+Artificial intelligence explained in seven slides, without the hype.
+
+Many AI systems learn patterns from data. Training builds the model, using it gives answers, and language models predict text. They are powerful, and they can be wrong.
+
+Save this for the next AI debate you end up in.
+
+Introduction to Artificial Intelligence is a free course at DevFoundy Academy. Link in bio: devfoundyacadamy.is-cool.dev
+
+#DevFoundy #ArtificialIntelligence #AIExplained #MachineLearning #NeuralNetworks #LLM #LearnAI #TechExplained #ComputerScience #TechEducation

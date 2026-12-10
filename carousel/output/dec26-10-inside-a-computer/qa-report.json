@@ -1,0 +1,37 @@
+[
+  {
+    "slide": 1,
+    "name": "01-hook",
+    "issues": []
+  },
+  {
+    "slide": 2,
+    "name": "02-ipo",
+    "issues": []
+  },
+  {
+    "slide": 3,
+    "name": "03-cycle",
+    "issues": []
+  },
+  {
+    "slide": 4,
+    "name": "04-bits",
+    "issues": []
+  },
+  {
+    "slide": 5,
+    "name": "05-memory",
+    "issues": []
+  },
+  {
+    "slide": 6,
+    "name": "06-keypress",
+    "issues": []
+  },
+  {
+    "slide": 7,
+    "name": "07-cta",
+    "issues": []
+  }
+]
