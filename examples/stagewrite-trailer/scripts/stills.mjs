@@ -1,0 +1,22 @@
+// Stills for QA: node examples/stagewrite-trailer/scripts/stills.mjs <comp> <outDir> <seconds...>   (env SUB=subsamples, GL=angle)
+import { bundle } from "@remotion/bundler";
+import { openBrowser, renderStill, selectComposition } from "@remotion/renderer";
+import fs from "node:fs";
+import path from "node:path";
+const here = import.meta.dirname;
+const [comp, outDir, ...secs] = process.argv.slice(2);
+const CHROME = process.env.CHROME_PATH || "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome";
+const gl = process.env.GL || "angle";
+const serveUrl = await bundle({ entryPoint: path.join(here, "../src/index.ts"), publicDir: path.join(here, "../public"), onProgress: () => {} });
+const browser = await openBrowser("chrome", { browserExecutable: CHROME, chromiumOptions: { gl } });
+const inputProps = { subsamples: Number(process.env.SUB || 1), overlay: process.env.OVERLAY !== "0", audio: false };
+const composition = await selectComposition({ serveUrl, id: comp, inputProps, puppeteerInstance: browser, browserExecutable: CHROME, chromiumOptions: { gl } });
+for (const s of secs) {
+  const f = Math.round(Number(s) * 60);
+  const t0 = Date.now();
+  await renderStill({ composition, serveUrl, frame: f, output: path.resolve(outDir, `s${String(s).padStart(5, "0")}.png`), inputProps, puppeteerInstance: browser, browserExecutable: CHROME, chromiumOptions: { gl }, timeoutInMilliseconds: 180000 });
+  console.log("t", s, ((Date.now() - t0) / 1000).toFixed(1) + "s");
+}
+await browser.close({ silent: true });
+// each bundle is ~550 MB in the system temp folder and Remotion never removes it
+fs.rmSync(serveUrl, { recursive: true, force: true });

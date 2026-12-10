@@ -1,0 +1,117 @@
+{
+ "bpm": 120,
+ "duration": 60.0,
+ "lines": [
+  {
+   "text": "Before the first note.",
+   "start": 1.0,
+   "end": 2.32
+  },
+  {
+   "text": "Before the first chord.",
+   "start": 3.0,
+   "end": 4.16
+  },
+  {
+   "text": "Before the world hears anything\u2026",
+   "start": 5.0,
+   "end": 6.72
+  },
+  {
+   "text": "There is an idea.",
+   "start": 7.6,
+   "end": 8.58
+  },
+  {
+   "text": "But ideas were never meant to stay silent.",
+   "start": 10.5,
+   "end": 13.26
+  },
+  {
+   "text": "Music isn't built by limitations.",
+   "start": 16.0,
+   "end": 17.98
+  },
+  {
+   "text": "It's built by imagination.",
+   "start": 18.4,
+   "end": 20.063
+  },
+  {
+   "text": "So why should your tools stand in its way?",
+   "start": 21.0,
+   "end": 23.187
+  },
+  {
+   "text": "Introducing StageWrite Studio.",
+   "start": 25.04,
+   "end": 27.48
+  },
+  {
+   "text": "A new space for musical creation.",
+   "start": 28.3,
+   "end": 30.54
+  },
+  {
+   "text": "Where complexity becomes clarity.",
+   "start": 32.0,
+   "end": 34.112
+  },
+  {
+   "text": "Where imagination becomes composition.",
+   "start": 35.0,
+   "end": 37.343
+  },
+  {
+   "text": "And where silence becomes something extraordinary.",
+   "start": 38.5,
+   "end": 41.443
+  },
+  {
+   "text": "Don't just write music.",
+   "start": 46.0,
+   "end": 47.4
+  },
+  {
+   "text": "Give your ideas a voice.",
+   "start": 48.5,
+   "end": 50.22
+  },
+  {
+   "text": "StageWrite Studio.",
+   "start": 52.8,
+   "end": 54.28
+  },
+  {
+   "text": "Make the unheard, heard.",
+   "start": 54.5,
+   "end": 56.3
+  },
+  {
+   "text": "Developed by DevFoundy.",
+   "start": 57.6,
+   "end": 59.027
+  }
+ ],
+ "hits": {
+  "idea": 8.0,
+  "rise": 16.0,
+  "reveal": 26.0,
+  "drive": 32.0,
+  "drop": 45.0,
+  "final": 56.5
+ },
+ "whoosh": [
+  11.95,
+  15.8,
+  21.9,
+  28.1,
+  31.8,
+  34.8,
+  38.3,
+  41.3,
+  42.3,
+  43.3,
+  50.3
+ ]
+}
