@@ -2,14 +2,14 @@
   "id": "showcase-template",
   "topic": "Project showcase",
   "type": "showcase",
-  "brand": { "badge": "Studio", "url": "devfoundy.github.io/DevFoundy", "finalCue": "See more" },
+  "brand": { "badge": "Studio", "url": "devfoundy.devfoundy.workers.dev", "finalCue": "See more" },
   "direction": { "mood": "Gallery feel. Paper slides with perspective cards, a night code slide for the build story." },
   "slides": [
     { "id": "hook", "layout": "intro", "theme": "paper", "eyebrow": "Project", "title": "Built to\nsolve one\n*problem.*", "body": "A short line about what this project does.",
       "visual": { "type": "course-cards", "cards": [ { "school": "creative", "kind": "Project", "title": "Project name" }, { "school": "programming", "kind": "Project", "title": "Another build" }, { "school": "ai", "kind": "Project", "code": "V1", "title": "Featured project" } ] } },
     { "id": "build", "layout": "code", "theme": "night", "eyebrow": "Under the hood", "title": "Small core,\n*clean* API.", "body": "The one design decision that mattered.",
       "visual": { "type": "code-window", "file": "app.js", "code": ["const app = createApp()", "app.use(storage.local())", "app.mount('#root')"] } },
-    { "id": "cta", "layout": "cta", "theme": "night", "title": "See it\n*live.*", "lead": "Explore more DevFoundy projects.", "button": "See more", "url": "devfoundy.github.io/DevFoundy", "visual": { "type": "extruded-mark" } }
+    { "id": "cta", "layout": "cta", "theme": "night", "title": "See it\n*live.*", "lead": "Explore more DevFoundy projects.", "button": "See more", "url": "devfoundy.devfoundy.workers.dev", "visual": { "type": "extruded-mark" } }
   ],
   "caption": { "hook": "Hook line.", "paragraphs": ["Body paragraph."], "cta": "Link in bio.", "hashtags": ["DevFoundy"] }
 }
