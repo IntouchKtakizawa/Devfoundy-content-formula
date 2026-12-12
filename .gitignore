@@ -17,3 +17,4 @@ production/public/audio/*.wav
 # StageWrite trailer: OFL fonts are fetched (scripts/fetch-fonts.sh); ElevenLabs + sample sources stay local (see ATTRIBUTION.md)
 examples/*/public/fonts/*
 examples/stagewrite-trailer/audio-src/
+examples/*/public/audio/**/*.wav

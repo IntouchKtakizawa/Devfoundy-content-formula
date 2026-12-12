@@ -1,0 +1,380 @@
+[
+ {
+  "id": "adaptive-learning-prototype-design",
+  "code": "DFA-0788",
+  "title": "Adaptive Learning Prototype Design",
+  "school": "education",
+  "track": "Educational Technology"
+ },
+ {
+  "id": "ai-assisted-development",
+  "code": null,
+  "title": "AI-Assisted Software Development",
+  "school": "ai",
+  "track": null
+ },
+ {
+  "id": "algorithms-data-structures",
+  "code": null,
+  "title": "Algorithms and Data Structures",
+  "school": "cs",
+  "track": null
+ },
+ {
+  "id": "aligning-practice-and-assessment",
+  "code": "DFA-0763",
+  "title": "Aligning Practice and Assessment",
+  "school": "education",
+  "track": "Instructional Design"
+ },
+ {
+  "id": "attention-and-cognitive-load",
+  "code": "DFA-0752",
+  "title": "Attention and Cognitive Load",
+  "school": "education",
+  "track": "Learning Science"
+ },
+ {
+  "id": "blended-learning-journeys",
+  "code": "DFA-0767",
+  "title": "Blended Learning Journeys",
+  "school": "education",
+  "track": "Instructional Design"
+ },
+ {
+  "id": "build-an-educational-tool-pilot",
+  "code": "DFA-0790",
+  "title": "Build an Educational Tool Pilot",
+  "school": "education",
+  "track": "Educational Technology"
+ },
+ {
+  "id": "community-challenge-design",
+  "code": "DFA-0794",
+  "title": "Community Challenge Design",
+  "school": "education",
+  "track": "Learning Community Leadership"
+ },
+ {
+  "id": "community-knowledge-sharing",
+  "code": "DFA-0797",
+  "title": "Community Knowledge Sharing",
+  "school": "education",
+  "track": "Learning Community Leadership"
+ },
+ {
+  "id": "create-a-complete-mini-course",
+  "code": "DFA-0770",
+  "title": "Create a Complete Mini Course",
+  "school": "education",
+  "track": "Instructional Design"
+ },
+ {
+  "id": "curriculum-mapping-studio",
+  "code": "DFA-0768",
+  "title": "Curriculum Mapping Studio",
+  "school": "education",
+  "track": "Instructional Design"
+ },
+ {
+  "id": "cybersecurity-fundamentals",
+  "code": null,
+  "title": "Cybersecurity Fundamentals",
+  "school": "cs",
+  "track": null
+ },
+ {
+  "id": "databases-sql",
+  "code": null,
+  "title": "Databases and SQL",
+  "school": "cs",
+  "track": null
+ },
+ {
+  "id": "design-an-evidence-informed-lesson",
+  "code": "DFA-0760",
+  "title": "Design an Evidence Informed Lesson",
+  "school": "education",
+  "track": "Learning Science"
+ },
+ {
+  "id": "designing-practice-activities",
+  "code": "DFA-0754",
+  "title": "Designing Practice Activities",
+  "school": "education",
+  "track": "Learning Science"
+ },
+ {
+  "id": "digital-classroom-accessibility",
+  "code": "DFA-0782",
+  "title": "Digital Classroom Accessibility",
+  "school": "education",
+  "track": "Educational Technology"
+ },
+ {
+  "id": "educational-app-usability-testing",
+  "code": "DFA-0787",
+  "title": "Educational App Usability Testing",
+  "school": "education",
+  "track": "Educational Technology"
+ },
+ {
+  "id": "evaluating-learning-interventions",
+  "code": "DFA-0759",
+  "title": "Evaluating Learning Interventions",
+  "school": "education",
+  "track": "Learning Science"
+ },
+ {
+  "id": "feedback-that-improves-learning",
+  "code": "DFA-0755",
+  "title": "Feedback that Improves Learning",
+  "school": "education",
+  "track": "Learning Science"
+ },
+ {
+  "id": "git-and-github",
+  "code": null,
+  "title": "Git and GitHub",
+  "school": "programming",
+  "track": null
+ },
+ {
+  "id": "gradebook-workflow-design",
+  "code": "DFA-0785",
+  "title": "Gradebook Workflow Design",
+  "school": "education",
+  "track": "Educational Technology"
+ },
+ {
+  "id": "healthy-participation-metrics",
+  "code": "DFA-0798",
+  "title": "Healthy Participation Metrics",
+  "school": "education",
+  "track": "Learning Community Leadership"
+ },
+ {
+  "id": "html-css-foundations",
+  "code": null,
+  "title": "HTML and CSS Foundations",
+  "school": "programming",
+  "track": null
+ },
+ {
+  "id": "instructional-quality-reviews",
+  "code": "DFA-0769",
+  "title": "Instructional Quality Reviews",
+  "school": "education",
+  "track": "Instructional Design"
+ },
+ {
+  "id": "interactive-quiz-authoring",
+  "code": "DFA-0783",
+  "title": "Interactive Quiz Authoring",
+  "school": "education",
+  "track": "Educational Technology"
+ },
+ {
+  "id": "interactive-tutorial-authoring",
+  "code": "DFA-0765",
+  "title": "Interactive Tutorial Authoring",
+  "school": "education",
+  "track": "Instructional Design"
+ },
+ {
+  "id": "intro-to-ai",
+  "code": null,
+  "title": "Introduction to Artificial Intelligence",
+  "school": "ai",
+  "track": null
+ },
+ {
+  "id": "javascript-fundamentals",
+  "code": null,
+  "title": "JavaScript Fundamentals",
+  "school": "programming",
+  "track": null
+ },
+ {
+  "id": "launch-supportive-learning-club",
+  "code": "DFA-0800",
+  "title": "Launch a Supportive Learning Club",
+  "school": "education",
+  "track": "Learning Community Leadership"
+ },
+ {
+  "id": "learner-showcase-organization",
+  "code": "DFA-0795",
+  "title": "Learner Showcase Organization",
+  "school": "education",
+  "track": "Learning Community Leadership"
+ },
+ {
+  "id": "learning-content-interoperability",
+  "code": "DFA-0786",
+  "title": "Learning Content Interoperability",
+  "school": "education",
+  "track": "Educational Technology"
+ },
+ {
+  "id": "learning-event-data-models",
+  "code": "DFA-0784",
+  "title": "Learning Event Data Models",
+  "school": "education",
+  "track": "Educational Technology"
+ },
+ {
+  "id": "learning-platform-basics",
+  "code": "DFA-0781",
+  "title": "Learning Platform Basics",
+  "school": "education",
+  "track": "Educational Technology"
+ },
+ {
+  "id": "learning-transfer-research",
+  "code": "DFA-0758",
+  "title": "Learning Transfer Research",
+  "school": "education",
+  "track": "Learning Science"
+ },
+ {
+  "id": "lesson-storyboarding",
+  "code": "DFA-0762",
+  "title": "Lesson Storyboarding",
+  "school": "education",
+  "track": "Instructional Design"
+ },
+ {
+  "id": "llms-explained",
+  "code": null,
+  "title": "Large Language Models Explained",
+  "school": "ai",
+  "track": null
+ },
+ {
+  "id": "memory-and-retrieval-basics",
+  "code": "DFA-0751",
+  "title": "Memory and Retrieval Basics",
+  "school": "education",
+  "track": "Learning Science"
+ },
+ {
+  "id": "microlearning-production",
+  "code": "DFA-0764",
+  "title": "Microlearning Production",
+  "school": "education",
+  "track": "Instructional Design"
+ },
+ {
+  "id": "misconception-diagnosis",
+  "code": "DFA-0757",
+  "title": "Misconception Diagnosis",
+  "school": "education",
+  "track": "Learning Science"
+ },
+ {
+  "id": "motivation-and-learner-agency",
+  "code": "DFA-0753",
+  "title": "Motivation and Learner Agency",
+  "school": "education",
+  "track": "Learning Science"
+ },
+ {
+  "id": "peer-mentor-program-basics",
+  "code": "DFA-0793",
+  "title": "Peer Mentor Program Basics",
+  "school": "education",
+  "track": "Learning Community Leadership"
+ },
+ {
+  "id": "privacy-aware-learning-analytics",
+  "code": "DFA-0789",
+  "title": "Privacy Aware Learning Analytics",
+  "school": "education",
+  "track": "Educational Technology"
+ },
+ {
+  "id": "programming-fundamentals",
+  "code": null,
+  "title": "Programming Fundamentals",
+  "school": "programming",
+  "track": null
+ },
+ {
+  "id": "prompt-engineering-fundamentals",
+  "code": null,
+  "title": "Prompt Engineering Fundamentals",
+  "school": "ai",
+  "track": null
+ },
+ {
+  "id": "python-for-beginners",
+  "code": null,
+  "title": "Python for Beginners",
+  "school": "programming",
+  "track": null
+ },
+ {
+  "id": "scaling-mentor-communities",
+  "code": "DFA-0799",
+  "title": "Scaling a Mentor Community",
+  "school": "education",
+  "track": "Learning Community Leadership"
+ },
+ {
+  "id": "scenario-based-learning-design",
+  "code": "DFA-0766",
+  "title": "Scenario Based Learning Design",
+  "school": "education",
+  "track": "Instructional Design"
+ },
+ {
+  "id": "spaced-practice-planning",
+  "code": "DFA-0756",
+  "title": "Spaced Practice Planning",
+  "school": "education",
+  "track": "Learning Science"
+ },
+ {
+  "id": "study-group-agreements",
+  "code": "DFA-0792",
+  "title": "Study Group Agreements",
+  "school": "education",
+  "track": "Learning Community Leadership"
+ },
+ {
+  "id": "study-group-conflict-resolution",
+  "code": "DFA-0796",
+  "title": "Conflict Resolution for Study Groups",
+  "school": "education",
+  "track": "Learning Community Leadership"
+ },
+ {
+  "id": "technical-documentation",
+  "code": null,
+  "title": "Technical Documentation",
+  "school": "professional",
+  "track": null
+ },
+ {
+  "id": "uiux-fundamentals",
+  "code": null,
+  "title": "UI/UX Design Fundamentals",
+  "school": "creative",
+  "track": null
+ },
+ {
+  "id": "welcoming-new-learners",
+  "code": "DFA-0791",
+  "title": "Welcoming New Learners",
+  "school": "education",
+  "track": "Learning Community Leadership"
+ },
+ {
+  "id": "writing-measurable-learning-outcomes",
+  "code": "DFA-0761",
+  "title": "Writing Measurable Learning Outcomes",
+  "school": "education",
+  "track": "Instructional Design"
+ }
+]

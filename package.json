@@ -20,7 +20,20 @@
     "prod:registry": "node production/scripts/gen-registry.mjs",
     "prod:audio": "node production/scripts/audio.mjs",
     "prod:studio": "node production/scripts/gen-registry.mjs && remotion studio production/src/index.ts --public-dir=production/public",
-    "prod:typecheck": "node production/scripts/gen-registry.mjs && tsc --noEmit -p production/tsconfig.json"
+    "prod:typecheck": "node production/scripts/gen-registry.mjs && tsc --noEmit -p production/tsconfig.json",
+    "studio:manifesto": "remotion studio examples/devfoundy-manifesto/src/index.ts --public-dir=examples/devfoundy-manifesto/public",
+    "still:manifesto": "node examples/devfoundy-manifesto/scripts/stills.mjs Manifesto out/manifesto/stills",
+    "music:manifesto": "python3 examples/devfoundy-manifesto/scripts/score.py examples/devfoundy-manifesto/public/audio/devfoundy-manifesto.wav",
+    "render:manifesto": "node examples/devfoundy-manifesto/scripts/render.mjs Manifesto out/manifesto/DevFoundy-Manifesto_1080p.mp4",
+    "render:manifesto4k": "node examples/devfoundy-manifesto/scripts/render.mjs Manifesto4K out/manifesto/DevFoundy-Manifesto_4K.mp4",
+    "studio:manifesto-v2": "remotion studio examples/devfoundy-manifesto-v2/src/index.ts --public-dir=examples/devfoundy-manifesto-v2/public",
+    "music:manifesto-v2": "python3 examples/devfoundy-manifesto-v2/scripts/score.py examples/devfoundy-manifesto-v2/public/audio/devfoundy-manifesto-v2.wav",
+    "render:manifesto-v2": "node examples/devfoundy-manifesto-v2/scripts/render.mjs Manifesto out/manifesto-v2/DevFoundy-Manifesto_V2_1080p.mp4",
+    "render:manifesto-v2-4k": "node examples/devfoundy-manifesto-v2/scripts/render.mjs Manifesto4K out/manifesto-v2/DevFoundy-Manifesto_V2_4K.mp4",
+    "studio:manifesto-60": "remotion studio examples/devfoundy-manifesto-60/src/index.ts --public-dir=examples/devfoundy-manifesto-60/public",
+    "music:manifesto-60": "python3 examples/devfoundy-manifesto-60/scripts/score.py examples/devfoundy-manifesto-60/public/audio/devfoundy-manifesto-60.wav",
+    "render:manifesto-60": "node examples/devfoundy-manifesto-60/scripts/render.mjs Manifesto out/manifesto-60/DevFoundy-Manifesto_60s_1080p.mp4",
+    "render:manifesto-60-4k": "node examples/devfoundy-manifesto-60/scripts/render.mjs Manifesto4K out/manifesto-60/DevFoundy-Manifesto_60s_4K.mp4"
   },
   "dependencies": {
     "@remotion/bundler": "4.0.549",
