@@ -1,0 +1,19 @@
+# Factual basis — "What If the Internet Disappeared?"
+
+The film is a **hypothetical**. It states no statistics and no dates. It makes only the qualitative claims below; each was checked against the sources listed (web search, 2026-12-13; sources are secondary unless noted). Distinctions the narration relies on:
+
+| Claim in the film | What is actually true | Source |
+|---|---|---|
+| Phone still turns on, lights still work (s1) | Electricity and the internet are separate systems. | common knowledge; no source needed |
+| "Satellite positioning would still work" (s3) | A GPS receiver computes position from satellite timing signals and needs no internet or cellular link. Map *tiles*, live traffic and search do need data unless saved offline. | [GIS Geography – can GPS work without internet](https://gisgeography.com/can-gps-work-without-the-internet/); [Dualav support note](https://support.dualav.com/hc/en-us/articles/25240913465741-Do-I-have-to-be-in-a-WiFi-hotspot-in-order-to-be-able-to-use-the-GPS-Receiver-for-turn-by-turn-navigation). *The official gps.gov page was not returned by the search and was not checked.* |
+| "Most traffic lights would keep changing" (s3) | Signal controllers run their timing plans locally (fixed-time / actuated at the cabinet); central systems add coordination but are not required for basic operation. "Most" is deliberate: adaptive/centrally-timed corridors would degrade. | [FHWA Signal Timing Manual – control types](https://ops.fhwa.dot.gov/publications/signal_timing/02.htm); [FHWA Traffic Control Systems Handbook ch.5](https://ops.fhwa.dot.gov/publications/fhwahop08024/chapter5.htm) |
+| "Some shops… card readers that work offline. Others… can't" (s2) | Terminals can authorise offline (offline EMV, or store-and-forward with limits and merchant risk); many merchants don't enable it. | [Adyen – offline payment](https://docs.adyen.com/point-of-sale/offline-payment); [Stripe Terminal offline](https://docs.stripe.com/terminal/features/operate-offline/overview); [Moneris – Store & Forward](https://www.moneris.com/help/V400m-WH-EN/Transactions/Offline_Payments_(formally_known_as_Store_and_Forward)_processing.htm) |
+| "Undersea cables, data centers, routers…" (s5) | Submarine cables carry the large majority of intercontinental traffic (TeleGeography confirms the ">99 %" claim as true but notes satellite traffic data is incomplete). **Not stated in the film**, so no number is shown. | [TeleGeography mythbusting](https://blog.telegeography.com/2023-mythbusting-part-3) |
+| Hospitals/airports/emergency services have backups: radio, telephone, paper (s6) | General operational practice (downtime procedures, radio, landlines). Narration hedges with "often" and "wouldn't necessarily". Telephone and radio networks are distinct from the internet; modern telephony partly rides IP, which is why the film says "dedicated systems of their own", not "all phones work". | domain practice; no single citation |
+| "Communication would become more local… radios" (s7) | Qualitative prediction, labelled with "would"/"might". | — |
+
+**Internet vs adjacent systems (what the film keeps separate):** internet (global packet network) · electricity (grid) · GPS (one-way satellite broadcast) · local networks (LAN, Bluetooth, NFC work without the wider internet) · telephone (PSTN/cellular voice, partly IP) · radio (broadcast/two-way) · offline software · dedicated infrastructure (private/leased lines) · cloud (services on top of the internet).
+
+**Known simplification:** the cold-open shows Wi-Fi *and* mobile data failing, as the narration says. In reality cellular voice calls and SMS may still work on some networks; the film's s6/s7 lines acknowledge telephone lines work.
+
+**Not verified / flagged for the human reviewer:** no domain expert has reviewed the script; the ElevenLabs voice was never auditioned by ear in this production environment.

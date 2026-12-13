@@ -1,0 +1,5 @@
+audio-src/stems/
+audio-src/wav/
+out/
+public/audio/*.wav
+deliverables/*.mp4

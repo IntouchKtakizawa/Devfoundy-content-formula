@@ -1,0 +1,54 @@
+{
+ "voice": {
+  "id": "rSLmFOTRq9g87aTxSUr6",
+  "name": "David - Deep, Cinematic, Documentary",
+  "model": "eleven_v4"
+ },
+ "scenes": [
+  {
+   "id": "s1",
+   "title": "The Morning Everything Stopped",
+   "text": "Imagine waking up tomorrow, and discovering that the internet has disappeared. Not just your Wi-Fi. Not just your mobile data. The entire, global internet. [pause] Your phone still turns on. The lights still work. But every chat, every feed, every search... goes nowhere. For a moment, it feels like a mistake. A glitch. Something that will fix itself by breakfast."
+  },
+  {
+   "id": "s2",
+   "title": "The Café",
+   "text": "At first, it might feel like a minor inconvenience. But the internet connects far more than social media. Many payment systems, online banking services, and businesses depend on it. Suddenly, buying a cup of coffee becomes surprisingly complicated. Some shops can still take cash, or card readers that work offline. Others... can't. And nobody behind the counter has a fix, because the fix is somewhere else, on the other end of a connection that isn't there."
+  },
+  {
+   "id": "s3",
+   "title": "The Disconnected City",
+   "text": "Within hours, millions of people would discover how much of their routine depends on a connection they rarely think about. Online maps. Cloud documents. Virtual classrooms. A video call to the other branch. The delivery route that lived inside an app. The lesson that lived in a browser tab. Satellite positioning would still work, and so would offline maps, if you'd saved them. Most traffic lights would keep changing. But the services built on top of the internet? Those would go quiet."
+  },
+  {
+   "id": "s4",
+   "title": "The Supermarket",
+   "text": "The internet also helps coordinate the movement of physical goods. Supermarkets, warehouses, and delivery companies use connected systems to track inventory and organize shipments. The food hasn't disappeared. But getting the right products, to the right places, at the right time, becomes much harder. Nobody can say exactly how fast the shelves would thin out. But the strain would build."
+  },
+  {
+   "id": "s5",
+   "title": "The Global Network",
+   "text": "The internet isn't a single machine. It's an enormous network of interconnected networks. Undersea cables, data centers, routers, and communication infrastructure allow information to travel around the world. [pause] Without that connection, the servers would still be there. The computers would still run. But billions of devices would be cut off from the services they depend on."
+  },
+  {
+   "id": "s6",
+   "title": "Critical Services",
+   "text": "Critical services wouldn't necessarily stop. Hospitals, airports, and emergency organizations often have backup procedures, and dedicated systems of their own. Radios. Telephone lines. Paper checklists. But losing access to global networks would make coordination significantly more difficult. Every one of those people would be working harder, to do what used to be easy. Not a disaster. Not a collapse. Just friction, in all the places where friction matters most."
+  },
+  {
+   "id": "s7",
+   "title": "One Week Later",
+   "text": "After a week, people would begin to adapt. Cash would matter more. Printed information would return to everyday life. Businesses would develop alternative procedures. And communication would become more local. [pause] You'd arrange to meet a friend... and then actually be there, on time, because the app that would have told your friend you were running late had gone quiet. Libraries would fill up. Noticeboards would sprout on every corner. Radios would become, once again, the way the neighborhood learned what was going on."
+  },
+  {
+   "id": "s8",
+   "title": "A Different World",
+   "text": "Some parts of life might feel simpler. Slower. More present. A sunset with nobody filming it. But the loss of global communication, instant access to knowledge, and international collaboration would come at an enormous cost. Humanity could survive without the internet. [pause] The modern world, however, would never operate quite the same way."
+  },
+  {
+   "id": "s9",
+   "title": "The Invisible Connection",
+   "text": "The internet is more than a collection of websites. It's an invisible system, connecting people, knowledge, businesses, and entire societies. We rarely notice it when it works. [pause] But imagine the world... without it. Because the next time your phone says it can't connect... it might be worth looking up. At everything that normally does."
+  }
+ ]
+}

@@ -1,0 +1,499 @@
+1
+00:00:01,160 --> 00:00:02,950
+Imagine waking up tomorrow,
+
+2
+00:00:02,960 --> 00:00:05,800
+and discovering that the internet has disappeared.
+
+3
+00:00:05,960 --> 00:00:07,390
+Not just your Wi-Fi.
+
+4
+00:00:07,400 --> 00:00:09,000
+Not just your mobile data.
+
+5
+00:00:09,080 --> 00:00:11,920
+The entire, global internet.
+
+6
+00:00:12,248 --> 00:00:13,870
+Your phone still turns on.
+
+7
+00:00:13,880 --> 00:00:15,150
+The lights still work.
+
+8
+00:00:15,160 --> 00:00:17,510
+But every chat, every feed,
+
+9
+00:00:17,520 --> 00:00:18,750
+every search...
+
+10
+00:00:18,760 --> 00:00:20,360
+goes nowhere.
+
+11
+00:00:20,520 --> 00:00:21,950
+For a moment, it feels like a
+
+12
+00:00:21,960 --> 00:00:22,830
+mistake.
+
+13
+00:00:22,840 --> 00:00:23,790
+A glitch.
+
+14
+00:00:23,800 --> 00:00:26,360
+Something that will fix itself by breakfast.
+
+15
+00:00:31,460 --> 00:00:33,290
+At first, it might feel like a
+
+16
+00:00:33,300 --> 00:00:34,930
+minor inconvenience.
+
+17
+00:00:34,940 --> 00:00:36,890
+But the internet connects far more than
+
+18
+00:00:36,900 --> 00:00:38,090
+social media.
+
+19
+00:00:38,100 --> 00:00:40,930
+Many payment systems, online banking services,
+
+20
+00:00:40,940 --> 00:00:42,890
+and businesses depend on it.
+
+21
+00:00:42,900 --> 00:00:45,090
+Suddenly, buying a cup of coffee becomes
+
+22
+00:00:45,100 --> 00:00:46,890
+surprisingly complicated.
+
+23
+00:00:46,900 --> 00:00:48,810
+Some shops can still take cash,
+
+24
+00:00:48,820 --> 00:00:51,250
+or card readers that work offline.
+
+25
+00:00:51,260 --> 00:00:51,970
+Others...
+
+26
+00:00:51,980 --> 00:00:52,810
+can't.
+
+27
+00:00:52,820 --> 00:00:54,490
+And nobody behind the counter has a
+
+28
+00:00:54,500 --> 00:00:57,330
+fix, because the fix is somewhere else,
+
+29
+00:00:57,340 --> 00:00:58,810
+on the other end of a connection
+
+30
+00:00:58,820 --> 00:01:00,340
+that isn't there.
+
+31
+00:01:01,540 --> 00:01:04,410
+Within hours, millions of people would discover
+
+32
+00:01:04,420 --> 00:01:06,330
+how much of their routine depends on
+
+33
+00:01:06,340 --> 00:01:08,500
+a connection they rarely think about.
+
+34
+00:01:08,580 --> 00:01:09,850
+Online maps.
+
+35
+00:01:09,860 --> 00:01:11,050
+Cloud documents.
+
+36
+00:01:11,060 --> 00:01:12,410
+Virtual classrooms.
+
+37
+00:01:12,420 --> 00:01:14,410
+A video call to the other branch.
+
+38
+00:01:14,420 --> 00:01:16,330
+The delivery route that lived inside an
+
+39
+00:01:16,340 --> 00:01:16,930
+app.
+
+40
+00:01:16,940 --> 00:01:18,570
+The lesson that lived in a browser
+
+41
+00:01:18,580 --> 00:01:19,300
+tab.
+
+42
+00:01:19,380 --> 00:01:21,450
+Satellite positioning would still work,
+
+43
+00:01:21,460 --> 00:01:23,050
+and so would offline maps,
+
+44
+00:01:23,060 --> 00:01:24,210
+if you'd saved them.
+
+45
+00:01:24,220 --> 00:01:26,170
+Most traffic lights would keep changing.
+
+46
+00:01:26,180 --> 00:01:27,770
+But the services built on top of
+
+47
+00:01:27,780 --> 00:01:28,850
+the internet?
+
+48
+00:01:28,860 --> 00:01:30,580
+Those would go quiet.
+
+49
+00:01:31,780 --> 00:01:34,090
+The internet also helps coordinate the movement
+
+50
+00:01:34,100 --> 00:01:35,610
+of physical goods.
+
+51
+00:01:35,620 --> 00:01:39,210
+Supermarkets, warehouses, and delivery companies use connected
+
+52
+00:01:39,220 --> 00:01:42,650
+systems to track inventory and organize shipments.
+
+53
+00:01:42,660 --> 00:01:44,490
+The food hasn't disappeared.
+
+54
+00:01:44,500 --> 00:01:45,890
+But getting the right products,
+
+55
+00:01:45,900 --> 00:01:47,010
+to the right places,
+
+56
+00:01:47,020 --> 00:01:48,170
+at the right time,
+
+57
+00:01:48,180 --> 00:01:49,850
+becomes much harder.
+
+58
+00:01:49,860 --> 00:01:52,090
+Nobody can say exactly how fast the
+
+59
+00:01:52,100 --> 00:01:53,450
+shelves would thin out.
+
+60
+00:01:53,460 --> 00:01:55,460
+But the strain would build.
+
+61
+00:01:56,660 --> 00:01:59,010
+The internet isn't a single machine.
+
+62
+00:01:59,020 --> 00:02:02,410
+It's an enormous network of interconnected networks.
+
+63
+00:02:02,420 --> 00:02:04,450
+Undersea cables, data centers,
+
+64
+00:02:04,460 --> 00:02:07,970
+routers, and communication infrastructure allow information to
+
+65
+00:02:07,980 --> 00:02:09,567
+travel around the world.
+
+66
+00:02:10,420 --> 00:02:12,570
+Without that connection, the servers would still
+
+67
+00:02:12,580 --> 00:02:13,250
+be there.
+
+68
+00:02:13,260 --> 00:02:15,090
+The computers would still run.
+
+69
+00:02:15,100 --> 00:02:17,050
+But billions of devices would be cut
+
+70
+00:02:17,060 --> 00:02:19,460
+off from the services they depend on.
+
+71
+00:02:20,660 --> 00:02:23,610
+Critical services wouldn't necessarily stop.
+
+72
+00:02:23,620 --> 00:02:27,050
+Hospitals, airports, and emergency organizations often have
+
+73
+00:02:27,060 --> 00:02:29,610
+backup procedures, and dedicated systems of their
+
+74
+00:02:29,620 --> 00:02:30,250
+own.
+
+75
+00:02:30,260 --> 00:02:31,130
+Radios.
+
+76
+00:02:31,140 --> 00:02:32,250
+Telephone lines.
+
+77
+00:02:32,260 --> 00:02:33,610
+Paper checklists.
+
+78
+00:02:33,620 --> 00:02:35,770
+But losing access to global networks would
+
+79
+00:02:35,780 --> 00:02:38,650
+make coordination significantly more difficult.
+
+80
+00:02:38,660 --> 00:02:40,330
+Every one of those people would be
+
+81
+00:02:40,340 --> 00:02:42,170
+working harder, to do what used to
+
+82
+00:02:42,180 --> 00:02:43,210
+be easy.
+
+83
+00:02:43,220 --> 00:02:44,490
+Not a disaster.
+
+84
+00:02:44,500 --> 00:02:45,610
+Not a collapse.
+
+85
+00:02:45,620 --> 00:02:48,010
+Just friction, in all the places where
+
+86
+00:02:48,020 --> 00:02:49,780
+friction matters most.
+
+87
+00:02:50,980 --> 00:02:53,290
+After a week, people would begin to
+
+88
+00:02:53,300 --> 00:02:53,940
+adapt.
+
+89
+00:02:54,100 --> 00:02:55,690
+Cash would matter more.
+
+90
+00:02:55,700 --> 00:02:58,650
+Printed information would return to everyday life.
+
+91
+00:02:58,660 --> 00:03:01,370
+Businesses would develop alternative procedures.
+
+92
+00:03:01,380 --> 00:03:03,940
+And communication would become more local.
+
+93
+00:03:04,700 --> 00:03:06,610
+You'd arrange to meet a friend...
+
+94
+00:03:06,620 --> 00:03:08,330
+and then actually be there,
+
+95
+00:03:08,340 --> 00:03:10,170
+on time, because the app that would
+
+96
+00:03:10,180 --> 00:03:11,530
+have told your friend you were running
+
+97
+00:03:11,540 --> 00:03:13,690
+late had gone quiet.
+
+98
+00:03:13,700 --> 00:03:15,290
+Libraries would fill up.
+
+99
+00:03:15,300 --> 00:03:18,090
+Noticeboards would sprout on every corner.
+
+100
+00:03:18,100 --> 00:03:20,050
+Radios would become, once again,
+
+101
+00:03:20,060 --> 00:03:21,730
+the way the neighborhood learned what was
+
+102
+00:03:21,740 --> 00:03:22,820
+going on.
+
+103
+00:03:24,020 --> 00:03:26,810
+Some parts of life might feel simpler.
+
+104
+00:03:26,820 --> 00:03:27,770
+Slower.
+
+105
+00:03:27,780 --> 00:03:28,970
+More present.
+
+106
+00:03:28,980 --> 00:03:31,530
+A sunset with nobody filming it.
+
+107
+00:03:31,540 --> 00:03:33,810
+But the loss of global communication,
+
+108
+00:03:33,820 --> 00:03:35,210
+instant access to knowledge,
+
+109
+00:03:35,220 --> 00:03:37,690
+and international collaboration would come at an
+
+110
+00:03:37,700 --> 00:03:39,410
+enormous cost.
+
+111
+00:03:39,420 --> 00:03:41,967
+Humanity could survive without the internet.
+
+112
+00:03:42,740 --> 00:03:44,250
+The modern world, however,
+
+113
+00:03:44,260 --> 00:03:46,820
+would never operate quite the same way.
+
+114
+00:03:48,020 --> 00:03:49,890
+The internet is more than a collection
+
+115
+00:03:49,900 --> 00:03:51,010
+of websites.
+
+116
+00:03:51,020 --> 00:03:52,770
+It's an invisible system,
+
+117
+00:03:52,780 --> 00:03:55,170
+connecting people, knowledge, businesses,
+
+118
+00:03:55,180 --> 00:03:56,970
+and entire societies.
+
+119
+00:03:56,980 --> 00:03:59,500
+We rarely notice it when it works.
+
+120
+00:03:59,684 --> 00:04:01,570
+But imagine the world...
+
+121
+00:04:01,580 --> 00:04:02,340
+without it.
+
+122
+00:04:02,580 --> 00:04:04,170
+Because the next time your phone says
+
+123
+00:04:04,180 --> 00:04:05,530
+it can't connect...
+
+124
+00:04:05,540 --> 00:04:07,330
+it might be worth looking up.
+
+125
+00:04:07,340 --> 00:04:09,700
+At everything that normally does.
