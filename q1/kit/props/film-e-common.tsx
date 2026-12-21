@@ -82,14 +82,14 @@ export function dotTexture(dot = "#ffffff", cells = 24, px = 1024, r = 3, bg = "
 }
 
 /** Kinetic headline: slides/pops in at `a`, holds, fades by `b`. Pure function of t. */
-export function Kin(p: { t: number; a: number; b: number; text: string; fmt: FormatInfo; accent: string; top?: number; size?: number; sub?: string; hi?: string; align?: "center" | "left" }) {
+export function Kin(p: { t: number; a: number; b: number; text: string; fmt: FormatInfo; accent: string; top?: number; size?: number; sub?: string; hi?: string; align?: "center" | "left"; raw?: boolean }) {
   const k = win(p.t, p.a, p.a + 0.28, p.b - 0.25, p.b); if (k <= 0) return null;
   const e = easeOutBack(inv(p.a, p.a + 0.34, p.t), 1.5);
   const size = p.size ?? (p.fmt.portrait ? 128 : 92);
   const top = p.top ?? (p.fmt.portrait ? 112 : 70);
   const parts = p.hi ? p.text.split(p.hi) : [p.text];
   return (
-    <div style={{ position: "absolute", left: 0, right: 0, top, textAlign: "center", fontFamily: FONT_SANS, fontWeight: 900, fontSize: size, lineHeight: 1, letterSpacing: -size * 0.03, color: C.cream, opacity: clamp(k * 1.3), transform: `translateY(${(1 - e) * 46}px) scale(${0.92 + 0.08 * e})`, textShadow: "0 6px 34px rgba(0,0,0,.65)", textTransform: "uppercase", pointerEvents: "none" }}>
+    <div style={{ position: "absolute", left: 0, right: 0, top, textAlign: "center", fontFamily: FONT_SANS, fontWeight: 900, fontSize: size, lineHeight: 1, letterSpacing: -size * 0.03, color: C.cream, opacity: clamp(k * 1.3), transform: `translateY(${(1 - e) * 46}px) scale(${0.92 + 0.08 * e})`, textShadow: "0 6px 34px rgba(0,0,0,.65)", textTransform: p.raw ? "none" : "uppercase", pointerEvents: "none" }}>
       {p.hi ? <>{parts[0]}<span style={{ color: p.accent }}>{p.hi}</span>{parts[1]}</> : p.text}
       {p.sub ? <div style={{ marginTop: 14, fontSize: size * 0.3, fontWeight: 700, letterSpacing: size * 0.02, color: p.accent, textTransform: "uppercase", opacity: easeOutCubic(inv(p.a + 0.15, p.a + 0.5, p.t)) }}>{p.sub}</div> : null}
     </div>
