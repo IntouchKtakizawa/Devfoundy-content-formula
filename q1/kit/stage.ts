@@ -4,12 +4,13 @@ import { C } from "../../components/brand/tokens";
 import { mulberry32 } from "../../components/core/math";
 import { UIPanel, setGlowTexture } from "../../components/scene/panels";
 import type { ShotCtx } from "./types";
+import { SHARED } from "./shared";
 
 export const col = (hex: string) => new THREE.Color(hex);
 
 let glowTex: THREE.Texture | null = null;
 export function glow() {
-  if (!glowTex) { glowTex = glowTexture(128); setGlowTexture(glowTex); }
+  if (!glowTex) { glowTex = glowTexture(128); SHARED.add(glowTex); setGlowTexture(glowTex); }
   return glowTex;
 }
 

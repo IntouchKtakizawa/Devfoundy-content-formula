@@ -5,6 +5,7 @@ import { CameraRig } from "../../components/core/camera";
 import { buildEnvironment } from "../../components/core/common";
 import { clamp } from "../../components/core/math";
 import { ensureFonts } from "../../components/scene/panels";
+import { SHARED } from "./shared";
 import { FORMATS, FilmDef, FormatInfo, ShotDef, ShotInstance, Timeline } from "./types";
 
 /** Generic multi-shot world: one active shot at a time, per-shot camera rig, transitions through the grade pass. */
@@ -32,14 +33,26 @@ export class FilmWorld implements SceneWorld {
     await ensureFonts();
     this.env = buildEnvironment(this.renderer);
     this.scene.environment = this.env;
-    // Build every shot once. Authors: keep shots light (geometry/material count) - they are all resident.
-    this.defs.forEach((d, i) => {
-      const inst = d.build({ renderer: this.renderer, env: this.env, fmt: this.fmt, T: this.T, accent: this.film.accent });
-      inst.group.visible = false;
-      this.scene.add(inst.group);
-      this.inst[i] = inst;
-      this.rigs[i] = new CameraRig(inst.cam);
-    });
+    SHARED.add(this.env);
+    // Shots are built lazily (see ensure) and released when far from the playhead: long-form films have dozens of shots.
+  }
+
+  private ensure(i: number) {
+    if (this.inst[i]) return this.inst[i]!;
+    const inst = this.defs[i].build({ renderer: this.renderer, env: this.env, fmt: this.fmt, T: this.T, accent: this.film.accent });
+    inst.group.visible = false;
+    this.scene.add(inst.group);
+    this.inst[i] = inst;
+    this.rigs[i] = new CameraRig(inst.cam);
+    return inst;
+  }
+
+  private release(i: number) {
+    const inst = this.inst[i]; if (!inst) return;
+    inst.dispose?.();
+    this.scene.remove(inst.group);
+    disposeTree(inst.group);
+    this.inst[i] = null; this.rigs[i] = null;
   }
 
   private indexAt(t: number) {
@@ -54,8 +67,9 @@ export class FilmWorld implements SceneWorld {
       if (this.active >= 0 && this.inst[this.active]) this.inst[this.active]!.group.visible = false;
       this.active = k;
     }
-    const inst = this.inst[k]!;
+    const inst = this.ensure(k);
     inst.group.visible = true;
+    for (let i = 0; i < this.inst.length; i++) if (this.inst[i] && Math.abs(i - k) > 1) this.release(i);
     const local = t - this.defs[k].start;
     this.rigs[k]!.apply(this.camera, Math.max(0, local));
     inst.update?.(Math.max(0, local), t);
@@ -90,11 +104,19 @@ export class FilmWorld implements SceneWorld {
 
   dispose() {
     this.inst.forEach((i) => i?.dispose?.());
-    this.scene.traverse((o) => {
-      const m = o as THREE.Mesh;
-      m.geometry?.dispose?.();
-      const mat = m.material as THREE.Material | THREE.Material[] | undefined;
-      (Array.isArray(mat) ? mat : mat ? [mat] : []).forEach((x) => x.dispose());
-    });
+    disposeTree(this.scene);
   }
+}
+
+/** Free GPU resources of a subtree: geometries, materials and every texture a material references. */
+export function disposeTree(root: THREE.Object3D) {
+  root.traverse((o) => {
+    const m = o as THREE.Mesh;
+    m.geometry?.dispose?.();
+    const mats = m.material as THREE.Material | THREE.Material[] | undefined;
+    (Array.isArray(mats) ? mats : mats ? [mats] : []).forEach((x) => {
+      for (const v of Object.values(x as unknown as Record<string, unknown>)) if (v instanceof THREE.Texture && !SHARED.has(v)) v.dispose();
+      x.dispose();
+    });
+  });
 }

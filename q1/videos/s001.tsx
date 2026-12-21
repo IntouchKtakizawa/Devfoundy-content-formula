@@ -32,14 +32,14 @@ function emptyFile(ctx: ShotCtx): ShotInstance {
     c.font = `500 44px ${FONT_MONO}`; c.fillStyle = "#cbc7bc"; c.fillText("untitled.js", 70, 200);
     const on = Math.floor(t * 2.2) % 2 === 0; if (on) { c.fillStyle = C.orange; c.fillRect(74, 290, 20, 56); }
   }, { glow: ACCENT, radius: 34 });
-  p.group.position.set(0, 0.35, 0); g.add(p.group);
+  p.group.position.set(0, 0.9, 0); g.add(p.group);
   const m = motes(160, [14, 8, 14], "#8e92ff", 5, 0.06); m.points.position.y = 1; g.add(m.points);
   const halo = glowSprite(ACCENT, 7, 0.28); halo.position.set(0, 0.3, -0.6); g.add(halo);
-  const P = ctx.fmt.portrait; const d = P ? 11 : 7.2;
+  const P = ctx.fmt.portrait; const d = P ? 15.5 : 7.2;
   return {
     group: g,
     cam: [{ t: 0, p: [0.9, 0.6, d + 2.2], l: [0, 0.3, 0], fov: P ? 34 : 28, v: 0.8 }, { t: 3.2, p: [-0.4, 0.45, d - 0.8], l: [0, 0.35, 0], fov: P ? 34 : 28, v: 0 }, { t: 12, p: [-0.4, 0.4, d - 1.2], l: [0, 0.35, 0], fov: P ? 34 : 28, v: 0 }],
-    update: (t: number, abs: number) => { p.paint(t); p.setOpacity(smooth(inv(0, 0.5, t))); p.group.rotation.y = Math.sin(t * 0.5) * 0.12; p.group.position.y = 0.35 + Math.sin(t * 0.8) * 0.08; m.update(abs); },
+    update: (t: number, abs: number) => { p.paint(t); p.setOpacity(smooth(inv(0, 0.5, t))); p.group.rotation.y = Math.sin(t * 0.5) * 0.12; p.group.position.y = 0.9 + Math.sin(t * 0.8) * 0.08; m.update(abs); },
   };
 }
 
@@ -52,7 +52,7 @@ function typing(ctx: ShotCtx): ShotInstance {
   g.add(ed.group);
   const m = motes(140, [14, 8, 14], ACCENT, 9, 0.06); g.add(m.points);
   const halo = glowSprite("#8e92ff", 9, 0.3); halo.position.set(0, 0, -1); g.add(halo);
-  const d = P ? 8.6 : 7.5;
+  const d = P ? 13.2 : 7.5;
   return {
     group: g,
     cam: [{ t: 0, p: [-3.2, 1.2, d], l: [0, 0, 0], fov: 30 }, { t: 3, p: [0.5, 0.5, d - 1.2], l: [0, 0, 0], fov: 30, v: 0.9 }, { t: 7, p: [3.0, 0.6, d - 0.4], l: [0, 0, 0], fov: 30, v: 0.3 }],
@@ -101,7 +101,7 @@ function mark(ctx: ShotCtx): ShotInstance {
   const m = motes(120, [12, 8, 12], "#8e92ff", 33, 0.05); g.add(m.points);
   return {
     group: g,
-    cam: [{ t: 0, p: [0, 0.2, P ? 14 : 9.5], l: [0, 0, 0], fov: 30 }, { t: 5, p: [0, 0.1, P ? 11.5 : 7.8], l: [0, 0, 0], fov: 30, v: 0 }],
+    cam: [{ t: 0, p: [0, 0.2, P ? 19 : 9.5], l: [0, 0, 0], fov: 30 }, { t: 5, p: [0, 0.1, P ? 16 : 7.8], l: [0, 0, 0], fov: 30, v: 0 }],
     update: (t: number, abs: number) => { p.paint(t); p.setOpacity(1); p.group.rotation.y = Math.sin(t * 0.6) * 0.18; m.update(abs); },
   };
 }

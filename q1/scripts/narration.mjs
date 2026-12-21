@@ -126,7 +126,9 @@ chunks.push(new Float32Array(Math.round(TAIL * SR)));
 const total = chunks.reduce((a, c) => a + c.length, 0);
 const out = new Float32Array(total); let o = 0; for (const c of chunks) { out.set(c, o); o += c.length; }
 let pk = 0; for (const v of out) pk = Math.max(pk, Math.abs(v));
-const g = 0.708 / (pk || 1); // -3 dBFS peak
+let ss = 0, sn = 0; for (const v of out) if (Math.abs(v) > 0.01) { ss += v * v; sn++; }
+const rmsSpeech = Math.sqrt(ss / (sn || 1));
+const g = Math.min(0.9 / (pk || 1), 0.115 / (rmsSpeech || 1)); // speech RMS ~ -19 dBFS, peak <= -0.9 dBFS
 const pcm = Buffer.alloc(total * 2); for (let i = 0; i < total; i++) pcm.writeInt16LE(Math.round(Math.max(-1, Math.min(1, out[i] * g)) * 32767), i * 2);
 const hdr = Buffer.alloc(44); hdr.write("RIFF", 0); hdr.writeUInt32LE(36 + pcm.length, 4); hdr.write("WAVEfmt ", 8); hdr.writeUInt32LE(16, 16); hdr.writeUInt16LE(1, 20); hdr.writeUInt16LE(1, 22); hdr.writeUInt32LE(SR, 24); hdr.writeUInt32LE(SR * 2, 28); hdr.writeUInt16LE(2, 32); hdr.writeUInt16LE(16, 34); hdr.write("data", 36); hdr.writeUInt32LE(pcm.length, 40);
 fs.mkdirSync(path.join(q1, "work"), { recursive: true });
