@@ -23,9 +23,12 @@
     "prod:typecheck": "node production/scripts/gen-registry.mjs && tsc --noEmit -p production/tsconfig.json"
   },
   "dependencies": {
+    "@react-three/drei": "10.7.9",
+    "@react-three/fiber": "9.8.2",
     "@remotion/bundler": "4.0.549",
     "@remotion/cli": "4.0.549",
     "@remotion/renderer": "4.0.549",
+    "@remotion/three": "4.0.549",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "remotion": "4.0.549",

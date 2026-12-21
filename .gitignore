@@ -14,3 +14,13 @@ carousel/output/*/html/
 carousel/output/*/@2x/
 carousel/output/*-template/
 production/public/audio/*.wav
+
+# Q1 2027 production
+contents-for-upload/january-2027/
+contents-for-upload/february-2027/
+contents-for-upload/march-2027/
+q1/work/
+q1/out/
+q1/public/
+q1/generated/
+.venv/

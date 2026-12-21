@@ -1,0 +1,25 @@
+{
+ "id": "s001",
+ "title": "Every App Starts Empty",
+ "fileName": "2027-01-01_Every-App-Starts-Empty.mp4",
+ "sentences": [
+  "Every app you use started as an empty file.",
+  "One blinking cursor. Nothing else.",
+  "Then someone types a single line, and the file stops being empty.",
+  "Lines become functions. Functions become screens.",
+  "Screens become the thing you tap a hundred times a day.",
+  "None of it is magic. It is just small instructions, stacked patiently.",
+  "DevFoundy is a place to learn how that stacking works, for free.",
+  "Start with one line."
+ ],
+ "music": {
+  "bpm": 96,
+  "root": 38,
+  "mode": "dorian",
+  "seed": 11,
+  "hitSentences": [
+   2,
+   6
+  ]
+ }
+}
