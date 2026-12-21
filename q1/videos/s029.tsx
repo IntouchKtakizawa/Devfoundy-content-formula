@@ -181,7 +181,7 @@ function world(ctx: ShotCtx): { group: THREE.Group; update: (abs: number) => voi
     const feed = abs * 0.062;
     const front = inv(S(4).s + 0.2, S(4).e - 0.2, abs);
     cards.forEach((c) => {
-      const raw = (c.i / NC + feed) % 1; const u = raw * 0.94;
+      const raw = (((c.i / NC + feed) % 1) + 1) % 1; const u = raw * 0.94;
       curve.getPointAt(u, vx); curve.getTangentAt(u, vt);
       vt.z *= 0.2; vt.normalize(); vy.crossVectors(up, vt).normalize(); vz.crossVectors(vt, vy).normalize();
       tmpM.makeBasis(vt, vy, vz); c.grp.quaternion.setFromRotationMatrix(tmpM); c.grp.position.copy(vx);
