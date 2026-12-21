@@ -1,0 +1,43 @@
+{
+ "id": "s010",
+ "title": "Vibe Coding Versus Engineering",
+ "fileName": "2027-01-10_Vibe-Coding-Versus-Engineering.mp4",
+ "sentences": [
+  "One 2025 post gave programming a new name.",
+  "Andrej Karpathy, a well-known AI researcher, called it vibe coding.",
+  "You describe what you want to an AI, accept the code it writes, and barely read it.",
+  "When something breaks, you paste the error back and try again.",
+  "For a weekend toy or a throwaway prototype, that can be a joyful way to build.",
+  "But code you ship is different.",
+  "Someone has to understand it, test it, and fix it at three in the morning.",
+  "A bridge of guessed planks might hold today, then fail under real traffic.",
+  "Vibes get you started. Understanding keeps it standing.",
+  "Just know which one you are doing."
+ ],
+ "music": {
+  "bpm": 92,
+  "root": 36,
+  "mode": "lydian",
+  "seed": 1010,
+  "hitSentences": [
+   5,
+   7
+  ]
+ },
+ "sources": [
+  "Karpathy post on X, 2 February 2025, coined 'vibe coding' (paraphrased, no quote); he framed it for throwaway weekend projects",
+  "Production needs review, tests and ownership: general engineering practice"
+ ],
+ "visualBeats": [
+  "Twilight canyon; a single glowing post card of text floats above the gap, purple accent",
+  "Two bridge sites appear side by side, the improvised one named in light",
+  "Lateral dolly along improvised bridge: planks float into place in fog",
+  "Planks swap and re-land after a flicker of red error",
+  "Drone shot over the improvised deck, a small figure crossing happily",
+  "Camera swings to the engineered bridge with scaffold and visible blueprint",
+  "Cables tighten, test weights roll over the engineered deck",
+  "A plank slips on the improvised bridge (signature) as traffic arrives",
+  "Both bridges side by side, one swaying, one still",
+  "Slow pull back across the canyon at dusk"
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "id": "s026",
+ "title": "Computers Cannot Be Random",
+ "fileName": "2027-01-26_Computers-Cannot-Be-Random.mp4",
+ "sentences": [
+  "A computer cannot flip a coin on its own.",
+  "When a program says random, it usually runs a formula called a pseudorandom generator.",
+  "The formula starts from a number called a seed, and stretches it into a long, scrambled-looking sequence.",
+  "Start from the same seed, and you get the same sequence, every single time.",
+  "A test can replay a bug exactly, and a game can rebuild the same world from one number.",
+  "But predictable is dangerous for passwords and keys, where an attacker could guess the seed.",
+  "Those jobs need a secure source, built for security and fed by unpredictable events from the machine.",
+  "So in code, random is mostly a well-kept pattern."
+ ],
+ "music": {
+  "bpm": 88,
+  "root": 38,
+  "mode": "minor",
+  "seed": 2601,
+  "hitSentences": [
+   3,
+   5
+  ]
+ },
+ "visualBeats": [
+  "Dim brass workshop; a lone coin sits still on a plate, nothing flips it. Macro on gear teeth.",
+  "Gear train starts driving a lottery-style readout; digits begin to tick in amber.",
+  "A seed dial on the gear train is turned to a number; digits stretch out into a long scrambled-looking strip.",
+  "Seed dial reset to the same number; the identical digit pattern replays exactly, amber glow on both runs.",
+  "Readout splits into a bug-replay tick marks strip and a small terrain forming from the same number.",
+  "Readout of a lock and key; a shadow hand reads the seed dial and predicts the digits ahead of time.",
+  "A different, chaotic source (noisy flickering light) feeds a sturdier lock; prediction hand fails.",
+  "Final pull-back: gears and readout run in a quiet loop, pattern repeating softly."
+ ],
+ "sources": [
+  "PRNGs are deterministic algorithms that expand a seed (general CS, e.g. Knuth TAOCP vol. 2; Python docs on random module: same seed gives same sequence)",
+  "Python docs: random module is not suitable for security; use the secrets module (OS secure source)",
+  "facts-A: no product claimed"
+ ]
+}

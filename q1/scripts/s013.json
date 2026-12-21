@@ -1,0 +1,40 @@
+{
+ "id": "s013",
+ "title": "How a Hash Table Finds Things Instantly",
+ "fileName": "2027-01-13_How-A-Hash-Table-Finds-Things-Instantly.mp4",
+ "sentences": [
+  "Finding one name in millions takes almost no time.",
+  "The trick is a hash table, and it works like a wall of numbered drawers.",
+  "You take your key, say a name, and feed it to a hash function.",
+  "That function does some arithmetic and returns a number.",
+  "That number is the drawer. You go straight there and open it.",
+  "No scanning the wall. On average, lookups take about the same time for ten items or ten million.",
+  "Sometimes two keys land in the same drawer. That is called a collision.",
+  "One fix is chaining: keep a small list in the drawer. Another is probing: try the next free drawer.",
+  "So a good hash function spreads keys evenly."
+ ],
+ "music": {
+  "bpm": 110,
+  "root": 43,
+  "mode": "dorian",
+  "seed": 1313,
+  "hitSentences": [
+   4,
+   6
+  ]
+ },
+ "sources": [
+  "Hash table fundamentals: hash function maps key to index; average O(1), worst case O(n); chaining and open addressing (CLRS ch. 11)"
+ ],
+ "visualBeats": [
+  "Dark archive, cool light; tall wall of numbered drawers rises",
+  "Vertical crane up the wall; drawers labelled with numbers",
+  "A key (a name tag) drops into a grinder",
+  "Grinder stamps a drawer number on the key",
+  "Rack focus snaps to the matching drawer; it slides open",
+  "Wall of drawers pulls wide; a counter shows the same tiny time for small and huge walls",
+  "Two keys land in the same drawer (signature) with a clunk",
+  "Drawer shows a small list inside; second shot slides the key to the next free drawer",
+  "Keys spread evenly across the whole wall, glow steady blue; an overcrowded drawer fades beside it"
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "id": "s007",
+ "title": "Twenty Questions Beat a Million",
+ "fileName": "2027-01-07_Twenty-Questions-Beat-A-Million.mp4",
+ "sentences": [
+  "Twenty guesses can find one item in a million.",
+  "Say a million names are sorted from A to Z.",
+  "Checking them one by one could take a million looks.",
+  "Instead, open the list in the middle. Is your name earlier or later?",
+  "Either way, half the list is gone in one step.",
+  "Do it again, and half of what's left disappears.",
+  "Two to the power of twenty is one million, forty-eight thousand, five hundred and seventy-six.",
+  "So twenty halvings shrink a million items down to one.",
+  "This is binary search, and it only works on sorted data."
+ ],
+ "visualBeats": [
+  "Infinite dark hall; one lit slab, then pull-back reveals a colossal wall of glass slabs stretching out of frame.",
+  "Wall slabs labelled with names in sorted order; a target slab glints somewhere in the wall in programming green.",
+  "A slow scan beam crawls slab by slab along a few rows, hopeless against the wall; a counter ticks painfully slow.",
+  "A beam bisects the wall at the middle seam; comparison label appears: earlier or later.",
+  "Half of the wall dims away in a clean sweep (signature) while the other half stays lit.",
+  "The beam bisects again and again; half dims each time, the wall shrinking quickly, counter ticking 1, 2, 3.",
+  "A number plate 2 to the 20th resolves into 1,048,576 beside the wall.",
+  "Counter reaches 20 as the wall collapses to a single lit slab.",
+  "The sorted order glows along the slab row as a badge SORTED lights; shuffled slabs would sit dim."
+ ],
+ "music": {
+  "bpm": 108,
+  "root": 40,
+  "mode": "dorian",
+  "seed": 207,
+  "hitSentences": [
+   4,
+   7
+  ]
+ },
+ "sources": [
+  "2^20 = 1,048,576 (arithmetic); 2^19 = 524,288 < 1,000,000 <= 2^20, so ceil(log2(1,000,000)) = 20 comparisons suffice in the worst case.",
+  "Binary search requires sorted data and halves the remaining range each step: Knuth, TAOCP Vol 3 section 6.2.1; CLRS.",
+  "Linear scan worst case n comparisons (a million looks)."
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "id": "s005",
+ "title": "Code That Grades Itself",
+ "fileName": "2027-01-05_Code-That-Grades-Itself.mp4",
+ "sentences": [
+  "Every coding lesson is tested before you see it.",
+  "DevFoundy Academy has more than seventy free courses, and many have code exercises.",
+  "Each exercise comes with a reference solution that its author wrote.",
+  "Before a course can ship, a validator runs that solution against the exercise's own tests.",
+  "JavaScript runs in Node's vm. Python runs in Python three. SQL runs in node:sqlite.",
+  "If a solution fails its own tests, the course fails the automated build.",
+  "So a broken exercise gets caught by a machine, not by you at midnight.",
+  "Learning is hard enough without a lesson that's secretly wrong."
+ ],
+ "visualBeats": [
+  "Dark examination hall, polished floor; a ring of floating glass exam sheets orbits a scanning beam.",
+  "Camera slow orbit; each sheet holds a code card in programming green, the ring dense and many-sheeted.",
+  "One sheet drifts forward showing a code card with a glowing answer-key stamp on it.",
+  "The scanning beam sweeps each sheet; the answer card is fed into the beam and checked line by line.",
+  "Three beam colours or lanes labelled for the three languages: JS, Python, SQL, each sheet routed to its lane.",
+  "One sheet flares red and is ejected; a stamped CI FAILED slab shatters (signature); camera pushes in through the ring.",
+  "Slow pull back: the ejected sheet falls away from the ring, the rest stay clean and calm.",
+  "Sheets settle into steady green pulses all around the ring; dim to a single green glow, quiet hold."
+ ],
+ "music": {
+  "bpm": 104,
+  "root": 36,
+  "mode": "minor",
+  "seed": 205,
+  "hitSentences": [
+   3,
+   5
+  ]
+ },
+ "sources": [
+  "facts-A.md section 2 feature 12 and README Checks: content validator executes every code exercise (JS in vm, Python in python3, SQL in node:sqlite) so a course fails CI if a solution fails its own tests (scripts/validate-content.mjs).",
+  "facts-A.md section 0 item 1: 73 published courses at last check, so 'more than seventy' used; 'many include code exercises' is a safe softening; free: facts-A section 0 item 7.",
+  "Python version phrased as 'Python three' (validator runs python3). No claims about course ordering, certificates, or draft courses."
+ ]
+}

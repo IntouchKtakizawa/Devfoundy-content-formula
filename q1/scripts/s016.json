@@ -1,0 +1,43 @@
+{
+ "id": "s016",
+ "title": "The Only Thing That Matters",
+ "fileName": "2027-01-16_The-Only-Thing-That-Matters.mp4",
+ "sentences": [
+  "One essay made startups obsess over a single idea.",
+  "In two thousand seven, Marc Andreessen published a post called The Only Thing That Matters.",
+  "His argument was that the market matters most, even more than the team or the product.",
+  "He described product-market fit as being in a good market, with a product that can satisfy it.",
+  "When you have it, customers show up faster than you can serve them.",
+  "Here is the risk. Before fit, polishing the logo, the pitch, or the code can be effort in the wrong place.",
+  "First find out whether anyone truly needs what you are building.",
+  "Then make it beautiful.",
+  "Fit is not a launch day. It is something you notice, then protect."
+ ],
+ "music": {
+  "bpm": 88,
+  "root": 38,
+  "mode": "lydian",
+  "seed": 16,
+  "hitSentences": [
+   3,
+   4
+  ]
+ },
+ "sources": [
+  "Marc Andreessen, 'The Only Thing That Matters', pmarca guide to startups, June 2007 (essay ranks market above product and team)",
+  "Definition: 'being in a good market with a product that can satisfy that market' (from the essay)",
+  "Customer-pull and 'feel it' descriptions paraphrased from the essay, no direct quotes",
+  "Not claimed: who coined the term (essay credits Andy Rachleff)"
+ ],
+ "visualBeats": [
+  "Dark void with gold edge-light; a field of iron-like particles drifts in random directions.",
+  "Camera hovers aerially over the field as a title plate reads The Only Thing That Matters, 2007.",
+  "A hidden magnet glows faintly beneath; market label on the magnet, smaller team and product cubes beside it.",
+  "The magnet nears and particles begin to curl toward curved field lines.",
+  "Chaos snaps into one direction as field lines lock in, signature moment; particles stream effortlessly.",
+  "A few particles are polished to shining while the field stays unaligned.",
+  "Camera dives slowly into the field as a probe sweeps for alignment.",
+  "The aligned field brightens as a final polish sheen sweeps across it.",
+  "Calm hold on glowing field lines with the magnet resting beneath."
+ ]
+}

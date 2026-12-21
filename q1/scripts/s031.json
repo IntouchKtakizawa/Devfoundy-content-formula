@@ -1,0 +1,40 @@
+{
+ "id": "s031",
+ "title": "Why Sorted Data Runs Faster",
+ "fileName": "2027-01-31_Why-Sorted-Data-Runs-Faster.mp4",
+ "sentences": [
+  "The same code runs faster on sorted data.",
+  "The reason is a guess your processor makes.",
+  "A modern CPU works like an assembly line, starting the next instructions before the current one finishes.",
+  "An if statement is a fork, and the CPU has to guess which way to go before it knows.",
+  "With sorted data, the answer stays the same for long stretches, so it guesses right almost every time.",
+  "With random data, it is wrong again and again, and each miss throws away the work already started.",
+  "Code is not only what you write. It is also how well the hardware can predict you.",
+  "Predictable patterns are fast."
+ ],
+ "music": {
+  "bpm": 116,
+  "root": 42,
+  "mode": "minor",
+  "seed": 3106,
+  "hitSentences": [
+   4,
+   5
+  ]
+ },
+ "visualBeats": [
+  "Night rail yard with orange signal lights; aerial view of a junction.",
+  "Switch lever glows; a faint ghost-train of the guess flickers ahead of the real one.",
+  "Camera drops trackside: many cars in a pipeline line, each at a different stage, all moving together.",
+  "Trains reach the switch; the signal must flip before the junction is known.",
+  "Sorted train: switch guesses right ten times in a row, smooth flow.",
+  "Random train: switch guesses wrong, trains derail the timing, cars thrown off the track and restarted.",
+  "Aerial pull-back: sorted train streaming smoothly, pattern readable.",
+  "Quiet beat: smooth sorted train rolling out of frame, signals steady orange."
+ ],
+ "sources": [
+  "General: CPU pipelining and branch prediction; mispredictions flush the pipeline (Hennessy & Patterson, Computer Architecture)",
+  "Stack Overflow 2012 question 'Why is processing a sorted array faster than processing an unsorted array?' widely cited as among the site's most-viewed/upvoted; script says 'one of the most famous'",
+  "No product claimed"
+ ]
+}

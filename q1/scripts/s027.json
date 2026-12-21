@@ -1,0 +1,40 @@
+{
+ "id": "s027",
+ "title": "Some Arrows Are Illegal",
+ "fileName": "2027-01-27_Some-Arrows-Are-Illegal.mp4",
+ "sentences": [
+  "Some arrows are illegal, and apps must know which.",
+  "Now try to make task A wait on task B, when B already waits on A.",
+  "Neither can ever start. The plan deadlocks.",
+  "FoundyCanvas refuses that arrow before it is ever drawn.",
+  "It asks one question: does the prerequisite already depend on this task, even through a chain of others?",
+  "To answer, it walks the graph depth first, following arrows and keeping a list of every place it has seen.",
+  "If the walk reaches the task you started from, the connection is rejected and the arrow snaps back.",
+  "Catching a cycle is just a careful walk."
+ ],
+ "music": {
+  "bpm": 104,
+  "root": 40,
+  "mode": "dorian",
+  "seed": 2702,
+  "hitSentences": [
+   3,
+   6
+  ]
+ },
+ "visualBeats": [
+  "Black field with faint dot grid; top-down, floating node orbs appear joined by glowing orange tethers.",
+  "User drags a new tether from orb A toward B, which already points at A; the tether closes toward its origin.",
+  "Both orbs freeze, dim and lock; a small stalled-clock pulse between them.",
+  "Camera tilts to side-on; the closing tether flashes red and snaps back to its origin before it is drawn.",
+  "Highlight the chain of tethers from the prerequisite orb back through intermediate orbs toward the dependent.",
+  "A probe light walks the graph depth-first; visited orbs gain a soft ring (the seen-set).",
+  "Probe reaches the starting orb; red flash, tether snaps back with a rubber recoil.",
+  "Pull-back: clean acyclic graph, calm orange glow."
+ ],
+ "sources": [
+  "facts-A.md section 4 feature 6: wouldCreateDependencyCycle, DFS checks whether prerequisite already depends transitively on dependent before a connection is accepted (src/domain/dependencies.ts)",
+  "facts-A: FoundyCanvas is Live v0.1; no calendar/Gantt/AI/collab claimed",
+  "General: cycle detection in directed graph via DFS with visited set (CLRS)"
+ ]
+}

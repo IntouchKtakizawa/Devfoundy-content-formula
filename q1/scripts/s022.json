@@ -1,0 +1,44 @@
+{
+ "id": "s022",
+ "title": "One Letter Changes Everything",
+ "fileName": "2027-01-22_One-Letter-Changes-Everything.mp4",
+ "sentences": [
+  "Change one letter, and everything changes.",
+  "A hash function turns any input into a fixed-size fingerprint.",
+  "With SHA two fifty-six, that fingerprint is always two hundred fifty-six bits long.",
+  "A whole book or a single letter, the output is the same size.",
+  "Now change one letter in the input, and about half of those bits flip.",
+  "That is called the avalanche effect, and it ripples through the whole fingerprint.",
+  "Similar inputs give fingerprints that look completely unrelated.",
+  "A hash is not encryption, and you cannot turn it back into the original.",
+  "It is for checking that something has not changed.",
+  "If the fingerprint matches, the data is the same."
+ ],
+ "visualBeats": [
+  "Black void, a single glowing cube at the center of an eight by eight grid of lavender cubes, faint reflection plane.",
+  "Grid of cubes with bit-faces showing zeros and ones, orbital crane drifting around it.",
+  "Number label two hundred fifty-six appears above the grid as the cubes settle into a calm pattern.",
+  "Two inputs of different sizes, a long strip and a tiny dot, both feed into the same-sized grid.",
+  "One cube changes; a bright ripple flips bit-faces in a wave across roughly half the grid.",
+  "Ripple radiates fully from the changed cube across all cubes; camera moves top-down to read the pattern.",
+  "Two grids side by side from near-identical inputs, patterns clearly unrelated.",
+  "A one-way arrow from input to grid with a crossed-out reverse arrow, lock icon absent.",
+  "A tick appears over a grid as a copy is compared with the original.",
+  "Both grids match perfectly and glow steady lavender; calm hold."
+ ],
+ "music": {
+  "bpm": 100,
+  "root": 41,
+  "mode": "phrygian",
+  "seed": 2201,
+  "hitSentences": [
+   4,
+   5
+  ]
+ },
+ "sources": [
+  "SHA-256 produces a 256-bit digest: FIPS 180-4, Secure Hash Standard",
+  "Avalanche effect: a small input change alters about half of the output bits is the design goal of good cryptographic hashes; stated as 'about half'",
+  "Hashes are one-way and not encryption: standard cryptography fact"
+ ]
+}

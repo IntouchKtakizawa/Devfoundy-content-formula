@@ -1,0 +1,43 @@
+{
+ "id": "s025",
+ "title": "The Two Sigma Problem",
+ "fileName": "2027-01-25_The-Two-Sigma-Problem.mp4",
+ "sentences": [
+  "Tutored students beat their classmates by two standard deviations.",
+  "The researcher Benjamin Bloom reported it in nineteen eighty-four.",
+  "He compared students taught one to one with those in a regular classroom.",
+  "The tutored students also learned through mastery, moving on only once they understood.",
+  "Their average result beat about ninety-eight percent of the students in the regular group.",
+  "Bloom called it the two sigma problem, because tutoring worked but could not reach everyone.",
+  "One tutor for every student is simply too expensive.",
+  "So he asked a hard question: can ordinary teaching methods get close to that result?",
+  "That question still shapes how we think about learning technology.",
+  "Practice that adapts to you is the goal."
+ ],
+ "visualBeats": [
+  "Teal gradient world, two translucent bell-curve mountains, one far to the right with a small figure standing on top.",
+  "Lateral glide along the curves; a small year tag, nineteen eighty-four, floats above.",
+  "Left mountain labelled regular class with many small figures; right mountain with one tutor-and-student pair.",
+  "Right-hand curve gains stepping-stone glowing blocks, a staircase of mastery levels.",
+  "The right curve shades; a bright marker shows its average beating nearly the whole left curve.",
+  "The curve slides two sigma to the right, with a glowing gap between peaks.",
+  "Single tutor figure beside long queue of student figures; the tutor can only reach one.",
+  "A question-mark glow forms between the two curves, rays reaching toward the right peak.",
+  "The left curve begins to inch right, gentle motion, teal motes rising.",
+  "The two peaks drift closer; calm teal hold."
+ ],
+ "music": {
+  "bpm": 90,
+  "root": 41,
+  "mode": "dorian",
+  "seed": 2501,
+  "hitSentences": [
+   4,
+   5
+  ]
+ },
+ "sources": [
+  "Bloom, B. S. (1984). The 2 Sigma Problem: The Search for Methods of Group Instruction as Effective as One-to-One Tutoring. Educational Researcher 13(6)",
+  "Tutoring plus mastery learning students averaged about two standard deviations above conventional-class students, i.e. above about 98 percent of them: stated in the paper"
+ ]
+}

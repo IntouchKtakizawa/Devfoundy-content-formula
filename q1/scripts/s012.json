@@ -1,0 +1,43 @@
+{
+ "id": "s012",
+ "title": "Software Is Eating the World",
+ "fileName": "2027-01-12_Software-Is-Eating-The-World.mp4",
+ "sentences": [
+  "Software is eating the world, wrote one investor.",
+  "Marc Andreessen published that essay in the Wall Street Journal in August 2011.",
+  "His claim was that software companies were taking over industry after industry.",
+  "He pointed to bookselling, video rental and music, where software-driven firms had beaten the old giants.",
+  "Think of Netflix and Blockbuster.",
+  "Since then, code has kept spreading into banking, cars, farming and healthcare.",
+  "He got the direction right.",
+  "Nearly every company now depends on software, whether it calls itself a tech company or not.",
+  "A bakery has an ordering app. A tractor has a computer.",
+  "Whatever you build or study, code is part of the ground it stands on."
+ ],
+ "music": {
+  "bpm": 104,
+  "root": 41,
+  "mode": "major",
+  "seed": 1212,
+  "hitSentences": [
+   7,
+   9
+  ]
+ },
+ "sources": [
+  "Andreessen, 'Why Software Is Eating the World', Wall Street Journal, 20 August 2011 (essay discussed bookselling/Borders, video rental/Netflix vs Blockbuster, music)",
+  "Later spread into banking, cars, farming, healthcare: general observation, hedged"
+ ],
+ "visualBeats": [
+  "Starfield with orbit rings; dark globe turns, lavender accent",
+  "Title plate of a newspaper essay slides past the globe",
+  "Glowing code-line mesh begins wrapping the first region",
+  "Mesh swallows bookselling, video rental and music regions one by one",
+  "Two glowing nodes, one growing, one fading, linked by a line",
+  "Orbit continues as mesh spreads over more regions",
+  "Camera orbits with growing coverage, steady and confident",
+  "Almost the entire globe covered in mesh",
+  "Small icons pop on the mesh: bread, tractor",
+  "Last dark continent lights up (signature); slow pull back"
+ ]
+}

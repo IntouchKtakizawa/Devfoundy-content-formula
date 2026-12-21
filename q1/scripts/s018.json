@@ -1,0 +1,45 @@
+{
+ "id": "s018",
+ "title": "One Hundred Cards, Seven Mistakes",
+ "fileName": "2027-01-18_One-Hundred-Cards-Seven-Mistakes.mp4",
+ "sentences": [
+  "Paste a hundred flashcards with seven mistakes hidden inside.",
+  "Imagine an importer that chokes, or quietly drops the bad ones. Foundy Flashcards does neither.",
+  "Its importer checks every card on its own.",
+  "So ninety-three cards go straight into your deck.",
+  "And the seven that failed are listed, each with its line number.",
+  "One more trick keeps things honest. An answer with no question open starts its own separate block.",
+  "That way, it can never get glued onto an earlier, unfinished question.",
+  "Anything the parser cannot understand is reported, not silently thrown away.",
+  "The rule is simple: never lose the user's input without saying so.",
+  "Good tools tell you exactly what went wrong, and where."
+ ],
+ "music": {
+  "bpm": 104,
+  "root": 43,
+  "mode": "major",
+  "seed": 18,
+  "hitSentences": [
+   3,
+   4
+  ]
+ },
+ "sources": [
+  "facts-A.md \u00a75 feature 3: each card validated independently; 100 cards with 7 errors imports 93 and lists the 7 with line numbers",
+  "facts-A.md \u00a75 feature 4: deterministic state-machine parser; orphan ANSWER block; unparsed text reported, never silently dropped",
+  "'Most importers would choke' is a soft general framing; consider softening in visuals. No competitor claims named",
+  "Not claimed: OCR, card counts, user numbers"
+ ],
+ "visualBeats": [
+  "Warm paper-toned studio; a river of paper cards pours down a glass chute from overhead.",
+  "Chute tilts toward a sorting gate; most importers shown as a jammed gate for a beat, then ours opens clean.",
+  "Gate scans each card individually with a thin blue beam #3339A9.",
+  "Ninety-three cards slot neatly into a deck tray, counter ticks to 93.",
+  "Slim arms lift seven cards out, each with a red line-number tag hovering, signature moment.",
+  "A lone answer card drops and starts a separate orphan tray instead of attaching to a question.",
+  "The orphan answer sits apart, with a visible gap to the earlier unfinished question card.",
+  "A small report panel lists unparsed fragments one by one rather than letting them fall away.",
+  "Camera low-angle along the chute as nothing falls off the edge.",
+  "Calm hold on the full tray beside the seven tagged cards."
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "id": "s021",
+ "title": "Thirty-Seven Seconds",
+ "fileName": "2027-01-21_Thirty-Seven-Seconds.mp4",
+ "sentences": [
+  "One number destroyed a rocket in thirty-seven seconds.",
+  "On the fourth of June, nineteen ninety-six, Ariane five flew for the first time.",
+  "Its guidance software came from Ariane four, a smaller rocket, where it had worked fine.",
+  "But Ariane five was faster, so one velocity-related value grew much larger.",
+  "The code converted that value from a sixty-four bit number into a sixteen bit integer.",
+  "It did not fit. The overflow made the guidance computer fail.",
+  "The rocket veered off course and was destroyed about thirty-seven seconds after liftoff.",
+  "The code was not wrong for Ariane four. Its assumptions no longer held.",
+  "Reused code carries its old assumptions with it.",
+  "When you borrow code, check what it quietly expects."
+ ],
+ "visualBeats": [
+  "Twilight launch pad, low shot of a rocket silhouette on the pad, orange glow at the base.",
+  "Camera tilts up the rocket as engines ignite; a small date tag reads the launch day.",
+  "Two rocket silhouettes side by side, small and large; a glowing code block passes from small to large.",
+  "Large rocket accelerates; a glowing number bar beside it stretches much wider than before.",
+  "Hard cut to a wide glowing sixty-four bit pipe pushing toward a narrow sixteen bit socket.",
+  "Pipe overflows the socket, orange spill sparking across the floor; error flare.",
+  "Cut back to rocket silhouette tilting off axis and breaking into scattered orange sparks.",
+  "The old code block returns, dim, with a crossed-out assumption tag beside it.",
+  "Slow push toward the overflowing socket, now still and quiet.",
+  "Calm twilight sky, pad empty, one small glowing socket and a waiting pipe."
+ ],
+ "music": {
+  "bpm": 92,
+  "root": 38,
+  "mode": "minor",
+  "seed": 2101,
+  "hitSentences": [
+   5,
+   7
+  ]
+ },
+ "sources": [
+  "Ariane 5 Flight 501 Failure, Report by the Inquiry Board (ESA/CNES, 19 July 1996): launch 4 June 1996; failure about 37 s after H0 (liftoff); inertial reference system reused from Ariane 4; conversion of a 64-bit floating point value (horizontal bias related to horizontal velocity) to a 16-bit signed integer caused an operand error; rocket veered and self-destructed",
+  "Maiden flight of Ariane 5: same report"
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "s014",
+ "title": "Why Centipawns Lie",
+ "fileName": "2027-01-14_Why-Centipawns-Lie.mp4",
+ "sentences": [
+  "Losing a pawn can cost nothing, or everything.",
+  "Chess engines score positions in centipawns, which are hundredths of a pawn.",
+  "But a pawn does not always weigh the same.",
+  "In an equal game, one pawn matters a lot.",
+  "When you are a queen up, it barely matters at all.",
+  "So FoundyChess runs the engine's score through an S-shaped curve and turns it into a number between zero and one.",
+  "One pawn becomes about point five nine. Three pawns become about point seven four.",
+  "At nine pawns, the curve has already flattened near point nine six.",
+  "The raw number measures material. The curve measures your chances.",
+  "Next time an evaluation looks huge, ask what the curve would say."
+ ],
+ "music": {
+  "bpm": 92,
+  "root": 36,
+  "mode": "minor",
+  "seed": 14,
+  "hitSentences": [
+   5,
+   7
+  ]
+ },
+ "sources": [
+  "facts-B.md \u00a71 feature 4 (docs/ANALYSIS.md \u00a72): expected = 1/(1+exp(-0.0035*cp)); one pawn 0.59, three pawns 0.74",
+  "Nine pawns = 900 cp -> 1/(1+exp(-3.15)) = 0.959 (computed from the same formula)",
+  "Centipawn = one hundredth of a pawn (standard chess engine convention)",
+  "facts-B.md: Stockfish engine; no Elo, no 'AI coach' claims used"
+ ],
+ "visualBeats": [
+  "Tilted glass chessboard with a tall eval bar beside it; a single pawn glows then vanishes from the board.",
+  "Centipawn ticks, hundredths of a pawn, shimmer along the eval bar's edge.",
+  "Two identical pawns are lifted side by side, one looking heavy, one light.",
+  "Near an equal position, the bead sits on the steep middle of the S-curve and one pawn's removal makes it slide sharply.",
+  "Board now shows a queen-up side; the bead sits on the flat top shelf and the same pawn loss barely moves it.",
+  "The S-curve sigmoid ribbon rises out of the board with FoundyChess forge-orange ember light; engine score feeds into it.",
+  "Bead slides to marked points on the curve: one pawn at 0.59, three pawns at 0.74, labels appear.",
+  "Bead reaches nine pawns and flattens out at the top shelf near 0.96, signature moment.",
+  "Camera goes side-on: raw material stack on the left, the curve ribbon on the right, glowing differently.",
+  "Calm hold on the curve with the bead resting; eval bar dims softly."
+ ]
+}

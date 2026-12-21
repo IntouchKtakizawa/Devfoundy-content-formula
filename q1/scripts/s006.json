@@ -1,0 +1,40 @@
+{
+ "id": "s006",
+ "title": "Twenty-Five Minutes On, Five Off",
+ "fileName": "2027-01-06_Twenty-Five-Minutes-On-Five-Off.mp4",
+ "sentences": [
+  "A tomato-shaped kitchen timer launched a famous focus method.",
+  "In the late nineteen eighties, a university student named Francesco Cirillo struggled to focus while studying.",
+  "So he grabbed a kitchen timer shaped like a tomato.",
+  "Pomodoro is the Italian word for tomato, and that's where the technique got its name.",
+  "He settled on twenty-five minutes of focused work, then a short break of about five.",
+  "The trick isn't the number. It's that a small, bounded block makes starting feel easy.",
+  "You're not facing a whole day of work. You're facing one block, and a ding is coming.",
+  "Start the timer, do one block, and let the break be a real break."
+ ],
+ "visualBeats": [
+  "Warm cream studio, soft shadows; a tomato-shaped kitchen timer sits beside a ring clock of 25 wedges.",
+  "Slow orbit on a cluttered study desk with a restless glow; the ring clock sits faint behind.",
+  "The tomato-shaped timer in close-up, dial ticking, soft shadows.",
+  "The word Pomodoro and the tomato silhouette morph together; the timer fades into the ring clock.",
+  "The ring of 25 wedges begins to fall away one by one while a smaller five-minute ring glows beside it.",
+  "Camera orbits the ring; a single wedge is highlighted, a small bounded block that feels easy to start.",
+  "Snap-zoom at the ding; the final wedge drops and the ring flips to rest (signature).",
+  "Ring settles into the five-minute rest glow; calm hold in warm light."
+ ],
+ "music": {
+  "bpm": 96,
+  "root": 43,
+  "mode": "major",
+  "seed": 206,
+  "hitSentences": [
+   4,
+   6
+  ]
+ },
+ "sources": [
+  "Francesco Cirillo developed the Pomodoro Technique in the late 1980s as a university student; named after his tomato-shaped kitchen timer (pomodoro = Italian for tomato): Cirillo, 'The Pomodoro Technique' (2006) and francescocirillo.com.",
+  "Standard form: 25-minute work blocks followed by a short (about five-minute) break.",
+  "'Why small bounded blocks make starting easier' is presented as the viewer-facing insight, not a research claim."
+ ]
+}

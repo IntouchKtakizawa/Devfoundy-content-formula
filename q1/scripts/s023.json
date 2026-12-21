@@ -1,0 +1,44 @@
+{
+ "id": "s023",
+ "title": "A Calculator Without eval",
+ "fileName": "2027-01-23_A-Calculator-Without-Eval.mp4",
+ "sentences": [
+  "This calculator never calls eval.",
+  "It lives inside FoundyOS, a little desktop that runs in your browser.",
+  "Type two plus three times four, and it first chops the text into tokens.",
+  "Then a parser builds a tree, with one function for each level of priority.",
+  "The function that handles addition calls the one that handles multiplication.",
+  "So multiplication sits deeper in the tree, and gets solved first.",
+  "Three times four becomes twelve. Then two plus twelve becomes fourteen.",
+  "Precedence is not a rule list. It is just how deep the calls nest.",
+  "And no eval means no way to sneak in code.",
+  "Small idea, tidy result."
+ ],
+ "visualBeats": [
+  "Dark violet-gradient void, a glowing expression ribbon reading two plus three times four glides toward a mechanical tokenizer.",
+  "Camera tracks across; FoundyOS shown only as a small honest browser-window glass panel label, violet glow.",
+  "Ribbon enters the tokenizer and is chopped into separate glass chips: two, plus, three, times, four.",
+  "Translucent nested boxes begin to grow upward from the chips into a tree structure.",
+  "The outer addition box visibly contains a deeper multiplication box, nested like layers.",
+  "Camera cranes up; the multiplication box glows and resolves first, before the addition box.",
+  "The multiplication box collapses to twelve, then the addition box collapses to fourteen.",
+  "Camera frames the finished tree, depth levels lit as stacked glowing layers.",
+  "A small crossed-out eval label dissolves into violet motes.",
+  "Finished tree rests calmly in the void; gentle hold."
+ ],
+ "music": {
+  "bpm": 104,
+  "root": 43,
+  "mode": "dorian",
+  "seed": 2301,
+  "hitSentences": [
+   5,
+   6
+  ]
+ },
+ "sources": [
+  "facts-B.md section 2 feature 8: hand-written tokenizer + recursive-descent parser (parseExpression/parseTerm/parseUnary/parsePower), no eval, src/lib/calculator.ts",
+  "facts-B.md section 2 intro: FoundyOS is a browser app, not a real operating system; live at foundyos.is-local.org",
+  "eval can execute arbitrary code: general programming knowledge"
+ ]
+}

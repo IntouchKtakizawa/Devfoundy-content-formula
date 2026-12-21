@@ -1,0 +1,43 @@
+{
+ "id": "s003",
+ "title": "The 125 Million Dollar Unit Mix-Up",
+ "fileName": "2027-01-03_The-125-Million-Dollar-Unit-Mix-Up.mp4",
+ "sentences": [
+  "One wrong unit destroyed a Mars spacecraft.",
+  "In September nineteen ninety-nine, NASA's Mars Climate Orbiter, a probe worth about a hundred and twenty-five million dollars, reached the red planet.",
+  "For months, small thruster firings had been nudging its path.",
+  "Software on the ground reported each push in pound-force seconds.",
+  "But navigation expected newton-seconds, the metric unit.",
+  "One pound-force second is about four and a half newton-seconds, so every correction was misjudged.",
+  "The errors added up, and the orbiter came in far too low.",
+  "NASA's investigation board traced the loss to that single mismatch.",
+  "The lesson: put units in names and types, so a mismatch can't hide."
+ ],
+ "visualBeats": [
+  "Deep-space void with glowing rulers and gridlines; a probe silhouette glides in, one frame of calm before the descent.",
+  "Probe descends toward a ringed red planet; a floating price plate reads 125 million dollars.",
+  "Camera tracks behind the probe as tiny thruster puffs fire in rhythm along a planned arc.",
+  "A glowing ruler labelled in pound-force seconds slides in beside the arc, orange accent.",
+  "A second ruler labelled newton-seconds appears; the two rulers sit side by side, slightly different lengths.",
+  "Rulers overlay; the length gap is exposed and the two trajectory arcs split a hair apart (signature).",
+  "Arcs diverge slowly over repeated puffs; the probe drops lower than the planned line toward the planet skim.",
+  "Camera whips out at the skim; the probe flares and breaks up against the atmosphere glow.",
+  "Unit tags snap onto a clean code-like label next to the arc, arcs reconverge, gentle fade."
+ ],
+ "music": {
+  "bpm": 84,
+  "root": 38,
+  "mode": "phrygian",
+  "seed": 203,
+  "hitSentences": [
+   4,
+   7
+  ]
+ },
+ "sources": [
+  "NASA Mars Climate Orbiter Mishap Investigation Board Phase I Report (Nov 1999): loss on 23 Sept 1999; ground software (Lockheed Martin) produced impulse data in pound-force seconds where newton-seconds were specified; small angular momentum desaturation forces accumulated; spacecraft entered Mars atmosphere at too low an altitude.",
+  "NASA fact sheet: spacecraft cost about 125 million dollars (mission total about 327 million; only spacecraft cost cited).",
+  "1 pound-force = 4.448 newtons, so ratio about 4.45 ('about four and a half times'); the orbiter's data underestimated the effect of thrusts by that factor.",
+  "Phrase 'put the unit in the name or type' is general engineering advice, not a claim of the report."
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "id": "s002",
+ "title": "Why 0.1 Plus 0.2 Is Not 0.3",
+ "fileName": "2027-01-02_Why-0-1-Plus-0-2-Is-Not-0-3.mp4",
+ "sentences": [
+  "Point one plus point two isn't point three.",
+  "In most programming languages, you get point three, a long run of zeros, then a stray four.",
+  "Computers store numbers in binary, so fractions are built from halves, quarters, eighths, and so on.",
+  "Point five fits perfectly. It's just one half.",
+  "But point one never lands. In binary it repeats forever, like one third does in decimal.",
+  "A computer keeps only about fifteen to seventeen digits, so it cuts that repeat short, and a tiny error sneaks in.",
+  "Add two slightly off numbers, and the sum shows that stray four.",
+  "That's why programs usually store money as whole cents.",
+  "The numbers aren't broken. They're just honest about their limits."
+ ],
+ "visualBeats": [
+  "Title-less cold open: pale-blue lab, macro shot of a glass number line with tiles 0.1 and 0.2 sliding together toward a 0.3 slot.",
+  "Camera pushes toward the slot; the readout flickers to 0.30000000000000004 with the trailing 4 glowing in cs blue.",
+  "Glass tiles of 1/2, 1/4, 1/8, 1/16 stack and click into place along the line.",
+  "Tiles snap perfectly to fill 0.5 with a single 1/2 tile, a clean satisfying lock.",
+  "Tiles try to fill 0.1; a sliver of gap remains, tiles shrink, sliver persists and repeats endlessly (signature).",
+  "Zoom continues into the gap; a cutoff shutter slices the endless repeat at a fixed digit width, leaving a hairline residue.",
+  "The two slightly-off pieces slide together and the zoom lands on the readout 0.30000000000000004, tiny 4 pulsing.",
+  "Slabs of whole-cent coins (integers) line up cleanly and replace the decimal tiles, neat and gapless.",
+  "Pull back to the full number line, sliver still faintly visible, calm fade."
+ ],
+ "music": {
+  "bpm": 92,
+  "root": 40,
+  "mode": "lydian",
+  "seed": 202,
+  "hitSentences": [
+   4,
+   6
+  ]
+ },
+ "sources": [
+  "IEEE 754 binary64: 0.1+0.2 evaluates to 0.30000000000000004 (JavaScript/Python/most languages using doubles); standard well-known result.",
+  "0.1 in binary is 0.0001100110011... repeating (non-terminating); standard result; analogy to 1/3 in decimal.",
+  "Doubles carry a 53-bit significand, roughly 15 to 17 significant decimal digits (facts_needed in calendar; IEEE 754).",
+  "Money as integer minor units (cents) is standard engineering practice; wording kept as 'usually'."
+ ]
+}

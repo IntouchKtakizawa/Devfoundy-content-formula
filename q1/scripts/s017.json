@@ -1,0 +1,40 @@
+{
+ "id": "s017",
+ "title": "The Fencepost Error",
+ "fileName": "2027-01-17_The-Fencepost-Error.mp4",
+ "sentences": [
+  "Ten fence posts make only nine gaps.",
+  "Build a straight fence with a post at each end, then count the sections between them.",
+  "There is always one fewer section than posts.",
+  "Programmers trip on this constantly, and the bug has a name: the off-by-one error.",
+  "Zero-based indexing adds to the confusion. A list of ten items has positions zero through nine.",
+  "Position ten does not exist, so asking for it goes wrong.",
+  "Many languages use half-open ranges to tame this: the start is included and the end is not.",
+  "Before you write a loop, ask whether you are counting posts or gaps."
+ ],
+ "music": {
+  "bpm": 100,
+  "root": 41,
+  "mode": "major",
+  "seed": 17,
+  "hitSentences": [
+   0,
+   2
+  ]
+ },
+ "sources": [
+  "Fencepost problem: n posts in a straight line, n-1 sections (arithmetic)",
+  "Python range(0,10) yields ten values 0..9; half-open range length = end - start (standard)",
+  "Off-by-one error is a named, well-known bug class; 'most common' superlative deliberately not claimed"
+ ],
+ "visualBeats": [
+  "Dusk field, a long fence of glowing posts and rails stretching into fog; counting beam labels ten posts.",
+  "Camera tracks laterally as the beam walks the rails, labelling gaps one through nine.",
+  "Posts and rails side by side with a bracket showing ten posts and nine gaps; one extra post at the end flashes, signature.",
+  "A bug icon lands on the extra post as an off-by-one label appears.",
+  "Ten items in a row with indices zero through nine glowing under them.",
+  "A phantom post labelled ten flickers beyond the end and is rejected by a red flash.",
+  "A bracket with a closed start and open end wraps the row, start included, end excluded.",
+  "Beam pauses and asks posts or gaps with two highlighted choices."
+ ]
+}

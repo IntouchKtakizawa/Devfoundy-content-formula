@@ -1,0 +1,42 @@
+{
+ "id": "s028",
+ "title": "Forty-Five Minutes of Old Code",
+ "fileName": "2027-01-28_Forty-Five-Minutes-Of-Old-Code.mp4",
+ "sentences": [
+  "One old server cost four hundred million dollars.",
+  "On August first, twenty twelve, the trading firm Knight Capital rolled out new software.",
+  "It reached seven of its eight servers. The eighth was missed.",
+  "That one still held old code, and a flag the new software reused now woke that old logic up.",
+  "It began sending orders into the market, far faster than anyone intended.",
+  "In about forty-five minutes, the firm lost more than four hundred million dollars.",
+  "Finding and stopping the cause took a scramble.",
+  "Deploy by script, not by hand, check that every server matches, and keep a way to switch things off.",
+  "Small gaps in process can cost far more than bugs."
+ ],
+ "music": {
+  "bpm": 100,
+  "root": 36,
+  "mode": "phrygian",
+  "seed": 2803,
+  "hitSentences": [
+   3,
+   5
+  ]
+ },
+ "visualBeats": [
+  "Neon-lit data centre aisle; forward dolly past a rack of eight glass servers, one faintly pink.",
+  "Rack of eight; a new-version light sweeps down the row.",
+  "Seven servers glow green; the eighth stays dark and is skipped.",
+  "Whip-pan to the eighth server; it flickers red as an old flag icon lights up inside.",
+  "Ticker waterfall pours out of the red server in streams of orders.",
+  "A counter of losses spins up as the ticker floods; stopwatch hand sweeps forty-five minutes.",
+  "Aisle alarms pulse pink; hands hover over a switch that is hard to find.",
+  "Green check-marks run down all eight servers; a big kill switch glows in the foreground.",
+  "Quiet beat: all eight servers green, the ticker calm."
+ ],
+ "sources": [
+  "SEC administrative order on Knight Capital (File 3-15570, Oct 2013): 1 Aug 2012, new code deployed to seven of eight servers, eighth ran old Power Peg code triggered by repurposed flag",
+  "Loss widely reported as about 440 million dollars (SEC order cites ~460M); script says 'more than four hundred million' and 'about forty-five minutes' (SEC: ~45 minutes of trading)",
+  "No product claimed"
+ ]
+}

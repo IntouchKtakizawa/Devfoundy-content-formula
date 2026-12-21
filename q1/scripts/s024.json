@@ -1,0 +1,43 @@
+{
+ "id": "s024",
+ "title": "The Temperature Dial",
+ "fileName": "2027-01-24_The-Temperature-Dial.mp4",
+ "sentences": [
+  "One number decides how adventurous a language model is.",
+  "It is called temperature, and it works on the model's next-word guesses.",
+  "For every next word, the model gives each option a score.",
+  "Temperature rescales those scores before they become probabilities.",
+  "Turn it low, and the top choice towers over everything else.",
+  "The model plays it safe, and answers become steady and repeatable.",
+  "Turn it high, and the towers level out, so unlikely words get a real chance.",
+  "Answers become more varied, and sometimes more surprising.",
+  "That is why the same prompt can give different answers.",
+  "Neither setting is better. It depends on what you need."
+ ],
+ "visualBeats": [
+  "Soft pink-lit studio, macro shot of a thermostat-style dial with a glowing pink needle.",
+  "Camera slides back slightly to reveal a row of probability towers behind the dial.",
+  "Towers rise with floating word-chips above them, each tower a different height.",
+  "The dial begins to turn; towers shimmer as their heights rescale.",
+  "Dial turned to cold; one tower shoots up tall while the rest shrink to stumps.",
+  "Camera holds the single tall tower, steady and calm, a soft ice-pink glow.",
+  "Dial turned to hot; towers level out to nearly equal heights across the row.",
+  "Wide shot; a glowing sparkle hops between different towers on repeated picks.",
+  "Two sparkles pick different towers from the same row, same prompt card above.",
+  "Dial rests mid-way, towers settle into a gentle varied slope; calm hold."
+ ],
+ "music": {
+  "bpm": 88,
+  "root": 45,
+  "mode": "lydian",
+  "seed": 2401,
+  "hitSentences": [
+   4,
+   6
+  ]
+ },
+ "sources": [
+  "Temperature divides logits before softmax: standard LLM sampling description (e.g. Hinton et al. 2015 softmax temperature; common API docs)",
+  "Low temperature = more deterministic, high = more varied: standard behaviour, stated qualitatively without numbers"
+ ]
+}

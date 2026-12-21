@@ -1,0 +1,41 @@
+{
+ "id": "s029",
+ "title": "The First Programmer",
+ "fileName": "2027-01-29_The-First-Programmer.mp4",
+ "sentences": [
+  "A program was written before computers existed.",
+  "In eighteen forty-three, Ada Lovelace published notes on a machine that had not been built.",
+  "Charles Babbage had designed it: the Analytical Engine, a mechanical computer of gears and brass.",
+  "It was meant to read its instructions from punched cards, an idea borrowed from weaving looms.",
+  "Inside her notes was a step-by-step method for the machine to calculate Bernoulli numbers.",
+  "She also saw something bigger: a machine that handled numbers might work with other things too, even music.",
+  "That idea, a general-purpose machine, is what your laptop is.",
+  "The software came first. The hardware took about a century to catch up."
+ ],
+ "music": {
+  "bpm": 84,
+  "root": 40,
+  "mode": "lydian",
+  "seed": 2904,
+  "hitSentences": [
+   4,
+   6
+  ]
+ },
+ "visualBeats": [
+  "Warm Victorian workshop; macro on a ribbon of punched cards spooling.",
+  "Camera drifts over a brass loom of cards feeding a half-built gear engine.",
+  "Pull-back to reveal the full Analytical Engine of brass gears.",
+  "Cards pass through the loom; light shines through card holes in warm peach.",
+  "A card sequence glows in order, a long step-by-step ribbon, numbers inscribed.",
+  "Engine's number wheels turn into a small musical stave of notes floating above.",
+  "Brass engine dissolves into a modern laptop silhouette in the same peach light.",
+  "Quiet pull-back: laptop and engine side by side, cards still glowing."
+ ],
+ "sources": [
+  "Lovelace's Notes (A-G) appended to her 1843 translation of Menabrea's article on Babbage's Analytical Engine; Note G contains Bernoulli number algorithm (Science Museum, Britannica, Computer History Museum)",
+  "Analytical Engine never completed (only parts built)",
+  "Note A: engine might act on things other than number, e.g. composing music (Lovelace 1843)",
+  "Punched cards inspired by Jacquard loom (Babbage, Britannica)"
+ ]
+}

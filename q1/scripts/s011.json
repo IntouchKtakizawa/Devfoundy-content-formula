@@ -1,0 +1,43 @@
+{
+ "id": "s011",
+ "title": "The Billion-Dollar Mistake",
+ "fileName": "2027-01-11_The-Billion-Dollar-Mistake.mp4",
+ "sentences": [
+  "He invented null, then called it a billion-dollar mistake.",
+  "Tony Hoare added null references to the language ALGOL W in 1965.",
+  "His reason was honest: it was so easy to implement.",
+  "A null is a reference that points at nothing.",
+  "Use it as if it points at something, and your program crashes.",
+  "In 2009, at a conference in London, Hoare apologised.",
+  "He said it had probably caused a billion dollars of pain and damage over forty years.",
+  "Newer languages move the question into the type system.",
+  "In Rust or Haskell, a value that might be missing is wrapped in an Option or a Maybe.",
+  "The compiler then refuses to let you forget to check."
+ ],
+ "music": {
+  "bpm": 88,
+  "root": 34,
+  "mode": "phrygian",
+  "seed": 1111,
+  "hitSentences": [
+   6,
+   9
+  ]
+ },
+ "sources": [
+  "Hoare, QCon London 2009 talk 'Null References: The Billion Dollar Mistake' (said he introduced null in ALGOL W in 1965 'simply because it was so easy to implement' and that it probably caused a billion dollars of pain and damage in the last forty years)",
+  "Rust Option and Haskell Maybe make absence explicit (language docs)"
+ ],
+ "visualBeats": [
+  "Single spotlight in a dark void; an arrow signpost pointing at an empty hole, pink accent",
+  "Slow push in; the arrow is labelled ALGOL W 1965 on a plaque",
+  "Arrow snaps into place easily, the hole stays empty",
+  "Cable dangles from the arrow into the hole, into nothing",
+  "A program block reaches for the cable and everything cracks and crashes",
+  "Spotlight widens to a conference stage silhouette, then back to the hole",
+  "Camera drops into the hole as numbers tick up (billion)",
+  "New stage: the hole is now wrapped in a labelled box",
+  "Box reads Option or Maybe, opening to show either a value or none",
+  "Compiler gate lowers; the arrow can only pass through the checked box"
+ ]
+}

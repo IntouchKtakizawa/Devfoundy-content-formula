@@ -1,0 +1,2052 @@
+[
+ {
+  "id": "s001",
+  "date": "2027-01-01",
+  "format": "short",
+  "title": "Every App Starts Empty",
+  "slug": "Every-App-Starts-Empty",
+  "category": "Brand Mission",
+  "product": "DevFoundy",
+  "hook": "Every app you use started as an empty file.",
+  "angle": "Pilot (already produced). One blinking cursor becomes lines, functions and screens: software is small instructions stacked patiently. Closes on DevFoundy as a free place to learn how that stacking works.",
+  "facts_needed": [
+   "Keep as produced: q1/scripts/s001.json",
+   "DevFoundy mission/tagline 'Building ideas. Creating opportunities.' (facts-A section 1)",
+   "Learning is free (facts-A section 1/2: everything free, no pricing)"
+  ],
+  "visual": "Already produced pilot. Hero: a single blinking caret slab in the dark void that multiplies into stacked code-line ribbons, folds into floating screens, and ends on the orange mark. Accent orange #fb633e on night #0d0c11. Signature: the caret splitting into the first line of code.",
+  "target_words": 105
+ },
+ {
+  "id": "s002",
+  "date": "2027-01-02",
+  "format": "short",
+  "title": "Why 0.1 Plus 0.2 Is Not 0.3",
+  "slug": "Why-0-1-Plus-0-2-Is-Not-0-3",
+  "category": "Computer Science",
+  "product": null,
+  "hook": "In almost every programming language, 0.1 plus 0.2 does not equal 0.3.",
+  "angle": "Computers store decimals as binary fractions, and 0.1 has no finite binary form, like one third in decimal. The sum comes out as 0.30000000000000004. The viewer learns IEEE 754 doubles and why money is stored as integers.",
+  "facts_needed": [
+   "0.1 + 0.2 = 0.30000000000000004 in IEEE 754 double precision",
+   "0.1 is a repeating fraction in binary",
+   "Doubles carry about 15-17 significant decimal digits"
+  ],
+  "visual": "Hero: a glass number line of binary fraction tiles (1/2, 1/4, 1/8...) that tries to tile 0.1 and leaves an endless sliver. Environment: pale-blue lit lab, macro lens. Camera: continuous zoom into the gap until it reads 0.30000000000000004. Accent cs blue #8fb7ef. Signature: the sliver never closing.",
+  "target_words": 94
+ },
+ {
+  "id": "s003",
+  "date": "2027-01-03",
+  "format": "short",
+  "title": "The 125 Million Dollar Unit Mix-Up",
+  "slug": "The-125-Million-Dollar-Unit-Mix-Up",
+  "category": "Software Engineering",
+  "product": null,
+  "hook": "One unit mix-up destroyed a 125 million dollar spacecraft.",
+  "angle": "NASA's Mars Climate Orbiter was lost in 1999 after one team supplied thrust data in pound-force seconds where newton-seconds were expected. The viewer learns why units belong in types and names.",
+  "facts_needed": [
+   "Mars Climate Orbiter lost September 1999",
+   "Pound-force seconds vs newton-seconds mismatch (NASA investigation board)",
+   "Spacecraft cost about 125 million dollars"
+  ],
+  "visual": "Hero: a probe descending toward a ringed red planet along two diverging trajectory arcs, one for each unit system. Environment: deep-space void, rulers and gridlines glowing. Camera: long tracking shot from behind the probe, whipping out at the skim. Accent orange #fb633e. Signature: the two arcs splitting a hair apart.",
+  "target_words": 101
+ },
+ {
+  "id": "s004",
+  "date": "2027-01-04",
+  "format": "short",
+  "title": "What Is a Token?",
+  "slug": "What-Is-A-Token",
+  "category": "Artificial Intelligence",
+  "product": null,
+  "hook": "Language models do not read words, they read tokens.",
+  "angle": "Text is split into subword pieces, each mapped to a number, and the model works on those numbers. The viewer learns why odd spellings, long words and non-English text can cost more tokens.",
+  "facts_needed": [
+   "LLMs operate on tokens, often subword units from byte-pair encoding",
+   "Token counts differ from word counts",
+   "Context limits are measured in tokens"
+  ],
+  "visual": "Hero: a sentence carved into coloured brick-like chunks on a cutting slab, each chunk stamped with an ID plate, then fed into a glowing core. Environment: dark lab with purple rim light. Camera: top-down on the cut, then side-on to the feed. Accent ai purple #ae9de9. Signature: a rare word shattering into three bricks.",
+  "target_words": 108
+ },
+ {
+  "id": "s005",
+  "date": "2027-01-05",
+  "format": "short",
+  "title": "Code That Grades Itself",
+  "slug": "Code-That-Grades-Itself",
+  "category": "DevFoundy Academy",
+  "product": "DevFoundy Academy",
+  "hook": "Every exercise in this course is tested by the course itself.",
+  "angle": "Before an Academy course can ship, a validator runs each exercise's own reference solution: JavaScript in Node's vm, Python in python3, SQL in node:sqlite. If a solution fails its own tests, the course fails CI. The viewer learns why correct lessons need automated proof.",
+  "facts_needed": [
+   "Validator executes every code exercise: JS in vm, Python in python3, SQL in node:sqlite (facts-A section 2 feature 12; scripts/validate-content.mjs)",
+   "Course fails CI if a solution fails its own tests (facts-A section 2)",
+   "Do not quote course counts beyond 'more than 70' (facts-A section 0 item 1)"
+  ],
+  "visual": "Hero: a ring of floating glass exam sheets, each holding a code card, orbiting a scanning beam. Environment: dark examination hall with a polished floor reflecting the ring. Camera: slow orbit, then a push-in through the ring on the failure beat. Accent programming green #c7db7b; one sheet flares red and is ejected. Signature: a stamped CI-failed slab shattering.",
+  "target_words": 104
+ },
+ {
+  "id": "s006",
+  "date": "2027-01-06",
+  "format": "short",
+  "title": "Twenty-Five Minutes On, Five Off",
+  "slug": "Twenty-Five-Minutes-On-Five-Off",
+  "category": "Developer Productivity",
+  "product": null,
+  "hook": "A tomato-shaped kitchen timer inspired one of the most popular focus methods.",
+  "angle": "Francesco Cirillo created the Pomodoro Technique in the late 1980s: work for 25 minutes, rest for five. The viewer learns why a small, bounded time box makes starting easier.",
+  "facts_needed": [
+   "Francesco Cirillo, Pomodoro Technique, late 1980s",
+   "25-minute work blocks and short breaks",
+   "Named after a tomato-shaped kitchen timer"
+  ],
+  "visual": "Hero: a ring clock of 25 sliced wedges that fall away one by one while a smaller five-minute ring glows beside it. Environment: warm cream studio with soft shadows. Camera: slow orbit on the ring with a snap-zoom at the ding. Accent orange #fb633e. Signature: the final wedge dropping and the ring flipping to rest.",
+  "target_words": 81
+ },
+ {
+  "id": "s007",
+  "date": "2027-01-07",
+  "format": "short",
+  "title": "Twenty Questions Beat a Million",
+  "slug": "Twenty-Questions-Beat-A-Million",
+  "category": "Computer Science",
+  "product": null,
+  "hook": "You can find one item among a million in twenty guesses.",
+  "angle": "Binary search halves the remaining items at every step. Since 2 to the 20th is 1,048,576, twenty comparisons are enough for a million sorted items. The viewer learns logarithms by feel.",
+  "facts_needed": [
+   "2^20 = 1,048,576",
+   "Binary search requires sorted data",
+   "Worst case about log2(n) comparisons"
+  ],
+  "visual": "Hero: a colossal wall of glass slabs, half of which dim away after each guess as a beam bisects the wall. Environment: infinite dark hall. Camera: pull-back from one slab to the full wall, then a counter ticking to 20. Accent programming green #c7db7b. Signature: the wall collapsing to a single lit slab.",
+  "target_words": 88
+ },
+ {
+  "id": "l01",
+  "date": "2027-01-07",
+  "format": "long",
+  "title": "How a Chess Engine Thinks",
+  "slug": "How-A-Chess-Engine-Thinks",
+  "category": "Computer Science / Games",
+  "product": "FoundyChess",
+  "hook": "In 1997 a machine beat the world chess champion, so how does an engine decide?",
+  "angle": "A walk through how an engine searches a game tree, scores positions, prunes hopeless branches and turns raw numbers into advice a human can use. FoundyChess and Stockfish are the working example: the sigmoid expected-score model, move classes, honest limits of centipawns, and why a bot is weakened on purpose.",
+  "facts_needed": [
+   "Deep Blue defeated Garry Kasparov in a six-game match in May 1997 (well established)",
+   "Minimax and alpha-beta pruning basics (standard CS)",
+   "Stockfish adopted NNUE evaluation in version 12 (2020) (verify)",
+   "FoundyChess runs Stockfish 19 lite single-thread WebAssembly in one worker; newest request wins; released after 90 s idle (facts-B section 1 angle 6; ARCHITECTURE.md)",
+   "Expected-score sigmoid 1/(1+exp(-0.0035 x cp)); one pawn 0.59, three pawns 0.74; loss thresholds and accuracy 100 x exp(-4 x loss) (facts-B feature 4-5; ANALYSIS.md)",
+   "Review depths Quick 10 / Standard 13 / Deep 16, MultiPV 2; fixed depth plus cleared hash for identical results on any laptop (facts-B features 3, angle 3)",
+   "Brilliant requires five tests (facts-B angle 2)",
+   "Bots: seven levels using Skill Level 0-16 and depth caps, no Elo claim (facts-B angle 5; strength.ts)",
+   "Rule-based commentary grounded in engine output; replies naming a move the engine did not supply are dropped (facts-B angle 8; COACH.md)",
+   "No online play, no AI coach, 0.1.0 unreleased (facts-B DO-NOT-CLAIM)"
+  ],
+  "visual": "A single glass chessboard anchors the film while the camera descends into the game tree as a branching crystalline forest. Palette: Forge dark #141414 with ember orange #ff8c32 and highlight gold #ffad59, framed by DevFoundy night #0d0c11. Set pieces: a pruned branch dissolving, a sigmoid ribbon curve rising out of the board, a corridor of five gates for Brilliant. Continuous camera, no cuts, long dolly through the tree.",
+  "target_words": 1000,
+  "sections": [
+   {
+    "title": "Cold open: 1997",
+    "summary": "Deep Blue versus Kasparov as the hook; the question 'how does it decide?' framed with one position on a glass board."
+   },
+   {
+    "title": "The tree of possibilities",
+    "summary": "Moves branch; depth and breadth explode. Minimax in plain terms with a growing crystalline tree."
+   },
+   {
+    "title": "Cutting the tree",
+    "summary": "Alpha-beta pruning and move ordering; why searching less can find more. Pruned branches dissolve."
+   },
+   {
+    "title": "What a position is worth",
+    "summary": "Evaluation from material and piece placement to neural evaluation; centipawns and why they lie; the sigmoid expected-score curve from FoundyChess."
+   },
+   {
+    "title": "From numbers to advice",
+    "summary": "Classifying moves, accuracy formula, five tests for Brilliant, fixed depth for reproducibility, grounded rule-based commentary that cannot invent a move."
+   },
+   {
+    "title": "Weak on purpose, honest by design",
+    "summary": "Skill levels and depth caps for bots with no Elo claim; limits (no online play, version 0.1.0). Conclusion: an engine is search plus judgement, and honest tools show both."
+   }
+  ]
+ },
+ {
+  "id": "s008",
+  "date": "2027-01-08",
+  "format": "short",
+  "title": "The Program That Fooled People",
+  "slug": "The-Program-That-Fooled-People",
+  "category": "Tech History",
+  "product": null,
+  "hook": "A 1966 program with zero understanding made people confide in it.",
+  "angle": "Joseph Weizenbaum's ELIZA at MIT used simple pattern matching to mimic a psychotherapist, yet users felt heard. The viewer learns the ELIZA effect and why fluent replies are not evidence of understanding.",
+  "facts_needed": [
+   "ELIZA by Joseph Weizenbaum, MIT, 1966",
+   "DOCTOR script imitated a Rogerian psychotherapist",
+   "Pattern matching and sentence reflection, no understanding"
+  ],
+  "visual": "Hero: a teletype printer on a desk with paper unrolling, and a glass mirror pane that rephrases each typed sentence back. Environment: dim 1960s lab, teal glow. Camera: slow dolly over the paper, then a mirror rack-focus. Accent teal #7fd1b9. Signature: the same typed words returning as a question.",
+  "target_words": 95
+ },
+ {
+  "id": "s009",
+  "date": "2027-01-09",
+  "format": "short",
+  "title": "How an App Finds the Key of a Song",
+  "slug": "How-An-App-Finds-The-Key-Of-A-Song",
+  "category": "StageWrite Studio",
+  "product": "StageWrite Studio",
+  "hook": "How does an app know what key a song is in?",
+  "angle": "StageWrite Studio detects the key by brute force: it scores all 12 tonics in major and minor by how many chord tones fit each scale, with bonuses when the tonic starts or ends the progression. The viewer learns that 'smart' can be twenty lines of honest counting.",
+  "facts_needed": [
+   "detectKey scores 12 tonics x major/minor by chord tones in scale, bonuses for tonic roots at start/end (facts-A section 3 story angle 1; theory.ts)",
+   "App uses deterministic music-theory rules, no AI APIs (facts-A section 3 feature 11)",
+   "Do not call it AI songwriting (facts-A section 3 DO-NOT-CLAIM)"
+  ],
+  "visual": "Hero: a 24-slot brass circle-of-keys wheel (12 majors outer ring, 12 minors inner ring) standing upright in a warm dark stage. Chord-tone beams hit slots and heat them; the winning slot rises forward. Camera: arcing crane move around the wheel, rack focus onto the winner. Palette StageWrite vermilion #d9431e with warm paper cream. Signature: the winning key locks in with a bass thump. DevFoundy frame accent: orange #fb633e (brand token), used for the title and caption highlights.",
+  "target_words": 103
+ },
+ {
+  "id": "s010",
+  "date": "2027-01-10",
+  "format": "short",
+  "title": "Vibe Coding Versus Engineering",
+  "slug": "Vibe-Coding-Versus-Engineering",
+  "category": "AI-Assisted Development",
+  "product": null,
+  "hook": "One tweet in 2025 named a whole new way to code.",
+  "angle": "Andrej Karpathy coined vibe coding for prompting an AI and accepting its code without reading it closely. The viewer learns when that works for throwaway projects and why shipped software still needs understanding and tests.",
+  "facts_needed": [
+   "Andrej Karpathy coined 'vibe coding' in February 2025",
+   "Definition: accepting AI-generated code with little review",
+   "Production code needs review, tests and ownership"
+  ],
+  "visual": "Hero: two bridges side by side, one improvised from floating planks in fog and one with scaffold, cables and a visible blueprint. Environment: twilight canyon. Camera: lateral dolly across both, then a drone shot over each deck. Accent ai purple #ae9de9. Signature: a plank slipping on the improvised bridge.",
+  "target_words": 109
+ },
+ {
+  "id": "s011",
+  "date": "2027-01-11",
+  "format": "short",
+  "title": "The Billion-Dollar Mistake",
+  "slug": "The-Billion-Dollar-Mistake",
+  "category": "Software Engineering",
+  "product": null,
+  "hook": "The inventor of the null reference called it his billion-dollar mistake.",
+  "angle": "Tony Hoare added null references to ALGOL W in 1965 because it was easy, and apologised for it at a 2009 conference. The viewer learns why null causes crashes and how modern languages push it into the type system.",
+  "facts_needed": [
+   "Tony Hoare introduced null reference in ALGOL W, 1965",
+   "Called it his billion-dollar mistake at QCon London, 2009",
+   "Option/Maybe types make absence explicit"
+  ],
+  "visual": "Hero: a signpost arrow in a void pointing at an empty hole, with a cable that dangles into nothing. Environment: stark dark stage with a single spotlight. Camera: slow push toward the hole, then a drop into it. Accent pink #f398aa. Signature: the arrow pointing at literally nothing.",
+  "target_words": 116
+ },
+ {
+  "id": "s012",
+  "date": "2027-01-12",
+  "format": "short",
+  "title": "Software Is Eating the World",
+  "slug": "Software-Is-Eating-The-World",
+  "category": "Future of Software",
+  "product": null,
+  "hook": "In 2011, an investor wrote that software was eating the world.",
+  "angle": "Marc Andreessen's Wall Street Journal essay argued software companies were taking over industries from retail to media. The viewer learns the idea, what it got right, and why every business now depends on code.",
+  "facts_needed": [
+   "Marc Andreessen, 'Why Software Is Eating the World', Wall Street Journal, August 2011",
+   "Examples in essay included bookselling, video rental and music"
+  ],
+  "visual": "Hero: an avenue of shopfront signs that flip one by one into glowing app windows, receding toward a skyline. Environment: a rain-slick night street with soft lavender #c0bbff neon reflections. Camera: a long forward dolly down the avenue with a gentle crane up at the end. Accent lavender #c0bbff. Signature: the last paper sign flipping into a window as the street lights up.",
+  "target_words": 82
+ },
+ {
+  "id": "s013",
+  "date": "2027-01-13",
+  "format": "short",
+  "title": "How a Hash Table Finds Things Instantly",
+  "slug": "How-A-Hash-Table-Finds-Things-Instantly",
+  "category": "Computer Science",
+  "product": null,
+  "hook": "A hash table finds one name among millions almost instantly.",
+  "angle": "A hash table runs the key through a hash function to get an array index, then jumps straight there. Collisions are handled by chaining or probing. The viewer learns why dictionaries are so fast on average.",
+  "facts_needed": [
+   "Hash function maps key to an index",
+   "Average O(1) lookup, worst case O(n) with many collisions",
+   "Collision handling: chaining or open addressing"
+  ],
+  "visual": "Hero: a towering wall of numbered drawers; a key goes through a grinder that stamps a drawer number, and the wall rack-focuses to the right drawer. Environment: dark archive with cool light. Camera: vertical crane up the wall then a snap to the target drawer. Accent cs blue #8fb7ef. Signature: two keys landing in the same drawer.",
+  "target_words": 89
+ },
+ {
+  "id": "s014",
+  "date": "2027-01-14",
+  "format": "short",
+  "title": "Why Centipawns Lie",
+  "slug": "Why-Centipawns-Lie",
+  "category": "FoundyChess",
+  "product": "FoundyChess",
+  "hook": "Losing a pawn can cost you nothing, or lose the whole game.",
+  "angle": "FoundyChess converts the engine's centipawn score into a 0-to-1 expected score with a sigmoid, so a pawn matters in an equal position and barely matters when you are a queen up. The viewer learns why raw evaluation numbers mislead and what the curve fixes.",
+  "facts_needed": [
+   "expected = 1 / (1 + exp(-0.0035 x centipawns)); one pawn = 0.59, three pawns = 0.74 (facts-B section 1 feature 4; docs/ANALYSIS.md section 2)",
+   "Engine is Stockfish 19 lite single-thread WebAssembly (facts-B section 1)",
+   "Do not quote Elo or say 'AI coach'"
+  ],
+  "visual": "Hero: a tilted glass chessboard with a tall eval bar beside it, and an S-curve sigmoid ribbon rising out of the board with a marker bead sliding along it. Environment: dark Forge-style room with ember rim light. Camera: low three-quarter dolly, then side-on to read the curve. Accent Forge orange #ff8c32. Signature: the bead flattening out at the curve's top shelf. DevFoundy frame accent: orange #fb633e (brand token), used for the title and caption highlights.",
+  "target_words": 107
+ },
+ {
+  "id": "s015",
+  "date": "2027-01-15",
+  "format": "short",
+  "title": "The Context Window",
+  "slug": "The-Context-Window",
+  "category": "Artificial Intelligence",
+  "product": null,
+  "hook": "A language model sees only a small window of text.",
+  "angle": "The context window is the maximum number of tokens a model can consider in one go, including your prompt and its reply. The viewer learns why long chats lose early details and how to manage context.",
+  "facts_needed": [
+   "Context window measured in tokens",
+   "Input and output share the limit",
+   "Text outside the window is not seen"
+  ],
+  "visual": "Hero: a sliding glass window moving across a long scroll of glowing text, with older tokens falling off the left edge. Environment: dark library hall with purple light. Camera: lateral dolly following the window. Accent ai purple #ae9de9. Signature: a fact falling out of the window.",
+  "target_words": 103
+ },
+ {
+  "id": "s016",
+  "date": "2027-01-16",
+  "format": "short",
+  "title": "The Only Thing That Matters",
+  "slug": "The-Only-Thing-That-Matters",
+  "category": "Building Products",
+  "product": null,
+  "hook": "A startup investor once claimed only one thing matters for a startup.",
+  "angle": "Marc Andreessen's 2007 essay argued that product-market fit, a product satisfying a strong market need, outweighs team and everything else. The viewer learns what fit looks like and why polishing before it is risky.",
+  "facts_needed": [
+   "Marc Andreessen essay 'The Only Thing That Matters', 2007",
+   "Product-market fit defined as being in a good market with a product that can satisfy it"
+  ],
+  "visual": "Hero: a field of iron-like particles that slowly align into curved field lines as a hidden magnet is brought near. Environment: dark void with gold edge-light. Camera: aerial hover then a slow dive into the aligning field. Accent amber #f2c36b. Signature: chaos snapping into one direction.",
+  "target_words": 110
+ },
+ {
+  "id": "s017",
+  "date": "2027-01-17",
+  "format": "short",
+  "title": "The Fencepost Error",
+  "slug": "The-Fencepost-Error",
+  "category": "Software Engineering",
+  "product": null,
+  "hook": "Ten fence posts make nine gaps, and that is how bugs begin.",
+  "angle": "Off-by-one errors come from miscounting boundaries: posts versus spaces, zero-based indexing, inclusive versus exclusive ranges. The viewer learns the fencepost problem and a habit to avoid it.",
+  "facts_needed": [
+   "Off-by-one errors are among the most common bugs",
+   "Zero-based indexing and half-open ranges",
+   "Fencepost problem: n posts, n minus 1 gaps"
+  ],
+  "visual": "Hero: a long fence of glowing posts and rails stretching into fog; a counting beam labels posts then rails. Environment: dusk field. Camera: lateral tracking shot. Accent amber #f2c36b. Signature: one extra post at the end of the fence.",
+  "target_words": 117
+ },
+ {
+  "id": "l02",
+  "date": "2027-01-17",
+  "format": "long",
+  "title": "The Computer Inside Your Browser Tab",
+  "slug": "The-Computer-Inside-Your-Browser-Tab",
+  "category": "Computer Science / Operating Systems",
+  "product": "FoundyOS",
+  "hook": "Everything you are about to see is a web page, and it behaves like an operating system.",
+  "angle": "How a browser app can run a desktop: windows as plain objects, z-order as a counter, snapping as geometry, a filesystem inside storage, a calculator without eval and a monitor that refuses to fake its numbers. FoundyOS is the working example, always clear that it is a browser app and not a real OS.",
+  "facts_needed": [
+   "FoundyOS is a browser app, not an operating system (facts-B section 2 intro)",
+   "Window object {x,y,width,height,z,minimized,maximized,snapped,restoreRect}; focus bumps nextZ; geometry clamped (facts-B angle 1; useOS.ts; architecture.md)",
+   "Snap zone 16 px; half width only when area at least 2x min width; restoreRect survives repeated snaps (facts-B feature 2, angle 2)",
+   "FoundyFS: parent-id nodes, isDescendant blocks moving a folder into itself, Trash is a state with auto-rename on restore (facts-B feature 5, angle 3)",
+   "Persistence validated per slice; state in localStorage key foundyos.state.v1 (facts-B angle 4; DO-NOT-CLAIM list)",
+   "Calculator tokenizer plus recursive-descent parser, no eval (facts-B feature 8)",
+   "System Monitor shows only real browser-reported metrics, 1.0 fake charts removed (facts-B feature 9, angle 6)",
+   "Hand-written service worker, network-first navigations, cache-first assets (facts-B feature 12)",
+   "Eight apps only; no accounts or backend; zero external requests (facts-B features 6, privacy.md)",
+   "History of windowing (Xerox PARC, Alto) only as well-established general background"
+  ],
+  "visual": "A glass desktop built as a physical space: translucent window slabs hover in depth along a long dolly. Palette: Glasswave violet #8b5cf6 into blue #4f7cf7 and cyan #22d3ee over night #0d0c11, with DevFoundy orange as the narrator accent. Set pieces: z-order as a stack of slabs reshuffling, a window snapping to half-screen with a ghost preview, a tree of folders as a branching lattice, a tokenizer chopping an expression. Continuous camera moving through the stack.",
+  "target_words": 950,
+  "sections": [
+   {
+    "title": "What counts as an operating system",
+    "summary": "Set the honest premise: this is a browser app that imitates a desktop; what real operating systems do versus what this one can."
+   },
+   {
+    "title": "A window is an object",
+    "summary": "Plain data for position, size, z and state; focus as a counter; clamping to the work area."
+   },
+   {
+    "title": "Snapping and shortcuts",
+    "summary": "16-pixel edge zone, previews, half-width rule, restoreRect and keyboard management."
+   },
+   {
+    "title": "A filesystem in storage",
+    "summary": "Nodes with parents, cycle protection with isDescendant, Trash as a state, backups and corrupt-data recovery."
+   },
+   {
+    "title": "Small apps, big ideas",
+    "summary": "Recursive-descent calculator without eval; a monitor that shows only what the browser reports; offline service worker."
+   },
+   {
+    "title": "What it is not, and what you can learn",
+    "summary": "Limits: no real files, processes or hardware; eight apps; conclusion on understanding systems by rebuilding them small."
+   }
+  ]
+ },
+ {
+  "id": "s018",
+  "date": "2027-01-18",
+  "format": "short",
+  "title": "One Hundred Cards, Seven Mistakes",
+  "slug": "One-Hundred-Cards-Seven-Mistakes",
+  "category": "Foundy Flashcards",
+  "product": "Foundy Flashcards",
+  "hook": "Paste a hundred flashcards with seven mistakes hidden inside.",
+  "angle": "The Flashcards importer validates every card independently, so 93 import and 7 are listed with line numbers. A state machine ensures an orphan answer cannot attach to the wrong question. The viewer learns graceful parsing: never silently drop input.",
+  "facts_needed": [
+   "Each card validated independently; the 93 of 100 import example with 7 listed with line numbers (facts-A section 5 feature 3)",
+   "Orphan ANSWER block rule in deterministic state machine; unparsed text reported (facts-A feature 4)",
+   "Max 10,000 cards; supports TXT, Markdown, DOCX, PDF, CSV, JSON (facts-A feature 3); no OCR for scanned PDFs"
+  ],
+  "visual": "Hero: a river of paper cards flowing down a glass chute through a sorting gate; 93 slot neatly into a deck tray while seven are lifted out by slim arms carrying line-number tags. Environment: warm paper-toned studio, blue #3339A9 accents. Camera: overhead then low-angle along the chute. Signature: seven red-tagged cards hovering with their line numbers.",
+  "target_words": 106
+ },
+ {
+  "id": "s019",
+  "date": "2027-01-19",
+  "format": "short",
+  "title": "Merge Sort: Divide, Then Zip",
+  "slug": "Merge-Sort-Divide-Then-Zip",
+  "category": "Computer Science",
+  "product": null,
+  "hook": "Sorting a million things is easy if you only ever sort two.",
+  "angle": "Merge sort splits a list in half until each piece has one item, then merges sorted halves back like a zipper. It was invented by John von Neumann in 1945 and runs in n log n time. The viewer learns divide and conquer.",
+  "facts_needed": [
+   "Merge sort, John von Neumann, 1945",
+   "Time complexity O(n log n)",
+   "Stable sort, needs extra memory"
+  ],
+  "visual": "Hero: two decks of glowing cards that zip together tooth by tooth into one sorted deck, nested recursively. Environment: clean teal-lit studio. Camera: macro on the zipper then pull-back to the full tree. Accent teal #7fd1b9. Signature: the final zip sweeping the whole array.",
+  "target_words": 90
+ },
+ {
+  "id": "s020",
+  "date": "2027-01-20",
+  "format": "short",
+  "title": "The Rubber Duck",
+  "slug": "The-Rubber-Duck",
+  "category": "Developer Productivity",
+  "product": null,
+  "hook": "Explain your bug to a rubber duck and you may fix it.",
+  "angle": "From The Pragmatic Programmer, rubber duck debugging works because explaining forces you to articulate assumptions. The viewer learns a free debugging technique.",
+  "facts_needed": [
+   "Rubber duck debugging described in The Pragmatic Programmer (1999)",
+   "Explaining aloud exposes assumptions"
+  ],
+  "visual": "Hero: a glossy 3D rubber duck on a desk; code lines appear as speech bubbles and one line glows when the problem is spoken. Environment: soft cozy desk with warm lamp. Camera: shallow depth of field, push-in on the duck. Accent amber #f2c36b. Signature: the faulty line lighting up mid-sentence.",
+  "target_words": 97
+ },
+ {
+  "id": "s021",
+  "date": "2027-01-21",
+  "format": "short",
+  "title": "Thirty-Seven Seconds",
+  "slug": "Thirty-Seven-Seconds",
+  "category": "Software Engineering",
+  "product": null,
+  "hook": "One number that did not fit destroyed a rocket in 37 seconds.",
+  "angle": "On 4 June 1996 Ariane 5 flight 501 failed when reused software converted a 64-bit floating point value to a 16-bit integer and overflowed. The viewer learns why reused code needs fresh assumptions.",
+  "facts_needed": [
+   "Ariane 5 flight 501, 4 June 1996",
+   "Overflow converting 64-bit float to 16-bit signed integer",
+   "Software reused from Ariane 4"
+  ],
+  "visual": "Hero: a 64-bit wide glowing pipe forced into a 16-bit socket, with spill and a rocket silhouette above. Environment: launch pad twilight. Camera: low tilt-up then a hard cut to the socket. Accent orange #fb633e. Signature: the pipe overflowing the socket.",
+  "target_words": 104
+ },
+ {
+  "id": "s022",
+  "date": "2027-01-22",
+  "format": "short",
+  "title": "One Letter Changes Everything",
+  "slug": "One-Letter-Changes-Everything",
+  "category": "Computer Science",
+  "product": null,
+  "hook": "Change a single letter and a hash changes completely.",
+  "angle": "A cryptographic hash such as SHA-256 maps any input to a 256-bit fingerprint, and a one-bit change flips roughly half the output bits, the avalanche effect. The viewer learns what hashes are for: checking integrity, not hiding data.",
+  "facts_needed": [
+   "SHA-256 produces a 256-bit digest",
+   "Avalanche effect: tiny input change alters about half the output bits",
+   "Hashes are one-way, not reversible encryption"
+  ],
+  "visual": "Hero: an 8-by-8 grid of spinning cubes whose bit-faces flip in a wave radiating from one changed cube. Environment: black void with faint reflection plane. Camera: orbital crane, then top-down to read the pattern. Accent ai purple #ae9de9. Signature: a ripple spreading across all cubes.",
+  "target_words": 111
+ },
+ {
+  "id": "s023",
+  "date": "2027-01-23",
+  "format": "short",
+  "title": "A Calculator Without eval",
+  "slug": "A-Calculator-Without-Eval",
+  "category": "FoundyOS",
+  "product": "FoundyOS",
+  "hook": "This calculator never calls eval, and it still gets the maths right.",
+  "angle": "The FoundyOS calculator tokenizes the input and uses a recursive-descent parser, where operator precedence is simply how deep the function calls nest. The viewer watches 2 + 3 x 4 become a tree and evaluate from the leaves up.",
+  "facts_needed": [
+   "Hand-written tokenizer and recursive-descent parser (parseExpression/parseTerm/parseUnary/parsePower), no eval (facts-B section 2 feature 8; src/lib/calculator.ts)",
+   "FoundyOS is a browser app, not a real operating system (facts-B section 2 intro)"
+  ],
+  "visual": "Hero: an expression ribbon entering a mechanical tokenizer that chops it into glass chips, then a tree of nested translucent boxes growing and evaluating from the leaves upward. Environment: glasswave dark void with violet gradients. Camera: tracking across the tokenizer then crane up to the finished tree. Accent violet #8b5cf6. Signature: the multiplication box resolving before the addition box. DevFoundy frame accent: orange #fb633e (brand token), used for the title and caption highlights.",
+  "target_words": 110
+ },
+ {
+  "id": "s024",
+  "date": "2027-01-24",
+  "format": "short",
+  "title": "The Temperature Dial",
+  "slug": "The-Temperature-Dial",
+  "category": "Artificial Intelligence",
+  "product": null,
+  "hook": "One number decides how adventurous a language model is.",
+  "angle": "Temperature rescales the model's next-token probabilities. Low values make the top choice dominate; high values flatten the distribution. The viewer learns why the same prompt can give different answers.",
+  "facts_needed": [
+   "Temperature scales logits before softmax",
+   "Low temperature = more deterministic",
+   "High temperature = more varied"
+  ],
+  "visual": "Hero: a thermostat-style dial next to a row of probability towers that sharpen or flatten as the dial turns. Environment: soft pink-lit studio. Camera: macro on the dial then wide to towers. Accent pink #f398aa. Signature: towers levelling out at the hot setting.",
+  "target_words": 84
+ },
+ {
+  "id": "s025",
+  "date": "2027-01-25",
+  "format": "short",
+  "title": "The Two Sigma Problem",
+  "slug": "The-Two-Sigma-Problem",
+  "category": "Tech Education",
+  "product": null,
+  "hook": "Tutored students beat their classmates by two standard deviations.",
+  "angle": "Benjamin Bloom reported that one-to-one tutoring with mastery learning produced striking gains and asked how to achieve this at scale. The viewer learns why personalised practice is a goal of edtech.",
+  "facts_needed": [
+   "Benjamin Bloom, 'The 2 Sigma Problem', 1984",
+   "Tutoring plus mastery learning"
+  ],
+  "visual": "Hero: two translucent bell curve mountains, one shifted far right with a figure standing atop. Environment: teal gradient. Camera: lateral glide. Accent teal #7fd1b9. Signature: the curve sliding two sigma to the right.",
+  "target_words": 91
+ },
+ {
+  "id": "s026",
+  "date": "2027-01-26",
+  "format": "short",
+  "title": "Computers Cannot Be Random",
+  "slug": "Computers-Cannot-Be-Random",
+  "category": "Computer Science",
+  "product": null,
+  "hook": "A computer cannot flip a coin on its own.",
+  "angle": "Programs use pseudorandom number generators, deterministic formulas that stretch a seed into a long sequence. The same seed gives the same numbers. The viewer learns why seeds matter for tests and games and why security needs better sources.",
+  "facts_needed": [
+   "PRNGs are deterministic from a seed",
+   "Same seed reproduces same sequence",
+   "Cryptographic uses require secure sources, not simple PRNGs"
+  ],
+  "visual": "Hero: a planetary gear train driving a lottery-style readout; resetting a seed dial replays the identical pattern. Environment: dim workshop with brass-gold light. Camera: macro on gear teeth then a pull-back to the readout. Accent amber #f2c36b. Signature: the pattern replaying exactly.",
+  "target_words": 98
+ },
+ {
+  "id": "s027",
+  "date": "2027-01-27",
+  "format": "short",
+  "title": "Some Arrows Are Illegal",
+  "slug": "Some-Arrows-Are-Illegal",
+  "category": "FoundyCanvas",
+  "product": "FoundyCanvas",
+  "hook": "Some arrows are illegal, and an app has to know which.",
+  "angle": "FoundyCanvas refuses a dependency if the task it needs already depends on you, because a loop would deadlock the plan. A short depth-first search with a seen-set finds the cycle before it is drawn. The viewer learns cycle detection on a graph.",
+  "facts_needed": [
+   "wouldCreateDependencyCycle: DFS checks whether the prerequisite already depends transitively on the dependent (facts-A section 4 feature 6; src/domain/dependencies.ts)",
+   "Waiting-on indicator is separate from manual Blocked status (facts-A feature 6)",
+   "Do not claim calendar/Gantt/AI/collaboration (facts-A section 4 DO-NOT-CLAIM)"
+  ],
+  "visual": "Hero: floating node orbs joined by glowing tethers in a dark void; a probe light walks the graph depth-first. When a closing tether is dragged back toward its origin it flashes red and snaps back. Environment: black field with faint dot grid. Camera: top-down drift, then a tilt to side-on at the rejection. Accent canvas orange #F97316. Signature: the snapped-back tether. DevFoundy frame accent: orange #fb633e (brand token), used for the title and caption highlights.",
+  "target_words": 109
+ },
+ {
+  "id": "l03",
+  "date": "2027-01-27",
+  "format": "long",
+  "title": "How a Neural Network Learns, by Hand",
+  "slug": "How-A-Neural-Network-Learns-By-Hand",
+  "category": "Artificial Intelligence",
+  "product": null,
+  "hook": "I am going to teach a tiny network one thing, and you will watch every number change.",
+  "angle": "A hands-on build of a very small neural network: weights, a loss, gradient descent and backpropagation computed by hand on a toy problem, then scaled up to the idea behind image models. The goal is intuition for what 'learning' means: nudging numbers to reduce error.",
+  "facts_needed": [
+   "Artificial neuron: weighted sum plus bias plus activation (standard)",
+   "Loss function measures error; gradient points uphill so we step downhill (standard)",
+   "Backpropagation popularised by Rumelhart, Hinton and Williams in 1986 (well established)",
+   "Chain rule underlies backprop (standard)",
+   "MNIST handwritten digits dataset by LeCun et al. (well established)",
+   "Overfitting and held-out test sets (standard)",
+   "Scale: modern models have billions of parameters (general; avoid precise claims)",
+   "This is a deeper treatment than the December short on neural networks: avoid repeating its framing"
+  ],
+  "visual": "A dark void becomes a glowing 3D network of nodes and weighted tubes whose thickness changes as it learns. Palette: AI purple #ae9de9 with lavender #c0bbff and DevFoundy orange for the loss. Set pieces: a landscape of loss with a ball rolling downhill, numbers flowing forward then error flowing back, a digit coming into focus. Camera rides the signal through layers.",
+  "target_words": 1050,
+  "sections": [
+   {
+    "title": "The task",
+    "summary": "Set one tiny goal, such as telling two clusters of points apart, and sketch a network of three neurons. State plainly that every number in it is a guess at the start."
+   },
+   {
+    "title": "One neuron",
+    "summary": "Show the weighted sum, bias and activation as a few lines of arithmetic, and how one neuron draws a single dividing line through the data."
+   },
+   {
+    "title": "Measuring wrong",
+    "summary": "Introduce a loss function as a score for how wrong the network is, and picture the loss as a landscape with hills and valleys over the weights."
+   },
+   {
+    "title": "Rolling downhill",
+    "summary": "Compute a gradient by hand for one weight, take a step against it, and repeat until the loss stops falling: gradient descent as a ball rolling into a valley."
+   },
+   {
+    "title": "Passing blame backwards",
+    "summary": "Backpropagation as the chain rule applied layer by layer: how the error at the output is split into a nudge for every earlier weight (Rumelhart, Hinton, Williams, 1986)."
+   },
+   {
+    "title": "From toy to the real thing",
+    "summary": "Scale the idea to handwritten digits (MNIST), show overfitting and why we hold out a test set, then conclude that learning is steady error reduction, not understanding."
+   }
+  ]
+ },
+ {
+  "id": "s028",
+  "date": "2027-01-28",
+  "format": "short",
+  "title": "Forty-Five Minutes of Old Code",
+  "slug": "Forty-Five-Minutes-Of-Old-Code",
+  "category": "Software Engineering",
+  "product": null,
+  "hook": "A trading firm lost hundreds of millions in under an hour.",
+  "angle": "Knight Capital deployed new code to seven of eight servers; the eighth ran old logic that reacted to a repurposed flag. The viewer learns why deployments need automation, verification and a kill switch.",
+  "facts_needed": [
+   "Knight Capital incident, 1 August 2012",
+   "Loss reported at about 440 million dollars (verify exact figure on render day)",
+   "One of eight servers ran old code"
+  ],
+  "visual": "Hero: a rack of eight glass servers with one glowing red as a ticker waterfall pours out. Environment: neon-lit data centre aisle. Camera: forward dolly down the aisle with a whip-pan to the red unit. Accent pink #f398aa. Signature: the single red server amid seven green.",
+  "target_words": 112
+ },
+ {
+  "id": "s029",
+  "date": "2027-01-29",
+  "format": "short",
+  "title": "The First Programmer",
+  "slug": "The-First-Programmer",
+  "category": "Tech History",
+  "product": null,
+  "hook": "A computer program was written before any such computer existed.",
+  "angle": "In 1843 Ada Lovelace published notes on Babbage's Analytical Engine that included an algorithm to compute Bernoulli numbers. She is often called the first programmer. The viewer learns why her notes still matter.",
+  "facts_needed": [
+   "Ada Lovelace notes 1843 on Charles Babbage's Analytical Engine",
+   "Algorithm for Bernoulli numbers",
+   "Analytical Engine was never completed"
+  ],
+  "visual": "Hero: a brass loom of punched cards feeding a gear engine, with a ribbon of cards spooling. Environment: warm Victorian workshop. Camera: macro on the cards then a pull-back to the engine. Accent orange-soft #ffb482. Signature: a card holes letting light through.",
+  "target_words": 119
+ },
+ {
+  "id": "s030",
+  "date": "2027-01-30",
+  "format": "short",
+  "title": "The Test Is the Prompt",
+  "slug": "The-Test-Is-The-Prompt",
+  "category": "AI-Assisted Development",
+  "product": null,
+  "hook": "The best prompt for an AI coder might be a failing test.",
+  "angle": "Instead of describing what you want in prose, write a failing test that states it exactly, then let the assistant make it pass. The test is a precise, executable specification, and it keeps passing or failing without anyone's opinion. The viewer leaves with a two-step habit: red test first, then ask.",
+  "facts_needed": [
+   "Test-driven development: write a failing test, make it pass, then refactor (Kent Beck, popularised late 1990s)",
+   "A passing test suite checks behaviour but cannot prove absence of bugs (standard)",
+   "AI assistants can generate code that passes weak tests: write tests that pin the edge cases"
+  ],
+  "visual": "Hero: a mould into which molten glowing code is poured and takes the mould's shape. Environment: dark foundry. Camera: crane down. Accent green #c7db7b. Signature: the casting cooling into shape.",
+  "target_words": 85
+ },
+ {
+  "id": "s031",
+  "date": "2027-01-31",
+  "format": "short",
+  "title": "Why Sorted Data Runs Faster",
+  "slug": "Why-Sorted-Data-Runs-Faster",
+  "category": "Computer Science",
+  "product": null,
+  "hook": "The same code runs faster on sorted data.",
+  "angle": "Modern CPUs predict which way a branch will go. Sorted data makes predictions nearly perfect, while random data causes costly mispredictions. The viewer learns the famous sorted-array question and what pipelines do.",
+  "facts_needed": [
+   "CPU branch prediction and pipelines",
+   "Mispredictions flush the pipeline",
+   "Famous Stack Overflow question about sorted arrays being faster"
+  ],
+  "visual": "Hero: a railway junction with a switch; trains of sorted cars flow smoothly while random cars cause the switch to flip and derail the timing. Environment: night rail yard with orange signal lights. Camera: aerial then trackside whip. Accent orange #fb633e. Signature: the switch guessing right ten times, wrong twice.",
+  "target_words": 92
+ },
+ {
+  "id": "s032",
+  "date": "2027-02-01",
+  "format": "short",
+  "title": "A Repeating Task Must Not Clone Itself",
+  "slug": "A-Repeating-Task-Must-Not-Clone-Itself",
+  "category": "FoundyTask",
+  "product": "FoundyTask",
+  "hook": "Finishing a repeating task must never create two.",
+  "angle": "In FoundyTask, completing a recurring task creates exactly one next occurrence, linked by a series id, and re-opening or re-completing never duplicates it. The viewer learns idempotency: doing the same thing twice must give the same result.",
+  "facts_needed": [
+   "Completing creates exactly one next occurrence (nextOccurrenceId, shared seriesId); reopen/re-complete never duplicates (facts-C section 1 feature 2; src/lib/tasks.ts, date.ts)",
+   "Natural-language quick add is deterministic, no AI (feature 1)",
+   "Not publicly live; say open source on GitHub (facts-C section 1 Live URL status)"
+  ],
+  "visual": "Hero: a spiral calendar helix of day beads; a task bead rides it and, when completed, spawns one glowing bead on the next date while a duplicate ghost dissolves. Environment: warm-black #0E0D0C void with a ring of dates. Camera: corkscrew move along the helix. Accent orange #FF7A00. Signature: the ghost bead dissolving on the re-complete. DevFoundy frame accent: orange #fb633e (brand token), used for the title and caption highlights.",
+  "target_words": 113
+ },
+ {
+  "id": "s033",
+  "date": "2027-02-02",
+  "format": "short",
+  "title": "Words as Coordinates",
+  "slug": "Words-As-Coordinates",
+  "category": "Artificial Intelligence",
+  "product": null,
+  "hook": "You can do arithmetic with the meaning of words.",
+  "angle": "Embeddings place words and sentences as points in a high-dimensional space where similar meanings sit close. The famous king minus man plus woman example lands near queen. The viewer learns how search and retrieval find meaning.",
+  "facts_needed": [
+   "word2vec, Mikolov et al., 2013",
+   "King - man + woman is approximately queen",
+   "Embeddings power semantic search"
+  ],
+  "visual": "Hero: a 3D star map of words as glowing points, with an arrow vector sliding from king to queen. Environment: deep night sky. Camera: slow fly-through. Accent lavender #c0bbff. Signature: the arrow translating to land on queen.",
+  "target_words": 106
+ },
+ {
+  "id": "s034",
+  "date": "2027-02-03",
+  "format": "short",
+  "title": "The Cost of an Interruption",
+  "slug": "The-Cost-Of-An-Interruption",
+  "category": "Developer Productivity",
+  "product": null,
+  "hook": "A single interruption can cost more than the interruption itself.",
+  "angle": "Research by Gloria Mark and colleagues found people take a long time to return to a task after being interrupted, often cited as over twenty minutes. The viewer learns to protect focus.",
+  "facts_needed": [
+   "Gloria Mark, UC Irvine research on interrupted work (verify figure)",
+   "Context switching has cost"
+  ],
+  "visual": "Hero: an orbit of glowing orbs held by one hand-like field; one orb drops and a long arc of re-warm-up lights up. Environment: calm peach studio. Camera: slow orbit. Accent orange-soft #ffb482. Signature: the long re-warm-up arc after one drop.",
+  "target_words": 113
+ },
+ {
+  "id": "s035",
+  "date": "2027-02-04",
+  "format": "short",
+  "title": "Eleven Lines That Broke the Internet",
+  "slug": "Eleven-Lines-That-Broke-The-Internet",
+  "category": "Software Engineering",
+  "product": null,
+  "hook": "Eleven lines of code once broke builds across the internet.",
+  "angle": "In 2016 the tiny npm package left-pad was unpublished, and projects depending on it, directly or indirectly, failed. The viewer learns about dependency chains and supply-chain risk.",
+  "facts_needed": [
+   "left-pad incident, March 2016",
+   "Package was about 11 lines",
+   "npm policy changed afterwards (verify)"
+  ],
+  "visual": "Hero: a tall Jenga-like tower of package blocks where one tiny block is pulled and the tower folds. Environment: dim playroom with soft shadows. Camera: low-angle push, then slow-motion collapse. Accent orange-soft #ffb482. Signature: the tiny block sliding out first.",
+  "target_words": 120
+ },
+ {
+  "id": "l04",
+  "date": "2027-02-04",
+  "format": "long",
+  "title": "From Idea to Launch: How Software Gets Built",
+  "slug": "From-Idea-To-Launch-How-Software-Gets-Built",
+  "category": "Building Products",
+  "product": null,
+  "hook": "Plenty of good software ideas never ship, and the reasons are rarely technical.",
+  "angle": "The story of one invented example product moving from problem to launch: finding a real problem, talking to people, prototyping, building the smallest useful thing, surviving the last ten percent and learning after launch. Real, well-documented ideas are woven in: product-market fit, the Mom Test, minimum viable products, the ninety-ninety rule and technical debt.",
+  "facts_needed": [
+   "Product-market fit: Andreessen 2007 essay",
+   "The Mom Test, Rob Fitzpatrick, 2013",
+   "Dropbox demo video 2007 (waitlist figures: verify)",
+   "Ninety-ninety rule, Tom Cargill, Bell Labs",
+   "Technical debt metaphor, Ward Cunningham, 1992",
+   "Brooks's law, Mythical Man-Month 1975",
+   "Hofstadter's Law, 1979",
+   "Version control and testing as standard practice",
+   "Use an invented example product, labelled as an example, never a real company's internal facts"
+  ],
+  "visual": "A model-city of a product grows from a single lot to a finished block as the story advances. Palette: DevFoundy orange #fb633e as the construction light on night #0d0c11, with cream paper blueprints. Set pieces: blueprint sketches becoming scaffolding, a hallway of interview doors, a progress bar that climbs a cliff, a launch-day crowd of lights. Camera is a long aerial dolly across the growing city.",
+  "target_words": 1000,
+  "sections": [
+   {
+    "title": "The empty lot",
+    "summary": "Open on an invented example product and why most ideas die early: no real problem, no real user. Teach how to find a problem worth solving."
+   },
+   {
+    "title": "Talking to people",
+    "summary": "Run through the Mom Test: ask about people's lives and past behaviour, not about your idea, and treat compliments as noise."
+   },
+   {
+    "title": "The smallest useful thing",
+    "summary": "Prototype and minimum viable product, including the Dropbox demo-video story as an example of testing demand before building everything."
+   },
+   {
+    "title": "Building without breaking",
+    "summary": "Version control, automated tests and technical debt (Cunningham, 1992) as a deliberate loan with interest, shown on the example's codebase growing."
+   },
+   {
+    "title": "The last ten percent",
+    "summary": "Why estimates slip: the ninety-ninety rule, Hofstadter's Law and Brooks's Law, and what teams do about it."
+   },
+   {
+    "title": "Launch is a beginning",
+    "summary": "Product-market fit (Andreessen, 2007), learning loops after launch, and a conclusion that shipping is where learning starts."
+   }
+  ]
+ },
+ {
+  "id": "s036",
+  "date": "2027-02-05",
+  "format": "short",
+  "title": "Python Inside a Browser Tab",
+  "slug": "Python-Inside-A-Browser-Tab",
+  "category": "DevFoundy Academy",
+  "product": "DevFoundy Academy",
+  "hook": "That Python ran in a browser tab, with nothing running on a server.",
+  "angle": "The Academy runs Python with Pyodide, which is CPython compiled to WebAssembly. It downloads once, runs in a Web Worker, and has input() disabled so a lesson can never freeze waiting. The arc: how a language written for desktops fits into a web page.",
+  "facts_needed": [
+   "Pyodide 0.27.7 = CPython compiled to WebAssembly, in a Worker, input() disabled (facts-A section 2 feature 4)",
+   "Roughly 10 MB downloaded once (facts-A story angle 2; verify on render day)",
+   "Do not claim any other languages beyond JS, Python, SQL, HTML/CSS/JS runners (facts-A section 2 features 3-6)"
+  ],
+  "visual": "Hero: a glowing cartridge-shaped WebAssembly module sliding into a browser-window slab like a game console. Python code lines stream in, output text prints out of an exit slot. Environment: floating windows over a dark grid floor, indigo rim light. Camera: dolly along the slab then macro on the dock. Accent cs blue #8fb7ef. Signature: the cartridge click and a printed result.",
+  "target_words": 112
+ },
+ {
+  "id": "s037",
+  "date": "2027-02-06",
+  "format": "short",
+  "title": "Seven Ideals of Local-First Software",
+  "slug": "Seven-Ideals-Of-Local-First-Software",
+  "category": "Future of Software",
+  "product": null,
+  "hook": "Software can work without the cloud.",
+  "angle": "The 2019 Ink and Switch essay outlined seven ideals: fast, multi-device, offline, collaboration, longevity, privacy and user control. The viewer learns the philosophy.",
+  "facts_needed": [
+   "Ink & Switch, 'Local-first software', 2019 (Kleppmann et al.)",
+   "Seven ideals"
+  ],
+  "visual": "Hero: a seven-sided gem on a laptop pedestal with a dotted cloud above. Environment: teal void. Camera: orbit. Accent teal #7fd1b9. Signature: the gem staying lit after the tether is cut.",
+  "target_words": 93
+ },
+ {
+  "id": "s038",
+  "date": "2027-02-07",
+  "format": "short",
+  "title": "How Gates Learn to Add",
+  "slug": "How-Gates-Learn-To-Add",
+  "category": "Computer Science",
+  "product": null,
+  "hook": "A computer adds numbers with two tiny switches.",
+  "angle": "A half adder uses XOR for the sum bit and AND for the carry bit. Chain them and you get full addition. The viewer learns that arithmetic is logic.",
+  "facts_needed": [
+   "Half adder: sum = A XOR B, carry = A AND B",
+   "Full adders chain into multi-bit addition",
+   "Gates are built from transistors"
+  ],
+  "visual": "Hero: glass AND and XOR gates with glowing signal pulses; two bits enter and a sum and carry exit. Environment: circuit-board canyon in green light. Camera: first-person flight along the traces then a hold on the gates. Accent green #c7db7b. Signature: 1 plus 1 lighting the carry.",
+  "target_words": 100
+ },
+ {
+  "id": "s039",
+  "date": "2027-02-08",
+  "format": "short",
+  "title": "The Bug That Read Your Memory",
+  "slug": "The-Bug-That-Read-Your-Memory",
+  "category": "Software Engineering",
+  "product": null,
+  "hook": "A missing length check let strangers read secrets from servers.",
+  "angle": "Heartbleed in 2014 was an OpenSSL bug where a heartbeat request could claim a longer payload than it sent and the server returned adjacent memory. The viewer learns bounds checking.",
+  "facts_needed": [
+   "Heartbleed disclosed April 2014",
+   "OpenSSL heartbeat extension missing bounds check",
+   "Up to 64 KB of memory could leak per request"
+  ],
+  "visual": "Hero: a library shelf of memory pages; a small request asks for more and sheets from neighbouring shelves float out. Environment: dark archive with blue lamp. Camera: slow dolly down the shelf. Accent pink #f398aa. Signature: pages drifting away one by one.",
+  "target_words": 107
+ },
+ {
+  "id": "s040",
+  "date": "2027-02-09",
+  "format": "short",
+  "title": "The Internet Has No Single Route",
+  "slug": "The-Internet-Has-No-Single-Route",
+  "category": "Computer Science",
+  "product": null,
+  "hook": "The internet was designed so no single path matters.",
+  "angle": "Packet switching splits data into packets that can take different routes and are reassembled at the destination. Paul Baran and Donald Davies developed the idea in the 1960s, and ARPANET first connected computers in 1969. The viewer learns why a failed router does not end the conversation.",
+  "facts_needed": [
+   "Paul Baran and Donald Davies developed packet switching in the 1960s",
+   "ARPANET first message sent in 1969",
+   "Packets reassembled at destination, routes can change"
+  ],
+  "visual": "Hero: glowing packets orbiting and streaming across a globe of concentric rings; when one node dies, packets reroute along a new arc. Environment: starlit void. Camera: orbit the globe then dive into a node. Accent lavender #c0bbff. Signature: the instant reroute around a dark node.",
+  "target_words": 114
+ },
+ {
+  "id": "s041",
+  "date": "2027-02-10",
+  "format": "short",
+  "title": "Catching the 6,500 Baht Lunch",
+  "slug": "Catching-The-6-500-Baht-Lunch",
+  "category": "FoundyFlow",
+  "product": "FoundyFlow",
+  "hook": "A sixty-five baht lunch, typed as six thousand five hundred.",
+  "angle": "FoundyFlow's audit flags an expense far above its category's history, using the median and the median absolute deviation. The viewer learns why the median resists outliers and how a two-line rule catches a misplaced decimal.",
+  "facts_needed": [
+   "Large-transaction detector flags above max(4 x median, median + 8 x MAD) with at least 10 category expenses (facts-C section 3 feature 6; docs/AUDIT_ENGINE.md)",
+   "Example in doc: 6,500 baht lunch instead of 65.00 (AUDIT_ENGINE.md)",
+   "Never connects to banks or gives financial advice (facts-C section 3 DO-NOT-CLAIM)",
+   "FoundyFlow formerly FoundyLedger"
+  ],
+  "visual": "Hero: a swarm of similar-height coin pillars in a field with one pillar rocketing up through a translucent threshold plane. Environment: dark ledger-paper floor lines, coral #fb633e on indigo. Camera: low push through the swarm then crane up the tall pillar. Signature: the threshold plane slicing across just below the outlier.",
+  "target_words": 116
+ },
+ {
+  "id": "s042",
+  "date": "2027-02-11",
+  "format": "short",
+  "title": "Attention Is All You Need",
+  "slug": "Attention-Is-All-You-Need",
+  "category": "Artificial Intelligence",
+  "product": null,
+  "hook": "A 2017 paper replaced a whole generation of language models.",
+  "angle": "The transformer from Google researchers uses attention so every token can weigh every other token. The viewer learns the intuition: look at everything, weigh what matters.",
+  "facts_needed": [
+   "Vaswani et al., 'Attention Is All You Need', 2017",
+   "Transformer architecture",
+   "Self-attention weights relationships between tokens"
+  ],
+  "visual": "Hero: a sentence floating in a row with luminous arcs bridging words, thicker for stronger attention. Environment: dark purple void. Camera: lateral glide beneath the arcs. Accent ai purple #ae9de9. Signature: a pronoun lighting an arc to the noun it refers to.",
+  "target_words": 87
+ },
+ {
+  "id": "s043",
+  "date": "2027-02-12",
+  "format": "short",
+  "title": "The Million Dollar Question",
+  "slug": "The-Million-Dollar-Question",
+  "category": "Computer Science",
+  "product": null,
+  "hook": "Easy to check, maybe impossible to solve: a million dollar question.",
+  "angle": "P versus NP asks whether every problem whose answer can be checked quickly can also be solved quickly. Sudoku is the everyday example. The Clay Mathematics Institute listed it as a Millennium Prize problem in 2000. The viewer learns the question without any hype.",
+  "facts_needed": [
+   "P vs NP is one of the Clay Millennium Prize Problems (2000)",
+   "Prize is one million dollars",
+   "Verifying a Sudoku is fast; no known fast general solver"
+  ],
+  "visual": "Hero: a 9-by-9 glass Sudoku grid; a slow search crawls through possibilities while a checker stamps a finished grid instantly. Environment: pale teal studio. Camera: macro then a wide reveal. Accent teal #7fd1b9. Signature: the instant check stamp beside the endless search.",
+  "target_words": 94
+ },
+ {
+  "id": "s044",
+  "date": "2027-02-13",
+  "format": "short",
+  "title": "Technical Debt",
+  "slug": "Technical-Debt",
+  "category": "Software Engineering",
+  "product": null,
+  "hook": "Shipping messy code is like taking out a loan.",
+  "angle": "Ward Cunningham coined technical debt in 1992 to describe shortcuts that speed delivery now but cost interest later. The viewer learns when borrowing makes sense and how to repay it.",
+  "facts_needed": [
+   "Ward Cunningham, 1992 metaphor",
+   "Interest = extra effort later",
+   "Debt can be intentional or accidental"
+  ],
+  "visual": "Hero: a brass balance scale where a small block taken now sits against a larger block that grows on the other pan with every tick. Environment: a dim banking hall with a gold-lit floor. Camera: a slow push toward the pans with a snap rack-focus to the growing block. Accent amber #f2c36b. Signature: the scale tipping hard as the second pan outgrows the first.",
+  "target_words": 101
+ },
+ {
+  "id": "s045",
+  "date": "2027-02-14",
+  "format": "short",
+  "title": "Why There Is No Script Button",
+  "slug": "Why-There-Is-No-Script-Button",
+  "category": "FoundyDesk",
+  "product": "FoundyDesk",
+  "hook": "This dashboard has no run-my-code button, and that is deliberate.",
+  "angle": "FoundyDesk buttons can perform only six typed actions, so an imported or tampered backup can never add new behaviour. The whole dashboard is one JSON document, re-validated on load. The viewer learns security by shrinking what data is allowed to mean.",
+  "facts_needed": [
+   "Six typed actions only, no script field (facts-B section 3 feature 4; src/lib/actions.ts)",
+   "URL policy accepts only http/https, rejects javascript:/data: (feature 4; src/lib/url.ts)",
+   "Whole dashboard = one WorkspaceDoc JSON; imports re-validated (story angle 1-2)",
+   "FoundyDesk is not hosted live; say open source, runs in a browser (facts-B section 3 Live URL)"
+  ],
+  "visual": "Hero: a 12-column glowing grid floor where tiles snap into place; a vault door with six keyholes stands at one end, and a forged tile bounces off it. Environment: graphite room with soft orange rim light. Camera: low-angle glide across the grid, then front-on at the door. Accent #ff7a00. Signature: the forged tile sparking and dropping away. DevFoundy frame accent: orange #fb633e (brand token), used for the title and caption highlights.",
+  "target_words": 115
+ },
+ {
+  "id": "l05",
+  "date": "2027-02-14",
+  "format": "long",
+  "title": "Programming With AI, Honestly",
+  "slug": "Programming-With-AI-Honestly",
+  "category": "AI-Assisted Development",
+  "product": null,
+  "hook": "AI can write code in seconds, and still cost you a week.",
+  "angle": "A balanced tour of what AI coding assistants do well, where they fail, and a workflow that holds up: specify with tests, work in small diffs, give context, review everything and keep ownership. It avoids hype and avoids dismissal.",
+  "facts_needed": [
+   "LLMs predict likely next tokens, producing plausible output (standard)",
+   "'Vibe coding' coined by Andrej Karpathy, February 2025",
+   "Context windows are limited (standard)",
+   "Model Context Protocol introduced by Anthropic, November 2024",
+   "Agent loop: reason, act, observe (standard)",
+   "Tests as executable specification (standard)",
+   "Brooks, 'No Silver Bullet', 1986, essential versus accidental complexity (well established)",
+   "No performance statistics unless re-verified"
+  ],
+  "visual": "A workshop where an assistant arm and a human builder work on one glowing structure, with a test bench in the foreground. Palette: AI purple #ae9de9, green #c7db7b for passing tests, orange #fb633e for failures on night #0d0c11. Set pieces: a loop ring of think-act-observe, a diff slab with a scanning loupe, a tower built in small checkpointed blocks. Camera tracks between human and assistant.",
+  "target_words": 1050,
+  "sections": [
+   {
+    "title": "What the machine is really doing",
+    "summary": "Explain tokens and next-token prediction in plain language, and why fluent output is not the same as correct output."
+   },
+   {
+    "title": "Where it shines",
+    "summary": "Boilerplate, tests for existing code, explanations of unfamiliar code, translation between languages and rapid prototypes, shown in short worked examples."
+   },
+   {
+    "title": "Where it fails",
+    "summary": "Invented APIs, subtle off-by-one bugs, lost context and confident wrongness; a case study of one plausible bug caught by a test."
+   },
+   {
+    "title": "A workflow that holds up",
+    "summary": "Write the failing test, give context, ask for a small diff, run it, read it and commit; contrast with vibe coding (Karpathy, February 2025)."
+   },
+   {
+    "title": "Agents and tools",
+    "summary": "The think-act-observe loop, the Model Context Protocol (Anthropic, November 2024) as a standard plug, and why permissions and stop conditions matter."
+   },
+   {
+    "title": "Skills that grow more valuable",
+    "summary": "Specifying problems, reading code, testing and judgement; Brooks's essential versus accidental complexity as the frame; conclusion on ownership."
+   }
+  ]
+ },
+ {
+  "id": "s046",
+  "date": "2027-02-15",
+  "format": "short",
+  "title": "Moore's Law",
+  "slug": "Moores-Law",
+  "category": "Tech History",
+  "product": null,
+  "hook": "Chip makers doubled transistor counts on a schedule for decades.",
+  "angle": "Gordon Moore's 1965 observation said components per integrated circuit doubled yearly, revised to every two years in 1975. The viewer learns what the law was, and why it is slowing.",
+  "facts_needed": [
+   "Gordon Moore, 1965; revised 1975",
+   "Doubling roughly every two years",
+   "Slowing as transistors reach atomic scales"
+  ],
+  "visual": "Hero: a runway of chips receding into the distance, each one denser with glowing transistor dots than the last. Environment: a silicon-blue void with a long reflective floor. Camera: a fast fly-along above the runway, ending on a hand-sized chip. Accent cs blue #8fb7ef. Signature: dot density doubling at each marker.",
+  "target_words": 115
+ },
+ {
+  "id": "s047",
+  "date": "2027-02-16",
+  "format": "short",
+  "title": "Plausible Is Not Correct",
+  "slug": "Plausible-Is-Not-Correct",
+  "category": "AI-Assisted Development",
+  "product": null,
+  "hook": "AI-written code can look right and still be wrong.",
+  "angle": "A language model generates the most likely next piece of text, so its code looks right whether or not it is right. The story follows one small bug that survives a glance but fails a test: a loop that skips the last item. The viewer learns a three-step review: read the diff, run the tests, try one edge case.",
+  "facts_needed": [
+   "LLMs generate probable continuations, not verified programs (standard)",
+   "Code review and automated tests are the standard checks (standard)",
+   "Boundary and empty-input cases are classic bug sources (standard)"
+  ],
+  "visual": "Hero: a red and green split slab of code with a scanning loupe. Environment: dark desk with magenta light. Camera: slow push through the loupe. Accent pink #f398aa. Signature: a subtle off-by-one lit by the loupe.",
+  "target_words": 81
+ },
+ {
+  "id": "s048",
+  "date": "2027-02-17",
+  "format": "short",
+  "title": "Read the Error Message",
+  "slug": "Read-The-Error-Message",
+  "category": "Developer Productivity",
+  "product": null,
+  "hook": "The most useful documentation is the error message you scrolled past.",
+  "angle": "Error messages and stack traces tell you what failed and where. The viewer learns to read from the top, find your code and search the exact text.",
+  "facts_needed": [
+   "Stack traces list calls",
+   "Read the top line",
+   "Search the exact message"
+  ],
+  "visual": "Hero: a stack trace unfolding as a vertical waterfall of glowing lines, with the relevant line highlighted. Environment: dark void with pink glow. Camera: vertical tilt. Accent pink #f398aa. Signature: the user's own file line lighting.",
+  "target_words": 88
+ },
+ {
+  "id": "s049",
+  "date": "2027-02-18",
+  "format": "short",
+  "title": "The Video That Was the Product",
+  "slug": "The-Video-That-Was-The-Product",
+  "category": "Building Products",
+  "product": null,
+  "hook": "Dropbox tested its idea with a video before it had a product.",
+  "angle": "Drew Houston posted a demo video in 2007 that drew a large waitlist. The viewer learns the minimum viable product idea: test demand before building everything.",
+  "facts_needed": [
+   "Drew Houston demo video, 2007",
+   "Waitlist growth reported from 5,000 to 75,000 (verify)",
+   "MVP concept"
+  ],
+  "visual": "Hero: a movie-set facade of an app with scaffolding behind. Environment: dim backlot. Camera: rack from facade to back. Accent lavender #c0bbff. Signature: the facade opening to reveal scaffolding.",
+  "target_words": 95
+ },
+ {
+  "id": "s050",
+  "date": "2027-02-19",
+  "format": "short",
+  "title": "Why Web Audio Looks Ahead",
+  "slug": "Why-Web-Audio-Looks-Ahead",
+  "category": "StageWrite Studio",
+  "product": "StageWrite Studio",
+  "hook": "A web page cannot keep a steady beat on its own.",
+  "angle": "JavaScript timers wobble, so StageWrite runs a 25 ms timer that schedules notes slightly ahead on the Web Audio clock, which is precise. The viewer learns the lookahead scheduler pattern that keeps music tight even when the main thread hiccups.",
+  "facts_needed": [
+   "setInterval(tick, 25) schedules audio ahead of the Web Audio clock (facts-A section 3 story angle 4; engine.ts:381)",
+   "Hand-written audio engine with sampled band (facts-A section 3 feature 6)",
+   "Swing and humanise as maths: off-beats delayed by swing x sixteenth x 0.66; +/-7 ms timing jitter (facts-A story angle 5)"
+  ],
+  "visual": "Hero: a rail conveyor of glowing note blocks sliding toward a playhead, with a shaky pendulum clock above and a rigid ruler below that the blocks pre-seat into. Environment: dark recording-studio box with orange practical lights. Camera: side tracking shot along the rail, then a macro on the ruler ticks. Accent #f08a3c. Signature: the pendulum jitters but every block still lands exactly on its tick. DevFoundy frame accent: orange #fb633e (brand token), used for the title and caption highlights.",
+  "target_words": 119
+ },
+ {
+  "id": "s051",
+  "date": "2027-02-20",
+  "format": "short",
+  "title": "Overfitting",
+  "slug": "Overfitting",
+  "category": "Artificial Intelligence",
+  "product": null,
+  "hook": "A model that memorises its homework fails the exam.",
+  "angle": "Overfitting occurs when a model fits training noise instead of the pattern, so it does badly on new data. The viewer learns why we hold out a test set.",
+  "facts_needed": [
+   "Overfitting: low training error, high test error",
+   "Train/validation/test split",
+   "Regularisation reduces overfitting"
+  ],
+  "visual": "Hero: scattered dots with a wild wiggly ribbon threading every point, versus a smooth curve that follows the trend. Environment: pink-lit stage. Camera: top-down then tilt. Accent pink #f398aa. Signature: a new point missing the wiggly ribbon.",
+  "target_words": 109
+ },
+ {
+  "id": "s052",
+  "date": "2027-02-21",
+  "format": "short",
+  "title": "The Stack Beneath Your Code",
+  "slug": "The-Stack-Beneath-Your-Code",
+  "category": "Computer Science",
+  "product": null,
+  "hook": "Your code is standing on seven or eight floors you never see.",
+  "angle": "Software sits on layers: application, language runtime, operating system, machine code, logic gates, transistors. Each hides the one below. The viewer learns abstraction.",
+  "facts_needed": [
+   "Layers of abstraction from app to hardware",
+   "Each layer exposes a simpler interface",
+   "Leaky abstractions exist"
+  ],
+  "visual": "Hero: a stack of translucent glass layers, each carrying a different glowing diagram, that the camera descends through. Environment: vertical shaft in dark blue. Camera: continuous descent. Accent cs blue #8fb7ef. Signature: the last layer revealing a single transistor.",
+  "target_words": 116
+ },
+ {
+  "id": "s053",
+  "date": "2027-02-22",
+  "format": "short",
+  "title": "Premature Optimization",
+  "slug": "Premature-Optimization",
+  "category": "Software Engineering",
+  "product": null,
+  "hook": "Donald Knuth said premature optimization is the root of all evil.",
+  "angle": "In 1974 Knuth warned against micro-optimising before you know where time goes, while saying the critical three percent matters. The viewer learns to measure first, then optimise the bottleneck.",
+  "facts_needed": [
+   "Donald Knuth, 1974 'Structured Programming with go to Statements'",
+   "Quote about roughly 97 percent of the time",
+   "Profile before optimising"
+  ],
+  "visual": "Hero: a polished gleaming gear while a narrow hourglass neck elsewhere is the real bottleneck. Environment: dark workshop with spotlight. Camera: macro on the gear then a pan to the hourglass. Accent orange #fb633e. Signature: sand piling at the narrow neck.",
+  "target_words": 82
+ },
+ {
+  "id": "s054",
+  "date": "2027-02-23",
+  "format": "short",
+  "title": "Preview and Export Share One Brain",
+  "slug": "Preview-And-Export-Share-One-Brain",
+  "category": "FoundyCuts",
+  "product": "FoundyCuts",
+  "hook": "Most editors can preview one thing and export another.",
+  "angle": "FoundyCuts uses the same transform, fade and gain evaluators for both the on-screen preview and the exported WebM, so what you see is what you render. The viewer learns the single-source-of-truth rule, and the honest limits of a v0.3 public beta.",
+  "facts_needed": [
+   "Same transformAt/fadeAt/gainAt evaluators for preview and export (facts-C section 2 feature 4; HANDOFF rule; src/model.ts)",
+   "Export = canvas captureStream + Web Audio destination + MediaRecorder, real-time, WebM dependable (feature 8-9)",
+   "Beta limits: Chromium tested, real-time export, not frame-accurate; not publicly live (facts-C section 2 DO-NOT-CLAIM and Live URL)"
+  ],
+  "visual": "Hero: a film-strip ribbon that splits into two lanes, preview and export, which feed through a single glowing prism evaluator; keyframe diamonds ride the strip. Environment: cool editor greys #121317. Camera: lateral track then a push into the prism. Accent peach #ff914f. Signature: both lanes emerging with identical frames. DevFoundy frame accent: orange #fb633e (brand token), used for the title and caption highlights.",
+  "target_words": 118
+ },
+ {
+  "id": "s055",
+  "date": "2027-02-24",
+  "format": "short",
+  "title": "What a Compiler Actually Sees",
+  "slug": "What-A-Compiler-Actually-Sees",
+  "category": "Computer Science",
+  "product": null,
+  "hook": "A compiler does not read your code, it reads a tree.",
+  "angle": "Source text is split into tokens, then parsed into an abstract syntax tree, which later stages optimise and turn into machine code. The viewer learns why syntax errors and precedence behave as they do.",
+  "facts_needed": [
+   "Lexing then parsing into an abstract syntax tree",
+   "Later phases optimise and generate code",
+   "Operator precedence is encoded in tree shape"
+  ],
+  "visual": "Hero: a line of code that grows into a branching glass tree like a plant. Environment: misty green greenhouse with soft light. Camera: crane from the line up into the canopy. Accent green #c7db7b. Signature: leaves lighting as values are evaluated.",
+  "target_words": 96
+ },
+ {
+  "id": "l06",
+  "date": "2027-02-24",
+  "format": "long",
+  "title": "Your Data, Your Device: The Local-First Idea",
+  "slug": "Your-Data-Your-Device-The-Local-First-Idea",
+  "category": "Future of Software",
+  "product": "DevFoundy ecosystem",
+  "hook": "What if your apps kept working when the company behind them disappeared?",
+  "angle": "The local-first idea in the Ink and Switch essay (seven ideals), how browsers can store serious data, how sync and conflicts can work without a central authority, and the real trade-offs. DevFoundy's apps are the worked examples, described only as the repos show, including their honest limits.",
+  "facts_needed": [
+   "Ink & Switch essay 2019 and its seven ideals",
+   "IndexedDB as browser database (standard)",
+   "Service workers for offline (standard)",
+   "CRDT concept, Shapiro et al. 2011",
+   "FoundyCanvas: IndexedDB via Dexie, no server or analytics (facts-A section 4)",
+   "Foundy Flashcards: Firebase SDK not downloaded when signed out; newer edit wins and losing local edits go to a conflicts table (facts-A section 5 angles 5-6)",
+   "FoundyTask: one atomic IndexedDB transaction across four stores; bring-your-own Firebase sync is manual, last-write-wins with tombstones (facts-C section 1)",
+   "FoundyDesk: dashboard is one JSON document, backup export (facts-B section 3)",
+   "FoundyCuts: autosave of workspace and media in IndexedDB, best effort (facts-C section 2)",
+   "FoundyOS: localStorage state; no accounts (facts-B section 2)",
+   "Never claim live URLs for FoundyTask, FoundyCuts, FoundyDesk"
+  ],
+  "visual": "A device floats on a pedestal with a thin dotted cloud above it; the camera descends into the device to find the data lattice stored inside. Palette: teal #7fd1b9 for local, lavender #c0bbff for sync, orange #fb633e for conflicts, on night #0d0c11. Set pieces: sync strands braiding, an offline switch where the cloud fades but the device stays lit, a conflicts shelf. Camera is a slow descent then orbit.",
+  "target_words": 1000,
+  "sections": [
+   {
+    "title": "When the cloud goes away",
+    "summary": "The failure mode of cloud-only apps and the seven ideals from the 2019 Ink and Switch essay."
+   },
+   {
+    "title": "Storage you already have",
+    "summary": "IndexedDB, localStorage and service workers, and how an atomic transaction keeps a crash from corrupting data (FoundyTask example)."
+   },
+   {
+    "title": "Two devices, one truth",
+    "summary": "Last-write-wins with tombstones, a conflicts table for losing edits (Foundy Flashcards), and the CRDT idea as the formal alternative."
+   },
+   {
+    "title": "Worked examples",
+    "summary": "What FoundyCanvas, FoundyDesk, FoundyCuts and FoundyOS store locally and how they back up, with their honest limits and no claims of live hosting where none exists."
+   },
+   {
+    "title": "The honest trade-offs",
+    "summary": "Quotas, no automatic recovery, per-browser data and why backups matter."
+   },
+   {
+    "title": "Ownership as a design choice",
+    "summary": "Conclude on user control as a product decision, and what to ask of any app you rely on."
+   }
+  ]
+ },
+ {
+  "id": "s056",
+  "date": "2027-02-25",
+  "format": "short",
+  "title": "Edits That Merge Themselves",
+  "slug": "Edits-That-Merge-Themselves",
+  "category": "Future of Software",
+  "product": null,
+  "hook": "Two people can edit the same text offline and still agree.",
+  "angle": "CRDTs are data structures that merge concurrent edits without a central server, formalised by Shapiro et al. in 2011. The viewer learns the idea.",
+  "facts_needed": [
+   "CRDTs, Shapiro, Preguica, Baquero, Zawirski, 2011"
+  ],
+  "visual": "Hero: a braided double helix of edit strands merging. Environment: lavender void. Camera: spiral. Accent lavender #c0bbff. Signature: strands braiding into one.",
+  "target_words": 103
+ },
+ {
+  "id": "s057",
+  "date": "2027-02-26",
+  "format": "short",
+  "title": "Cache Invalidation",
+  "slug": "Cache-Invalidation",
+  "category": "Software Engineering",
+  "product": null,
+  "hook": "Cache invalidation is one of the two hard problems in computer science.",
+  "angle": "The joke is attributed to Phil Karlton. Caches speed up reads, but you must know when a stored copy is stale. The viewer learns the problem with a simple example.",
+  "facts_needed": [
+   "Quote attributed to Phil Karlton",
+   "Caches store copies that may become stale",
+   "Strategies: TTL, versioning, explicit invalidation"
+  ],
+  "visual": "Hero: a fan of translucent photocopies of a document while the original updates and the copies stay old. Environment: blue-lit copy room. Camera: orbit the fan. Accent blue #8fb7ef. Signature: the copies fading as the original changes.",
+  "target_words": 110
+ },
+ {
+  "id": "s058",
+  "date": "2027-02-27",
+  "format": "short",
+  "title": "How to Read a Codebase",
+  "slug": "How-To-Read-A-Codebase",
+  "category": "Developer Productivity",
+  "product": null,
+  "hook": "Do not read a codebase top to bottom.",
+  "angle": "Start from the entry point, run it, trace one feature, read tests and the README. The viewer learns a map-first method.",
+  "facts_needed": [
+   "Entry points and tests as guides",
+   "Trace one feature",
+   "README first"
+  ],
+  "visual": "Hero: a code city of buildings per file, with a glowing route traced through them. Environment: night city. Camera: aerial flyover then street level. Accent blue #8fb7ef. Signature: the route lighting through five buildings.",
+  "target_words": 117
+ },
+ {
+  "id": "s059",
+  "date": "2027-02-28",
+  "format": "short",
+  "title": "The Same Card, Four Futures",
+  "slug": "The-Same-Card-Four-Futures",
+  "category": "Foundy Flashcards",
+  "product": "Foundy Flashcards",
+  "hook": "The same flashcard can show you four different futures.",
+  "angle": "Foundy Flashcards uses the FSRS scheduler, which predicts when you are about to forget. Again, Hard, Good and Easy each preview a different next interval for the same card. The viewer learns how a forgetting curve becomes a schedule.",
+  "facts_needed": [
+   "FSRS via ts-fsrs, default request retention 0.9, buttons show predicted next interval (facts-A section 5 feature 1; src/lib/srs/fsrs.ts)",
+   "Do not state a research effect size or claim it is proven best"
+  ],
+  "visual": "Hero: a giant ribbon forgetting curve falling through space, with a card stack flipping on it and splitting into four rising branches of different heights for the four buttons. Environment: night void with paper-cream cards and brand-blue #3339A9 light. Camera: follows the curve down then pulls back to reveal four paths. Signature: the four glowing next-review dates.",
+  "target_words": 101
+ },
+ {
+  "id": "s060",
+  "date": "2027-03-01",
+  "format": "short",
+  "title": "Open-Book AI",
+  "slug": "Open-Book-AI",
+  "category": "Artificial Intelligence",
+  "product": null,
+  "hook": "Give an AI an open book and it answers differently.",
+  "angle": "Retrieval-augmented generation fetches relevant documents and adds them to the prompt so the model answers from sources. Lewis et al. introduced the term in 2020. The viewer learns why it reduces made-up answers but does not eliminate them.",
+  "facts_needed": [
+   "RAG, Lewis et al., 2020 (Facebook AI Research)",
+   "Retrieve then generate",
+   "Does not guarantee correctness"
+  ],
+  "visual": "Hero: floating books pulled by light threads into a glowing core, with citations hovering. Environment: warm library atrium. Camera: crane up the shelves then into the core. Accent teal #7fd1b9. Signature: the book that matches slides forward.",
+  "target_words": 90
+ },
+ {
+  "id": "s061",
+  "date": "2027-03-02",
+  "format": "short",
+  "title": "The Race Condition",
+  "slug": "The-Race-Condition",
+  "category": "Computer Science",
+  "product": null,
+  "hook": "Two programs read the same number, add one, and one update disappears.",
+  "angle": "Two threads each read a counter showing 5, each add one, and each write 6, so one update vanishes. The story slows time down to show the read-modify-write gap, then shows the fix: a lock or an atomic operation that makes the three steps indivisible. The viewer learns why concurrency bugs appear only sometimes.",
+  "facts_needed": [
+   "Read-modify-write on shared state without synchronisation can lose updates (standard)",
+   "Locks and atomic operations make a critical section indivisible (standard)",
+   "Race conditions are timing-dependent so they are hard to reproduce (standard)"
+  ],
+  "visual": "Hero: two glowing cursors reaching for one shared ledger cell, frozen mid-gap in slow motion, with the cell value 5 hovering between them. Environment: a dark void with a thin horizontal timeline floor, orange sparks where the writes collide. Camera: starts split-view on each cursor, then merges into a single wide orbit as the collision happens. Accent orange #fb633e. Signature: the counter showing 6 where it should show 7.",
+  "target_words": 97
+ },
+ {
+  "id": "s062",
+  "date": "2027-03-03",
+  "format": "short",
+  "title": "Conway's Law",
+  "slug": "Conways-Law",
+  "category": "Software Engineering",
+  "product": null,
+  "hook": "Your software will look like your org chart.",
+  "angle": "Melvin Conway observed in 1967 that systems mirror the communication structure of the organisation that builds them. The viewer learns how to use the idea deliberately.",
+  "facts_needed": [
+   "Melvin Conway, 1967",
+   "Systems mirror organisation communication structures",
+   "Inverse Conway manoeuvre"
+  ],
+  "visual": "Hero: an org-chart stamp pressing its pattern into wet clay that rises as a building whose rooms match the chart exactly. Environment: a bright potter's studio dissolving into dark void. Camera: macro on the stamp, then a crane up the finished building. Accent lavender #c0bbff. Signature: a stamp mark moving and a wall of the building shifting with it.",
+  "target_words": 104
+ },
+ {
+  "id": "s063",
+  "date": "2027-03-04",
+  "format": "short",
+  "title": "The Five Tests for Brilliant",
+  "slug": "The-Five-Tests-For-Brilliant",
+  "category": "FoundyChess",
+  "product": "FoundyChess",
+  "hook": "Sacrificing a queen does not make a move brilliant.",
+  "angle": "FoundyChess calls a move Brilliant only if it passes five tests: it is the engine's choice, it offers at least two pawns of material, it is hard to find, it keeps the position at 0.50 or better, and it was needed because the second best was below 0.90. The viewer learns what an honest definition looks like.",
+  "facts_needed": [
+   "Five Brilliant tests listed (facts-B section 1 story angle 2; docs/ANALYSIS.md section 4; method.ts)",
+   "Move classes list (facts-B feature 3)",
+   "Sacrifice alone is never Brilliant (ANALYSIS.md section 4)"
+  ],
+  "visual": "Hero: a corridor of five glowing gates lit one at a time, a glass knight statue gliding through them, and a queen statue that shatters at the second gate. Environment: dark gallery with ember highlights and mirrored floor. Camera: forward tracking shot down the corridor. Accent highlight gold #ffad59. Signature: the fifth gate opening on a single bright gem. DevFoundy frame accent: orange #fb633e (brand token), used for the title and caption highlights.",
+  "target_words": 100
+ },
+ {
+  "id": "s064",
+  "date": "2027-03-05",
+  "format": "short",
+  "title": "Move 37",
+  "slug": "Move-37",
+  "category": "Tech History",
+  "product": null,
+  "hook": "In 2016, a computer played a move no human would play.",
+  "angle": "In game two against Lee Sedol, AlphaGo played a shoulder hit on the fifth line that commentators found surprising. The viewer learns why it mattered for AI creativity.",
+  "facts_needed": [
+   "AlphaGo vs Lee Sedol, March 2016, game 2, move 37",
+   "AlphaGo estimated a human would play it about one in ten thousand times (verify)",
+   "AlphaGo won the match 4-1"
+  ],
+  "visual": "Hero: a glossy 3D Go board with stones lighting, and a single stone placed on the fifth line with a ripple. Environment: dim Go parlour. Camera: overhead then macro on the placement. Accent amber #f2c36b. Signature: the stone landing and the room going silent.",
+  "target_words": 118
+ },
+ {
+  "id": "s065",
+  "date": "2027-03-06",
+  "format": "short",
+  "title": "Context Beats Commands",
+  "slug": "Context-Beats-Commands",
+  "category": "AI-Assisted Development",
+  "product": null,
+  "hook": "Better prompts are mostly better context.",
+  "angle": "The same assistant gives wildly different results depending on what it has been shown. The story compares a one-line request with a briefing that includes the relevant files, the constraints and one example of the style wanted. The viewer learns to brief an AI like a new colleague.",
+  "facts_needed": [
+   "Model output depends on the text in its context window (standard)",
+   "Context window is limited and measured in tokens (standard)",
+   "Examples in a prompt (few-shot) steer format and style (standard, Brown et al. 2020 GPT-3 paper)"
+  ],
+  "visual": "Hero: a briefing table where relevant file cards float in and arrange around a map. Environment: war-room lit in violet. Camera: overhead then orbit. Accent ai purple #ae9de9. Signature: the missing file card sliding in.",
+  "target_words": 84
+ },
+ {
+  "id": "l07",
+  "date": "2027-03-06",
+  "format": "long",
+  "title": "The Science of Learning to Code",
+  "slug": "The-Science-Of-Learning-To-Code",
+  "category": "Tech Education",
+  "product": null,
+  "hook": "You can watch fifty hours of tutorials and still be unable to write a program.",
+  "angle": "What cognitive science says about learning programming: the forgetting curve, retrieval practice, spaced repetition, interleaving, cognitive load and worked examples, plus the tutoring result known as the two-sigma problem. Practical study plans for coders.",
+  "facts_needed": [
+   "Ebbinghaus forgetting curve, 1885",
+   "Testing effect, Roediger and Karpicke, 2006",
+   "Spacing effect",
+   "Interleaving, Rohrer and Taylor, 2007 (verify)",
+   "Cognitive load theory, Sweller, 1988",
+   "Miller 1956 and Cowan 2001 on working-memory limits",
+   "Bloom's two sigma problem, 1984",
+   "Logo, Papert, 1967",
+   "Worked examples effect"
+  ],
+  "visual": "A memory palace built as a crystalline library where shelves fade and glow with use. Palette: education teal #7fd1b9, pink #f398aa and cream on night #0d0c11. Set pieces: a forgetting curve as a descending ribbon, cards re-lighting when revisited, a working-memory tray with four slots, two bell curves separating. Camera is a slow glide through the library.",
+  "target_words": 950,
+  "sections": [
+   {
+    "title": "The tutorial trap",
+    "summary": "The illusion of fluency: why watching someone code feels like learning and is not."
+   },
+   {
+    "title": "The curve of forgetting",
+    "summary": "Ebbinghaus's 1885 forgetting curve and why memories fade fast without review."
+   },
+   {
+    "title": "Pulling it back out",
+    "summary": "The testing effect (Roediger and Karpicke, 2006) and retrieval practice applied to code: close the tab and write it from memory."
+   },
+   {
+    "title": "Spacing and mixing",
+    "summary": "Spacing reviews over days, and interleaving different problem types."
+   },
+   {
+    "title": "A small working memory",
+    "summary": "Miller's seven plus or minus two, Cowan's four, cognitive load theory (Sweller, 1988) and worked examples."
+   },
+   {
+    "title": "A plan you can follow",
+    "summary": "Bloom's two-sigma result on tutoring, Papert's Logo as hands-on learning, and a one-week plan combining all of it."
+   }
+  ]
+ },
+ {
+  "id": "s066",
+  "date": "2027-03-07",
+  "format": "short",
+  "title": "The Dining Philosophers",
+  "slug": "The-Dining-Philosophers",
+  "category": "Computer Science",
+  "product": null,
+  "hook": "Five philosophers, five forks, and a deadlock.",
+  "angle": "Five philosophers sit at a round table with one fork between each pair, and each needs two forks to eat. If all five pick up their left fork at once, they wait forever: a deadlock. The viewer learns the four conditions for deadlock and one fix, such as a global ordering of forks.",
+  "facts_needed": [
+   "Posed by Edsger Dijkstra in 1965 as an exam problem; the philosopher framing is credited to Tony Hoare (standard attribution)",
+   "Deadlock requires mutual exclusion, hold and wait, no pre-emption and circular wait (Coffman conditions, 1971)",
+   "Ordering resource acquisition breaks circular wait (standard)"
+  ],
+  "visual": "Hero: a round candlelit table with five glass plates and five forks that glow as they are picked up. Environment: a dark hall with a single overhead chandelier of light. Camera: starts overhead and rotates slowly, then drops to table height where every hand freezes. Accent amber #f2c36b. Signature: five hands each gripping one fork, the whole table lit and motionless.",
+  "target_words": 91
+ },
+ {
+  "id": "s067",
+  "date": "2027-03-08",
+  "format": "short",
+  "title": "The USB-C of AI Tools",
+  "slug": "The-USB-C-Of-AI-Tools",
+  "category": "Artificial Intelligence",
+  "product": null,
+  "hook": "AI assistants used to need a custom plug for every tool.",
+  "angle": "Anthropic released the Model Context Protocol in November 2024 as an open standard for connecting models to data sources and tools. The viewer learns the standard-interface idea.",
+  "facts_needed": [
+   "Model Context Protocol introduced by Anthropic, November 2024",
+   "Open standard",
+   "Servers expose tools and resources to clients"
+  ],
+  "visual": "Hero: a universal hub with plugs of different shapes docking into one port. Environment: clean white-lavender studio. Camera: macro orbit around the port. Accent lavender #c0bbff. Signature: a mismatched plug turning into the standard shape.",
+  "target_words": 98
+ },
+ {
+  "id": "s068",
+  "date": "2027-03-09",
+  "format": "short",
+  "title": "The Sandbox With a Kill Timer",
+  "slug": "The-Sandbox-With-A-Kill-Timer",
+  "category": "DevFoundy Academy",
+  "product": "DevFoundy Academy",
+  "hook": "Before a learner's code runs, we delete its ability to phone home.",
+  "angle": "Student code in the Academy runs in a disposable worker with fetch, XHR and WebSocket removed, then is killed after three seconds. The viewer learns the sandbox pattern: remove capabilities first, run second, enforce a time limit.",
+  "facts_needed": [
+   "JS runs in a disposable Web Worker with fetch/XHR/WebSocket removed, killed after 3 s (facts-A section 2 feature 3; src/runners/js-runner.js)",
+   "HTML preview in sandboxed iframe allow-scripts allow-modals, opaque origin, restrictive CSP (facts-A section 2 feature 6)",
+   "Do not claim it is unbreakable; say 'sandboxed'"
+  ],
+  "visual": "Hero: a glass containment cube with a laser-grid interior and three sealed shutter doors labelled as network ports. A code packet bangs on each door; a ring countdown spins to three. Environment: black lab with caution-amber underlighting. Camera: slow push toward the cube, snap-zoom at the countdown. Accent professional amber #f2c36b. Signature: the cube implodes cleanly at timeout.",
+  "target_words": 104
+ },
+ {
+  "id": "s069",
+  "date": "2027-03-10",
+  "format": "short",
+  "title": "Seven Plus or Minus Two",
+  "slug": "Seven-Plus-Or-Minus-Two",
+  "category": "Tech Education",
+  "product": null,
+  "hook": "Your working memory is smaller than you think.",
+  "angle": "George Miller's 1956 paper suggested about seven chunks, and later work suggests around four. The viewer learns chunking.",
+  "facts_needed": [
+   "George Miller, 1956",
+   "Nelson Cowan, 2001 suggests about four chunks"
+  ],
+  "visual": "Hero: a hand-sized tray with glowing slots into which digits drop, then merge into chunks. Environment: soft pink studio. Camera: macro. Accent pink #f398aa. Signature: ten digits becoming three chunks.",
+  "target_words": 112
+ },
+ {
+  "id": "s070",
+  "date": "2027-03-11",
+  "format": "short",
+  "title": "How Maps Find the Shortest Route",
+  "slug": "How-Maps-Find-The-Shortest-Route",
+  "category": "Computer Science",
+  "product": null,
+  "hook": "Dijkstra invented the shortest-path algorithm in about twenty minutes.",
+  "angle": "Dijkstra explained that he designed the shortest-path algorithm in about twenty minutes in a cafe, without pencil and paper. The story animates its idea: expand outward from the start, always finalising the nearest unvisited city next, until the destination is reached. The viewer learns why routing apps can answer quickly.",
+  "facts_needed": [
+   "Edsger Dijkstra conceived the algorithm in 1956 and published it in 1959",
+   "Dijkstra said in a 2001 interview he designed it in about twenty minutes without pencil and paper (verify wording)",
+   "Standard algorithm requires non-negative edge weights"
+  ],
+  "visual": "Hero: a ripple spreading across a relief map of terrain with towns as small lights, the ring reaching each town in order of distance. Environment: a blue-lit cartographer's table in a dark room. Camera: top-down at first, then a low sweeping crane along the finished route. Accent cs blue #8fb7ef. Signature: the ripple reaching the destination and the shortest road igniting.",
+  "target_words": 119
+ },
+ {
+  "id": "s071",
+  "date": "2027-03-12",
+  "format": "short",
+  "title": "Why Adding People Makes a Project Later",
+  "slug": "Why-Adding-People-Makes-A-Project-Later",
+  "category": "Software Engineering",
+  "product": null,
+  "hook": "Adding more people to a late project can make it later.",
+  "angle": "Fred Brooks's 1975 law: new people need onboarding and communication paths grow as n times n minus one over two. The viewer learns why small teams scale poorly.",
+  "facts_needed": [
+   "Fred Brooks, The Mythical Man-Month, 1975",
+   "Communication paths = n(n-1)/2",
+   "Onboarding cost"
+  ],
+  "visual": "Hero: a narrow glowing doorway with figures queueing at it, more figures arriving as the project clock's red hand speeds up. Environment: a plain peach-lit corridor ending in the door. Camera: a locked-off front view that slowly pulls back to show the queue lengthening. Accent orange-soft #ffb482. Signature: the clock hand overtaking the progress bar as the queue grows.",
+  "target_words": 85
+ },
+ {
+  "id": "s072",
+  "date": "2027-03-13",
+  "format": "short",
+  "title": "The 31st-of-the-Month Bug",
+  "slug": "The-31st-Of-The-Month-Bug",
+  "category": "FoundyFlow",
+  "product": "FoundyFlow",
+  "hook": "Your rent is due on the 31st, so what happens in February?",
+  "angle": "Recurring schedules anchor to the original day and clamp to the month's last day: 31 January becomes 28 February, then returns to 31 March. The viewer learns why naive 'add one month' code drifts and how an anchor day fixes it. Say FoundyFlow, formerly FoundyLedger.",
+  "facts_needed": [
+   "Month-end clamping: 31 Jan -> 28/29 Feb -> 31 Mar via anchor day (facts-C section 3 feature 15; docs/FINANCIAL_CALCULATIONS.md; src/lib/dates.ts)",
+   "Name trap: FoundyFlow formerly FoundyLedger; main still says FoundyLedger (facts-C section 3 NAME TRAP); do not show v0.2.0 logo",
+   "Half-open ranges, weeks start Monday (feature 15)"
+  ],
+  "visual": "Hero: a rotating odometer-drum calendar of twelve months with visibly different heights; a ball follows date rails, dropping to 28 in February and rising back to 31 in March. Environment: paper-cream #faf8f1 slabs on night, indigo #3339a9 rails, coral #fb633e ball. Camera: side-on drum orbit. Signature: the ball dipping and recovering.",
+  "target_words": 103
+ },
+ {
+  "id": "s073",
+  "date": "2027-03-14",
+  "format": "short",
+  "title": "Write the README First",
+  "slug": "Write-The-README-First",
+  "category": "Developer Productivity",
+  "product": null,
+  "hook": "Some developers write the README before the code.",
+  "angle": "Tom Preston-Werner described Readme Driven Development in 2010: writing the documentation first clarifies the design. The viewer learns to design with words.",
+  "facts_needed": [
+   "Tom Preston-Werner, Readme Driven Development, 2010"
+  ],
+  "visual": "Hero: an open book from which a building blueprint rises and becomes a structure. Environment: lavender studio. Camera: crane. Accent lavender #c0bbff. Signature: the paragraph becoming a wall.",
+  "target_words": 99
+ },
+ {
+  "id": "s074",
+  "date": "2027-03-15",
+  "format": "short",
+  "title": "The Year 2038 Problem",
+  "slug": "The-Year-2038-Problem",
+  "category": "Computer Science",
+  "product": null,
+  "hook": "On 19 January 2038, some clocks will roll over to 1901.",
+  "angle": "Unix time counts seconds since 1 January 1970. A signed 32-bit integer can hold at most 2,147,483,647, which is reached at 03:14:07 UTC on 19 January 2038, and the next second wraps to a large negative number. The viewer learns integer overflow and why moving to 64-bit time fixes it for billions of years.",
+  "facts_needed": [
+   "Unix epoch is 1970-01-01 00:00:00 UTC",
+   "Max signed 32-bit integer is 2,147,483,647, which maps to 2038-01-19 03:14:07 UTC",
+   "64-bit time_t pushes the limit about 292 billion years away (standard figure)"
+  ],
+  "visual": "Hero: a mechanical odometer of brass wheels counting seconds, with a date plate above it. Environment: a warm workshop bench lit by a lamp, tools out of focus. Camera: macro on the wheels, then a slow pull back as the last wheel rolls over to a negative sign. Accent orange-soft #ffb482. Signature: the plate flipping from 2038 to 1901.",
+  "target_words": 106
+ },
+ {
+  "id": "s075",
+  "date": "2027-03-16",
+  "format": "short",
+  "title": "The Wolf Fence Algorithm",
+  "slug": "The-Wolf-Fence-Algorithm",
+  "category": "Software Engineering",
+  "product": null,
+  "hook": "Debug like you are hunting a wolf in Alaska.",
+  "angle": "Edward Gauss described the wolf fence algorithm in 1982: split the search space in half repeatedly. The idea powers git bisect. The viewer learns to find bugs by halving.",
+  "facts_needed": [
+   "Edward Gauss, 'The Wolf Fence Algorithm for Debugging', CACM 1982",
+   "Binary search applied to debugging"
+  ],
+  "visual": "Hero: a long glowing cable with a hidden fault; a probe splits it at midpoints, lighting the bad half. Environment: night field lit by a work lamp. Camera: lateral track along the cable. Accent green #c7db7b. Signature: the fault pinpointed after a handful of splits.",
+  "target_words": 113
+ },
+ {
+  "id": "l08",
+  "date": "2027-03-16",
+  "format": "long",
+  "title": "Inside a Database: How a Query Finds One Row",
+  "slug": "Inside-A-Database-How-A-Query-Finds-One-Row",
+  "category": "Computer Science / Databases",
+  "product": null,
+  "hook": "A database can find one record among a hundred million in a blink, and it is not magic.",
+  "angle": "How a SQL query is parsed and planned, why indexes (B-trees) make lookups fast, how transactions keep data consistent and what trade-offs indexes bring. Story-driven with one imaginary table.",
+  "facts_needed": [
+   "Relational model, E. F. Codd, 1970",
+   "SQL originated at IBM in the 1970s (verify)",
+   "B-trees, Bayer and McCreight, 1970",
+   "ACID properties (standard)",
+   "Index trade-offs: faster reads, slower writes, more space",
+   "Query planners choose a plan using statistics (standard)",
+   "Full table scan versus index seek (standard)"
+  ],
+  "visual": "A vast archive of tables rendered as luminous shelves; an index tree grows like a glowing canopy over them. Palette: CS blue #8fb7ef, amber #f2c36b on night #0d0c11. Set pieces: a scan sweeping every row, a B-tree descent in three hops, a transaction locking and committing. Camera flies through the archive.",
+  "target_words": 1000,
+  "sections": [
+   {
+    "title": "The haystack",
+    "summary": "One imaginary table of a hundred million rows and why scanning every row is slow."
+   },
+   {
+    "title": "From text to plan",
+    "summary": "How a SQL statement is parsed, validated and turned into an execution plan by the planner (relational model by Codd, 1970)."
+   },
+   {
+    "title": "Trees that narrow the search",
+    "summary": "B-trees (Bayer and McCreight, 1970): how three or four hops find one row among millions."
+   },
+   {
+    "title": "Writing safely",
+    "summary": "Transactions and the ACID properties, and what locking and commits protect."
+   },
+   {
+    "title": "The price of speed",
+    "summary": "Indexes speed reads but cost space and slow writes; when not to add one."
+   },
+   {
+    "title": "Reading a plan",
+    "summary": "How to read EXPLAIN output, spot a full scan and fix it; conclusion."
+   }
+  ]
+ },
+ {
+  "id": "s076",
+  "date": "2027-03-17",
+  "format": "short",
+  "title": "The Mom Test",
+  "slug": "The-Mom-Test",
+  "category": "Building Products",
+  "product": null,
+  "hook": "Never ask your mom if your startup idea is good.",
+  "angle": "Rob Fitzpatrick's 2013 book says ask about people's lives and past behaviour, not hypotheticals, because people lie to be kind. The viewer learns better customer questions.",
+  "facts_needed": [
+   "Rob Fitzpatrick, The Mom Test, 2013"
+  ],
+  "visual": "Hero: a sieve where compliments fall through and facts remain. Environment: dark orange-lit room. Camera: macro. Accent orange #fb633e. Signature: compliments dropping.",
+  "target_words": 120
+ },
+ {
+  "id": "s077",
+  "date": "2027-03-18",
+  "format": "short",
+  "title": "Two Devices, One Progress Bar",
+  "slug": "Two-Devices-One-Progress-Bar",
+  "category": "DevFoundy Academy",
+  "product": "DevFoundy Academy",
+  "hook": "Two devices, one progress bar, and no way for them to disagree.",
+  "angle": "Academy progress syncs with a merge rule that is commutative and idempotent: completions are unioned, best score wins, newest note wins. Merge in any order, any number of times, and the answer is identical. The viewer learns why sync bugs vanish when merging is a mathematical function.",
+  "facts_needed": [
+   "mergeStates: completions union (earliest time), best assessment score with attempts added, notes/bookmarks newest wins, certificates earliest wins; commutative and idempotent (facts-A section 2 feature 9; src/core/state.js)",
+   "Sync writes are Firestore transactions retried with backoff (facts-A feature 10)",
+   "Sign-in is optional; guest mode is default (facts-A feature 8)"
+  ],
+  "visual": "Hero: two floating device slabs on opposite sides of a long glass bridge; dot streams cross the bridge and fuse into a single progress bar in the centre. Environment: soft teal-lit void with a faint horizon line. Camera: lateral dolly between both devices, then a high overhead on the fused bar. Accent education teal #7fd1b9. Signature: the same bar appears whichever side sends first.",
+  "target_words": 107
+ },
+ {
+  "id": "s078",
+  "date": "2027-03-19",
+  "format": "short",
+  "title": "What an AI Agent Really Is",
+  "slug": "What-An-AI-Agent-Really-Is",
+  "category": "Artificial Intelligence",
+  "product": null,
+  "hook": "An AI agent is a language model in a loop.",
+  "angle": "The loop is: think, act with a tool, observe the result, repeat until done. The viewer learns the structure and why guardrails and stop conditions matter.",
+  "facts_needed": [
+   "Agent loop: reason, call tool, observe",
+   "Tools are functions the model can call",
+   "Stop conditions and permissions needed"
+  ],
+  "visual": "Hero: a circular orbit ring with three stations lighting in sequence as a small drone travels. Environment: night void with purple glow. Camera: circular orbit matching the loop. Accent ai purple #ae9de9. Signature: the loop breaking on a stop signal.",
+  "target_words": 93
+ },
+ {
+  "id": "s079",
+  "date": "2027-03-20",
+  "format": "short",
+  "title": "How an Emoji Becomes Bytes",
+  "slug": "How-An-Emoji-Becomes-Bytes",
+  "category": "Computer Science",
+  "product": null,
+  "hook": "A single emoji is four bytes.",
+  "angle": "A single emoji is not one character in the way a letter is: Unicode gives it a code point, and UTF-8 stores that code point in one to four bytes. The story builds the grinning-face emoji out of exactly four byte bricks, then shows plain ASCII needing only one. The viewer learns why string length and file size are trickier than they look.",
+  "facts_needed": [
+   "UTF-8 encodes Unicode code points in 1 to 4 bytes (RFC 3629)",
+   "ASCII characters take 1 byte in UTF-8 (backwards compatible)",
+   "U+1F600 (grinning face) is 4 bytes in UTF-8: F0 9F 98 80"
+  ],
+  "visual": "Hero: four stacked byte-bricks, each with a visible hexadecimal label, assembling into the grinning-face emoji silhouette. Environment: a pink-lit void with a floor grid. Camera: orbit that rises as each brick locks in. Accent pink #f398aa. Signature: the fourth brick clicking in and the face smiling.",
+  "target_words": 100
+ },
+ {
+  "id": "s080",
+  "date": "2027-03-21",
+  "format": "short",
+  "title": "Code That Runs at Near-Native Speed in a Browser",
+  "slug": "Code-That-Runs-At-Near-Native-Speed-In-A-Browser",
+  "category": "Future of Software",
+  "product": null,
+  "hook": "Browsers can run code compiled from languages other than JavaScript.",
+  "angle": "WebAssembly shipped in all major browsers by 2017 and became a W3C recommendation in 2019. The viewer learns what it is and why it matters.",
+  "facts_needed": [
+   "WebAssembly shipped in all major browsers by 2017",
+   "W3C recommendation December 2019"
+  ],
+  "visual": "Hero: two race lanes where a JS runner and a wasm sprinter compete across a track. Environment: dark stadium. Camera: tracking. Accent orange-soft #ffb482. Signature: the sprinter pulling ahead on heavy compute.",
+  "target_words": 107
+ },
+ {
+  "id": "s081",
+  "date": "2027-03-22",
+  "format": "short",
+  "title": "The Ninety-Ninety Rule",
+  "slug": "The-Ninety-Ninety-Rule",
+  "category": "Software Engineering",
+  "product": null,
+  "hook": "The last ten percent of a project takes ninety percent of the time.",
+  "angle": "Tom Cargill's joke from Bell Labs captures why estimates fail. The viewer learns about the long tail of polish, edge cases and integration.",
+  "facts_needed": [
+   "Tom Cargill, Bell Labs, quoted in Jon Bentley's Programming Pearls (1985)",
+   "Estimation underestimates the tail"
+  ],
+  "visual": "Hero: a progress bar that climbs quickly to 90 percent and then stretches up a tall cliff face. Environment: mountain at dawn. Camera: vertical crane. Accent orange #fb633e. Signature: the 99 percent mark still far below the summit.",
+  "target_words": 114
+ },
+ {
+  "id": "s082",
+  "date": "2027-03-23",
+  "format": "short",
+  "title": "Dark Music Is a Different Scale",
+  "slug": "Dark-Music-Is-A-Different-Scale",
+  "category": "StageWrite Studio",
+  "product": "StageWrite Studio",
+  "hook": "Dark music is literally a different scale.",
+  "angle": "StageWrite maps moods to modes: Dreamy to Lydian, Bittersweet to Dorian, Sad to minor, Dark to Phrygian, Tense to harmonic minor. The viewer learns that the feeling of music has a lookup table in music theory, and hears the same melody shift mood by changing one scale.",
+  "facts_needed": [
+   "MOODS map: Happy/Uplifting/Chill = major, Dreamy = Lydian, Bittersweet = Dorian, Sad = minor, Dark = Phrygian, Tense = harmonic minor, Gritty = Mixolydian (facts-A section 3 feature 2; theory.ts)",
+   "Only cite StageWrite's mapping, not universal claims about emotion"
+  ],
+  "visual": "Hero: a spiral staircase of eight glass piano-key steps; a glowing ball hops up one scale, and the staircase re-tints and shifts a step each time the mode changes. Environment: fog that thickens and darkens toward Phrygian. Camera: slow helical ascent following the ball. Accent borrowed violet #5b4bb7. Signature: one note drops a half step and the whole room's light changes. DevFoundy frame accent: orange #fb633e (brand token), used for the title and caption highlights.",
+  "target_words": 111
+ },
+ {
+  "id": "s083",
+  "date": "2027-03-24",
+  "format": "short",
+  "title": "Small Steps With an AI",
+  "slug": "Small-Steps-With-An-AI",
+  "category": "AI-Assisted Development",
+  "product": null,
+  "hook": "Ask an AI for a whole app and expect days of fixing.",
+  "angle": "Asking an assistant to build an entire app at once produces a large diff nobody can verify. The story shows the alternative: one small change, run it, commit, repeat, so a mistake costs one step instead of a day. The viewer learns the checkpoint loop that makes AI assistance safe.",
+  "facts_needed": [
+   "Version control commits give restorable checkpoints (standard)",
+   "Small changes are easier to review and revert (standard engineering practice)",
+   "Running tests after each step localises failures (standard)"
+  ],
+  "visual": "Hero: stepping stones across a river, each with a flag marking a commit. Environment: misty river at dawn. Camera: low lateral track. Accent teal #7fd1b9. Signature: a slipped step recoverable to the last flag.",
+  "target_words": 87
+ },
+ {
+  "id": "s084",
+  "date": "2027-03-25",
+  "format": "short",
+  "title": "The Turtle That Taught Kids to Code",
+  "slug": "The-Turtle-That-Taught-Kids-To-Code",
+  "category": "Tech History",
+  "product": null,
+  "hook": "A tiny robot turtle taught children to program in the 1960s.",
+  "angle": "Seymour Papert and colleagues created Logo in 1967, where commands moved a turtle that drew shapes. The viewer learns about constructionism.",
+  "facts_needed": [
+   "Logo created 1967 (Papert, Feurzeig, Solomon)",
+   "Turtle graphics"
+  ],
+  "visual": "Hero: a glowing turtle drawing a spiral on a floor of light. Environment: dark classroom floor. Camera: top-down. Accent green #c7db7b. Signature: the spiral closing.",
+  "target_words": 94
+ },
+ {
+  "id": "s085",
+  "date": "2027-03-26",
+  "format": "short",
+  "title": "The Question No Program Can Answer",
+  "slug": "The-Question-No-Program-Can-Answer",
+  "category": "Computer Science",
+  "product": null,
+  "hook": "No program can tell you whether every program will stop.",
+  "angle": "Alan Turing proved in 1936 that no general program can decide, for every possible program and input, whether it will halt or run forever. The story walks through the self-reference trick: suppose such a checker exists, then build a program that does the opposite of its prediction about itself. The viewer learns the limit that sits underneath all software.",
+  "facts_needed": [
+   "Alan Turing, 'On Computable Numbers', 1936",
+   "Halting problem is undecidable in general",
+   "The proof uses diagonalisation / self-reference (standard)",
+   "Specific programs can be analysed; the impossibility is for a general decider"
+  ],
+  "visual": "Hero: an infinite glowing tape that loops into a Mobius strip passing through a small machine head, with a stamped YES on one face and NO on the other. Environment: a dark purple void with a vanishing-point floor. Camera: long lateral track along the tape, then a snap to the Mobius twist. Accent ai purple #ae9de9. Signature: the tape's YES turning into NO as it passes the head.",
+  "target_words": 101
+ },
+ {
+  "id": "l09",
+  "date": "2027-03-26",
+  "format": "long",
+  "title": "The Future of Software: What Changes and What Does Not",
+  "slug": "The-Future-Of-Software-What-Changes-And-What-Does-Not",
+  "category": "Future of Software",
+  "product": null,
+  "hook": "Every decade, someone predicts that programming is about to end.",
+  "angle": "A grounded look at where software is heading: rising layers of abstraction, AI assistance, local-first and on-device computing, WebAssembly and what stays constant such as requirements, trade-offs and verification. It closes the quarter by looking back at the series and forward to what to learn.",
+  "facts_needed": [
+   "Andreessen, Software Is Eating the World, WSJ, August 2011",
+   "History of abstraction: machine code, assembly, high-level languages (well established)",
+   "Brooks, No Silver Bullet, 1986",
+   "Karpathy coined vibe coding, February 2025",
+   "Model Context Protocol, November 2024",
+   "WebAssembly in all major browsers by 2017",
+   "Ink & Switch local-first, 2019",
+   "Present opinions as perspective, not prediction facts"
+  ],
+  "visual": "A long road of layers stretching to the horizon, each layer a different era of tools, with the camera rising through them. Palette: lavender #c0bbff, orange #fb633e and cream on night #0d0c11. Set pieces: stacked abstraction layers, a forecast fog, a beacon of constants. Camera is a continuous ascent ending on the DevFoundy mark.",
+  "target_words": 1050,
+  "sections": [
+   {
+    "title": "Predictions that did not come true",
+    "summary": "A tour of past predictions that programming was about to end, from COBOL to visual tools."
+   },
+   {
+    "title": "Climbing the ladder",
+    "summary": "Machine code, assembly, high-level languages and frameworks as a history of abstraction, and Software Is Eating the World (2011)."
+   },
+   {
+    "title": "The AI layer",
+    "summary": "What AI assistance changes and what it does not, treated as perspective and not as prediction."
+   },
+   {
+    "title": "Software at the edge",
+    "summary": "Local-first software, WebAssembly and on-device computing as directions with real trade-offs."
+   },
+   {
+    "title": "What stays the same",
+    "summary": "Brooks's No Silver Bullet (1986): understanding requirements, managing complexity, verifying behaviour."
+   },
+   {
+    "title": "What to learn next",
+    "summary": "Close the quarter with a short reading and project plan and a call to keep building."
+   }
+  ]
+ },
+ {
+  "id": "s086",
+  "date": "2027-03-27",
+  "format": "short",
+  "title": "Hofstadter's Law",
+  "slug": "Hofstadters-Law",
+  "category": "Developer Productivity",
+  "product": null,
+  "hook": "It always takes longer than you expect, even when you know this.",
+  "angle": "Douglas Hofstadter coined it in Godel, Escher, Bach in 1979. The viewer learns why estimates slip and how buffers help.",
+  "facts_needed": [
+   "Douglas Hofstadter, Godel, Escher, Bach, 1979"
+  ],
+  "visual": "Hero: a self-referential Gantt bar that stretches again each time it is scaled. Environment: amber void. Camera: pull-back. Accent amber #f2c36b. Signature: the bar stretching to include itself.",
+  "target_words": 108
+ },
+ {
+  "id": "s087",
+  "date": "2027-03-28",
+  "format": "short",
+  "title": "Testing a Machine That Never Answers Twice",
+  "slug": "Testing-A-Machine-That-Never-Answers-Twice",
+  "category": "Artificial Intelligence",
+  "product": null,
+  "hook": "How do you test a system that never answers the same way twice?",
+  "angle": "AI evaluations run many cases and score outputs against criteria so you measure quality statistically. The viewer learns evals: define success, sample, measure, compare.",
+  "facts_needed": [
+   "Evaluations as test suites for model behaviour",
+   "Many samples because outputs vary",
+   "Graders can be code or humans"
+  ],
+  "visual": "Hero: a long felt tray where a hundred translucent dice roll and settle, with a pass-rate gauge needle swinging toward a steady value. Environment: a teal-lit lab bench. Camera: low tracking shot along the tray, then a macro on the gauge. Accent teal #7fd1b9. Signature: the needle settling as more dice land.",
+  "target_words": 115
+ },
+ {
+  "id": "s088",
+  "date": "2027-03-29",
+  "format": "short",
+  "title": "Why Pressing Pay Twice Should Not Charge Twice",
+  "slug": "Why-Pressing-Pay-Twice-Should-Not-Charge-Twice",
+  "category": "Software Engineering",
+  "product": null,
+  "hook": "Click Pay twice and the app should still charge you once.",
+  "angle": "A shaky connection makes your phone send the same Pay request twice, and the server must not charge twice. The story shows an idempotency key: a unique token the server remembers, returning the first result for any repeat. The viewer learns how safe retries are designed.",
+  "facts_needed": [
+   "Idempotent operations give the same result when repeated (standard definition)",
+   "Payment APIs document idempotency keys so retries do not duplicate charges (e.g. Stripe's public API docs)",
+   "Network requests can be retried after timeouts, so duplicates are possible (standard)"
+  ],
+  "visual": "Hero: a large brass stamp press that marks tickets with a unique key and rejects a duplicate that slides in. Environment: a green-lit service counter with a single desk lamp. Camera: macro on the stamp, then a slow pull-back to show two identical tickets and one receipt. Accent programming green #c7db7b. Signature: the second ticket bouncing off with a soft thud.",
+  "target_words": 81
+ },
+ {
+  "id": "s089",
+  "date": "2027-03-30",
+  "format": "short",
+  "title": "Why Nested Loops Explode",
+  "slug": "Why-Nested-Loops-Explode",
+  "category": "Computer Science",
+  "product": null,
+  "hook": "A loop inside a loop turns a thousand steps into a million.",
+  "angle": "A loop inside a loop over a thousand items does a million steps, and over a million items it does a trillion. Merge sort and similar methods do roughly n log n, about twenty million for a million items. The viewer learns Big-O as a way to feel growth, not a formula to memorise.",
+  "facts_needed": [
+   "Nested loops over n items are O(n squared); 1,000,000 squared = 10^12",
+   "n log2 n for n = 1,000,000 is about 20 million",
+   "Big-O describes growth rate as input size increases (standard)"
+  ],
+  "visual": "Hero: nested glass rings where the inner ring spins a full turn for every tick of the outer ring, gearing up until the innermost ring is a blur. Environment: a dark white-lit hall with ring shadows on the floor. Camera: an axial pull-back that keeps revealing more rings. Accent orange-soft #ffb482. Signature: the inner ring becoming a blur while the outer barely moves.",
+  "target_words": 88
+ },
+ {
+  "id": "s090",
+  "date": "2027-03-31",
+  "format": "short",
+  "title": "This Video Is Not a Screen Recording",
+  "slug": "This-Video-Is-Not-A-Screen-Recording",
+  "category": "Behind the Scenes",
+  "product": "DevFoundy",
+  "hook": "This video is not a screen recording, it is code.",
+  "angle": "DevFoundy videos are rendered frame by frame from code: a three.js world driven by Remotion, with one continuous camera and no cuts. The viewer sees the camera path drawn first, then the scene materialising as it travels.",
+  "facts_needed": [
+   "One continuous camera through one persistent 3D world, no cuts (docs/CREATIVE_DIRECTION.md 'The one idea')",
+   "Raw three.js inside Remotion with deterministic synchronous per-frame render (CREATIVE_DIRECTION.md decisions table)",
+   "DevFoundy site hosts a one-minute trailer made in code with Remotion (facts-A section 1)"
+  ],
+  "visual": "Hero: a glowing camera rail curve drawn in the void; the scene builds along it as the camera travels, with code lines as the floor. Environment: night #0d0c11, fog, dust motes. Camera: the rail itself, ending by flying out of a code editor frame into the finished shot. Accent orange #fb633e. Signature: the code floor becoming rendered geometry.",
+  "target_words": 109
+ }
+]

@@ -1,0 +1,42 @@
+{
+ "id": "s030",
+ "title": "The Test Is the Prompt",
+ "fileName": "2027-01-30_The-Test-Is-The-Prompt.mp4",
+ "sentences": [
+  "The best AI prompt might be a failing test.",
+  "Describing what you want in words leaves room for guessing.",
+  "A test leaves none. It says: given this input, return exactly this.",
+  "So write the test first and watch it fail, because nothing exists yet.",
+  "Then hand it to the assistant with one job: make it pass.",
+  "The test works like a mould. Whatever the code does inside, it has to fit the shape.",
+  "And you get an answer you can check. Green means it fits. Red means try again.",
+  "Tests are specifications that run themselves.",
+  "Say what done looks like, then let the machine fill it in."
+ ],
+ "music": {
+  "bpm": 96,
+  "root": 38,
+  "mode": "dorian",
+  "seed": 3005,
+  "hitSentences": [
+   4,
+   6
+  ]
+ },
+ "visualBeats": [
+  "Dark foundry; crane-down onto an empty mould with a faint red outline.",
+  "Vague glowing mist hovers above the mould, drifting without shape.",
+  "Mist snaps into a crisp stencil; mould edges sharpen, exact.",
+  "Mould sits empty, a red indicator glowing: failing.",
+  "Crucible tilts; molten glowing green code begins to pour toward the mould.",
+  "Molten code fills the mould and takes its exact shape.",
+  "Casting cools; red indicator flips to green.",
+  "Mould and casting side by side, glowing green outline matching exactly.",
+  "Quiet crane-up: finished casting cooling on the foundry floor."
+ ],
+ "sources": [
+  "General: test-driven development (Beck, Test-Driven Development by Example, 2002); tests as executable specifications",
+  "Claim that AI code can look right but be wrong: widely observed; no stats claimed",
+  "No product claimed"
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "id": "s004",
+ "title": "What Is a Token?",
+ "fileName": "2027-01-04_What-Is-A-Token.mp4",
+ "sentences": [
+  "A language model never reads a single word.",
+  "It reads tokens, which are small pieces of text.",
+  "Before the model sees your sentence, a tokenizer chops it into chunks.",
+  "Each chunk gets swapped for a number.",
+  "Rare or oddly spelled words get cut into several smaller pieces.",
+  "So one unusual word can cost three or four tokens, while a short common word costs one.",
+  "The model never sees letters at all. Only that list of numbers.",
+  "That's why token counts and word counts don't match, and why some languages cost more.",
+  "Context limits are measured in tokens, so it's worth knowing how your text gets cut."
+ ],
+ "visualBeats": [
+  "Dark lab, purple rim light; a sentence engraved on a cutting slab, top-down.",
+  "Letters ripple and a blade-line sweeps across; brick-like chunks begin to separate.",
+  "Top-down shot of the sentence being cut into coloured brick chunks along the slab.",
+  "Each whole common-word brick gets an ID plate stamped with a number, clicking on.",
+  "A rare word slides into the cutter and shatters into three bricks (signature), each with its own plate.",
+  "Bricks counted with a floating tally: the rare word's three bricks versus one brick for a short word.",
+  "Side-on: the plated numbered bricks queue on a conveyor; letters dissolve, only the number plates remain.",
+  "Two slabs compared: same meaning, different brick counts, tally lights differ.",
+  "Bricks feed into a glowing core with a fill gauge in tokens rising toward its limit; calm hold."
+ ],
+ "music": {
+  "bpm": 100,
+  "root": 41,
+  "mode": "dorian",
+  "seed": 204,
+  "hitSentences": [
+   1,
+   4
+  ]
+ },
+ "sources": [
+  "LLMs operate on tokens produced by a tokenizer, commonly subword units such as byte-pair encoding (BPE): Sennrich et al. 2016 'Neural Machine Translation of Rare Words with Subword Units'; OpenAI/Anthropic tokenizer docs.",
+  "Token counts differ from word counts, rare words and some languages split into more tokens: standard behaviour of subword tokenizers; claims phrased as 'can/usually' without specific counts.",
+  "Context windows are specified in tokens: Anthropic and OpenAI API documentation."
+ ]
+}

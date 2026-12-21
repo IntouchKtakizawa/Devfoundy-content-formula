@@ -1,0 +1,45 @@
+{
+ "id": "s008",
+ "title": "The Program That Fooled People",
+ "fileName": "2027-01-08_The-Program-That-Fooled-People.mp4",
+ "sentences": [
+  "In 1966, a program made people open up.",
+  "It was called ELIZA, and Joseph Weizenbaum built it at MIT.",
+  "ELIZA ran a script called DOCTOR, which imitated a therapist who mostly reflects your own words back.",
+  "Tell it you're sad about your mother, and it asks you to tell it more about your family.",
+  "Under the hood, it only matched patterns and swapped words, like turning my into your.",
+  "It understood nothing. It had no idea what a mother was.",
+  "Yet people felt heard, and that startled Weizenbaum himself.",
+  "We now call this the ELIZA effect: we read understanding into fluent replies.",
+  "A smooth answer is not proof that anyone is home.",
+  "Worth remembering, whenever a chatbot sounds kind."
+ ],
+ "music": {
+  "bpm": 84,
+  "root": 38,
+  "mode": "dorian",
+  "seed": 808,
+  "hitSentences": [
+   4,
+   7
+  ]
+ },
+ "sources": [
+  "Weizenbaum, ELIZA, Communications of the ACM, January 1966 (MIT)",
+  "DOCTOR script imitated a Rogerian psychotherapist; pattern matching and reflection (standard history, Weizenbaum 1966)",
+  "Weizenbaum was disturbed by how seriously users took it (Computer Power and Human Reason, 1976)",
+  "Keyword mother -> family reply is a documented ELIZA rule type"
+ ],
+ "visualBeats": [
+  "Dim 1960s lab; teletype on a desk, first typed line appears on unrolling paper",
+  "Paper unrolls; the name ELIZA stamps in teal",
+  "Camera dollies along paper; DOCTOR header prints; glass mirror pane rises behind",
+  "User line types in; mirror rephrases it back as a question on the paper",
+  "Rack focus to mirror; words flip as they pass through (my becomes your)",
+  "Mirror goes hollow: a glass pane with nothing behind it",
+  "Warm teal glow rises on the paper as the typed lines pile up",
+  "Same typed words return as a question; echo repeats in the mirror (signature beat)",
+  "Camera pulls back from the empty mirror",
+  "Slow fade on the teletype, cursor blinking"
+ ]
+}

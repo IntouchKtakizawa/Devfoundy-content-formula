@@ -1,0 +1,43 @@
+{
+ "id": "s015",
+ "title": "The Context Window",
+ "fileName": "2027-01-15_The-Context-Window.mp4",
+ "sentences": [
+  "A language model sees only a small window.",
+  "That window is measured in tokens, which are small pieces of words.",
+  "Everything must fit inside: your question, the earlier messages, and the reply it writes.",
+  "In most systems, input and output share the same limit.",
+  "When a chat grows past it, the oldest text slides out of view.",
+  "The model is not forgetting. It simply never sees those words again.",
+  "That is why an instruction from the start of a long chat can quietly stop working.",
+  "So put what matters where it will stay inside the window, and repeat it when needed.",
+  "A window only helps if the right thing is inside it."
+ ],
+ "music": {
+  "bpm": 84,
+  "root": 40,
+  "mode": "dorian",
+  "seed": 15,
+  "hitSentences": [
+   4,
+   6
+  ]
+ },
+ "sources": [
+  "Context window = maximum tokens a model can consider in one request (general LLM documentation, e.g. docs.claude.com 'Context windows')",
+  "Input and output share the limit in most APIs (hedged as 'in most systems')",
+  "Text outside the window is not seen by the model (definition of the limit)",
+  "Summarizing/dropping old messages described as 'some tools' (common client behaviour, hedged)"
+ ],
+ "visualBeats": [
+  "A sliding glass window hovers over a long scroll of glowing text in a dark purple-lit library hall.",
+  "Text on the scroll resolves into small glowing token chips of different lengths.",
+  "Inside the window, three chip groups light up and are labelled by colour: question, earlier messages, reply.",
+  "A shared gauge bar fills inside the window as prompt chips and reply chips both consume it.",
+  "Window dollies right along the scroll; the leftmost tokens drift off the left edge.",
+  "Fallen tokens go dark and sink into shadow; the window keeps glowing over fresh text.",
+  "A highlighted instruction chip from the start of the scroll slips out of the window and fades, signature moment.",
+  "Key chip is moved into the window centre and a copy is stamped near the right edge.",
+  "Calm hold on the window framing one bright chip."
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "id": "s020",
+ "title": "The Rubber Duck",
+ "fileName": "2027-01-20_The-Rubber-Duck.mp4",
+ "sentences": [
+  "Explain your bug to a rubber duck.",
+  "It sounds silly, but programmers have done it for decades.",
+  "The idea is described in The Pragmatic Programmer, from nineteen ninety-nine.",
+  "Put a duck on your desk and walk it through your code, line by line.",
+  "Out loud, you have to say what each line is supposed to do.",
+  "And somewhere in that sentence, you hear yourself say something that is not true.",
+  "The duck never answers, because the answer was always yours.",
+  "Explaining forces you to spell out assumptions you quietly skipped.",
+  "No tool, no account, no cost.",
+  "Next time you are stuck, find a listener and start from line one."
+ ],
+ "visualBeats": [
+  "Glossy yellow rubber duck centered on a cozy desk, warm lamp glow, shallow depth of field, slow push-in.",
+  "Duck bobs slightly; faint code lines drift in the soft background blur.",
+  "A small paperback shape slides in beside the duck, spine glowing amber, then fades.",
+  "Code lines appear one by one as speech bubbles floating toward the duck.",
+  "Each bubble pulses softly as it appears, as if being spoken aloud.",
+  "One bubble line flares bright amber mid-sentence: the faulty line lighting up.",
+  "Camera pushes to the duck's calm face; the glowing line stays lit beside it.",
+  "Other bubbles dim while the lit line unfolds into a small checkmark of understanding.",
+  "Warm lamp brightens gently; bubbles dissolve into amber motes.",
+  "Wide shot of the desk with the duck, lamp, and one empty bubble waiting; calm hold."
+ ],
+ "music": {
+  "bpm": 84,
+  "root": 40,
+  "mode": "major",
+  "seed": 2001,
+  "hitSentences": [
+   5,
+   7
+  ]
+ },
+ "sources": [
+  "The Pragmatic Programmer (Hunt and Thomas, 1999) describes rubber duck debugging: general knowledge, certain of book and year",
+  "Mechanism (explaining forces articulating assumptions): the calendar angle; stated as a plain explanation, no stats"
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "id": "s019",
+ "title": "Merge Sort: Divide, Then Zip",
+ "fileName": "2027-01-19_Merge-Sort-Divide-Then-Zip.mp4",
+ "sentences": [
+  "Sorting a million items begins with sorting one.",
+  "Merge sort splits a list in half, again and again, until every piece holds a single item.",
+  "One item is already sorted. That is the trick.",
+  "Now the pieces merge back together, two at a time.",
+  "Each merge compares the front cards of two sorted halves and takes the smaller one.",
+  "Tooth by tooth, like a zipper, they interlock into one longer sorted run.",
+  "John von Neumann is credited with inventing it in nineteen forty-five.",
+  "Halving a million items takes about twenty levels, so the work is roughly a million times twenty.",
+  "Big problems often crumble when you keep cutting them in half."
+ ],
+ "music": {
+  "bpm": 108,
+  "root": 39,
+  "mode": "lydian",
+  "seed": 19,
+  "hitSentences": [
+   5,
+   7
+  ]
+ },
+ "sources": [
+  "John von Neumann credited with merge sort, 1945 (Knuth, TAOCP vol. 3, sorting history; stated as 'credited')",
+  "Time O(n log n); log2(1,000,000) is about 20 (arithmetic), so about n*20 work",
+  "Merge sort is stable; array implementations need O(n) auxiliary memory (standard, hedged 'usually')"
+ ],
+ "visualBeats": [
+  "Clean teal-lit studio; a single glowing card sits alone in macro focus.",
+  "A deck of cards splits in half repeatedly into a nested tree, down to single cards.",
+  "Camera macro on one lone card marked sorted with a gentle glow.",
+  "Single cards pair up and begin to merge upward through the tree.",
+  "Macro on two sorted decks: a beam compares the front cards and the smaller one lifts off.",
+  "The two decks zip together tooth by tooth into one sorted deck, signature zip.",
+  "A caption plate with von Neumann and 1945 slides in over the tree.",
+  "Camera pulls back to the full tree of about twenty levels, a counter reading a million times twenty.",
+  "Final zip sweeps the entire array as it settles sorted; calm hold."
+ ]
+}

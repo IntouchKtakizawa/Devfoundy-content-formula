@@ -1,0 +1,44 @@
+{
+ "id": "s009",
+ "title": "How an App Finds the Key of a Song",
+ "fileName": "2027-01-09_How-An-App-Finds-The-Key-Of-A-Song.mp4",
+ "sentences": [
+  "How does an app know a song's key?",
+  "StageWrite Studio, from DevFoundy, does it by counting.",
+  "Take a chord progression, and try every possible home note, once as major and once as minor.",
+  "That makes twenty-four candidate keys.",
+  "For each one, count how many of the chord notes belong to that scale.",
+  "A candidate earns a bonus if the progression starts or ends on its home note.",
+  "The highest score wins.",
+  "No AI is involved. It is plain music theory rules, about twenty lines of code.",
+  "Smart can simply mean honest counting, done carefully.",
+  "Sometimes that is all the magic there is."
+ ],
+ "music": {
+  "bpm": 100,
+  "root": 40,
+  "mode": "minor",
+  "seed": 909,
+  "hitSentences": [
+   6,
+   7
+  ]
+ },
+ "sources": [
+  "facts-A.md section 3 story angle 1 (detectKey: 12 tonics x major/minor, chord tones in scale, tonic root bonuses at start/end, ~20 lines)",
+  "facts-A.md section 3 feature 11 (no accounts, servers or AI APIs; deterministic on-device rules)",
+  "DO-NOT-CLAIM respected: not described as AI songwriting"
+ ],
+ "visualBeats": [
+  "Warm dark stage; the brass 24-slot key wheel stands upright, dormant",
+  "Wheel glows vermilion; DevFoundy-framed StageWrite title on cream paper plate",
+  "Chord-tone beams sweep across the outer major ring then the inner minor ring",
+  "All twenty-four slots light dimly; camera arcs on the crane move",
+  "Beams hit slots and the matching ones heat up, scores climbing",
+  "Bonus: start and end chord beams add a bright pulse to one slot",
+  "Winning slot rises forward; rack focus onto it",
+  "Winner locks in with a bass thump (signature); a short block of code lines glows beside the wheel",
+  "Camera pulls back; the counting beams replay quickly",
+  "Wheel settles into stillness, winner stays lit"
+ ]
+}
