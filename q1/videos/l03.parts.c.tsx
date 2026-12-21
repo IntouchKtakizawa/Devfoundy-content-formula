@@ -191,7 +191,7 @@ export const lossShrinks: B = (ctx, a) => {
     update: (t, abs) => {
       S.tick(abs); const k = smooth(inv(0.2, tErr + 1.5, t)); const p = p0.clone().lerp(p1, k); ball.group.position.copy(p);
       const side = (e0 + (e1 - e0) * k) * 0.9; sq.scale.set(side, 1, side); sq.position.set(p.x, p.y + 1.6, p.z); ghost.scale.set(e0 * 0.9, 1, e0 * 0.9); ghost.position.set(p.x, p.y + 1.6, p.z); ghost.visible = k > 0.1 && k < 0.9 || t > tErr;
-      lv.at(p.x, p.y + 3.4, p.z).set(fmt(Math.round((e0 + (e1 - e0) * k) ** 2 * 10000) / 10000)).show(pop(t, 0.3, 0.5)); lo.at(p.x - 2.4, p.y + 2.3, p.z).show(pop(t, tWas - 0.2, 0.5)); le.at(p.x - 2.4, p.y + 1.4, p.z).show(pop(t, tErr + 0.6, 0.5)); void tLoss;
+      lv.at(p.x, p.y + 3.4, p.z).set(fmt(Math.round((e0 + (e1 - e0) * k) ** 2 * 10000) / 10000)).show(pop(t, 0.3, 0.5)); lo.at(p.x - 0.9, p.y + 2.5, p.z).show(pop(t, tWas - 0.2, 0.5)); le.at(p.x - 0.9, p.y + 1.6, p.z).show(pop(t, tErr + 0.6, 0.5)); void tLoss;
     },
   };
 };
