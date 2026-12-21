@@ -11,7 +11,7 @@ script JSON (`q1/scripts`) -> ElevenLabs mp3 (`q1/audio`) -> `narration.mjs` (al
 Render guide: `q1/README.md`. Authoring rules: `q1/AUTHORING.md`. Serial queue: `q1/scripts/queue.sh id...` (one job at a time; about 2 min per short, 15-18 min per long-form on 8 cores).
 
 ## QA (q1/scripts/qa.mjs; contact sheets in q1/out/qa, not committed)
-- Technical checks (resolution, 60 fps, h264/yuv420p/bt709, aac, duration range, no clipping, audio present, black frames): 33 of 34 pass. Long-form needs `QA_LONG=1` when the filename has no `/long-form/` (qa.mjs only infers it from the path or an `lNN` name).
+- Technical checks (resolution, 60 fps, h264/yuv420p/bt709, aac, duration range, no clipping, audio present, black frames): 31 of 34 pass (failing only on the black-frame flags listed next: s027, l02, l03). Long-form needs `QA_LONG=1` when the filename has no `/long-form/` (qa.mjs only infers it from the path or an `lNN` name).
 - Black-frame flags: s027 frame 0 is very dark (graph not yet drawn); l03 frame 0 is near-black with a single dot (weak cold open); l02 has two near-empty frames at about 195 s and 283 s (chapter starts show one tiny folder on black for 1-2 s). s021's dip at 36 s is an intentional transition.
 - Every short and long contact sheet was viewed by the orchestrator; video was NOT watched in motion or listened to end to end.
 
