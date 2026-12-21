@@ -83,7 +83,7 @@ export class FilmWorld implements SceneWorld {
     };
     // intro fade-in and outro fade-out
     // NOTE: pipeline `fade` is a brightness multiplier (1 = visible, 0 = black)
-    let vis = Math.min(clamp(t / 0.35), 1 - clamp((t - (this.T.total - 0.6)) / 0.6));
+    let vis = Math.min(0.55 + 0.45 * clamp(t / 0.3), 1 - clamp((t - (this.T.total - 0.6)) / 0.6)); // frame 0 is never black (hook must read at once)
     for (let i = 1; i < this.defs.length; i++) {
       const d = this.defs[i];
       const b = d.start;
@@ -94,7 +94,7 @@ export class FilmWorld implements SceneWorld {
       if (u <= 0) continue;
       const k = u * u * (3 - 2 * u);
       if (kind === "flash") { out.flash = Math.max(out.flash, 0.85 * k); out.aberr += 0.02 * k; }
-      if (kind === "dip") vis = Math.min(vis, 1 - k);
+      if (kind === "dip") vis = Math.min(vis, 1 - 0.8 * k); // dip never reaches pure black
       if (kind === "whip") { out.aberr += 0.07 * k; out.flash = Math.max(out.flash, 0.25 * k); out.exposure += 0.25 * k; }
       if (kind === "pulse") { out.bloom += 0.5 * k; out.aberr += 0.03 * k; out.exposure += 0.18 * k; }
     }
