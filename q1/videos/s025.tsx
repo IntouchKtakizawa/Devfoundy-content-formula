@@ -116,7 +116,7 @@ function queue(ctx: ShotCtx, dur: number): ShotInstance {
   const m = motes(120, [12, 8, 16], "#bff5e3", 26, 0.06); m.points.position.set(0, 3, -4); g.add(m.points);
   return {
     group: g,
-    cam: [{ t: 0, p: [-3.6, 2.1, 7.0], l: [0.2, -0.9, -3.0], fov: 32 }, { t: dur, p: [-3.0, 1.9, 6.0], l: [0.2, -1.0, -4.0], fov: 32, v: 0.5 }],
+    cam: [{ t: 0, p: [-3.6, 2.1, 7.0], l: [0.2, -0.55, -3.0], fov: 32 }, { t: dur, p: [-3.0, 1.9, 6.0], l: [0.2, -0.65, -4.0], fov: 32, v: 0.5 }],
     update: (l, abs) => {
       kids.forEach((k, i) => { const e = easeOutCubic(inv(i * 0.12, i * 0.12 + 0.5, l)); k.scale.setScalar(Math.max(0.001, e)); if (i > 0) k.position.y = Math.sin(abs * 2 + i) * 0.015; });
       const pulse = 0.5 + 0.5 * Math.sin((abs - s6.s) * 4); (beam.material as THREE.MeshBasicMaterial).opacity = 1; beam.scale.x = beam.scale.z = 0.8 + 0.5 * pulse;
